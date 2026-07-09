@@ -2,27 +2,44 @@
 window.MEXICO = {
   periods:[
     {id:"maya",group:"古代",name:"玛雅文明",start:250,end:900,color:"#76d7c4",blurb:"古典期玛雅城邦，历法、数学与象形文字高度发达。"},
+    {id:"toltec",group:"中世纪",name:"托尔特克",start:900,end:1168,color:"#38c9a8",blurb:"图拉为中心的强盛文明，羽蛇神崇拜，影响后世。"},
     {id:"aztec",group:"中世纪",name:"阿兹特克帝国",start:1345,end:1521,color:"#48c9b0",blurb:"以特诺奇蒂特兰为都的强盛帝国，亡于西班牙。"},
     {id:"new_spain",group:"近世",name:"新西班牙",start:1521,end:1821,color:"#1abc9c",blurb:"西班牙殖民总督区，天主教与混血文化。"},
-    {id:"mexico_modern",group:"近现代",name:"墨西哥",start:1821,end:2026,color:"#0e6655",blurb:"1821年独立，革命与现代化交织。"}
+    {id:"mexico_modern",group:"近现代",name:"墨西哥",start:1821,end:2026,present:true,color:"#0e6655",blurb:"独立、革命与现代化交织，拉美文化重镇。"}
   ],
   rulers:{
-    maya:[{id:"pakal",hao:"帕卡尔大帝",name:"基尼奇·哈纳布·帕卡尔",start:603,end:683,rel:"",bio:"帕伦克的伟大统治者，铭文金字塔的主人。"}],
+    maya:[
+      {id:"pakal",hao:"帕卡尔大帝",name:"基尼奇·哈纳布·帕卡尔",start:603,end:683,rel:"",bio:"帕伦克的伟大统治者，铭文金字塔的主人。"},
+      {id:"uaxaclajuun",hao:"十八兔",name:"十八兔",start:695,end:738,rel:"",bio:"科潘的艺术盛世之王，广建石碑与神庙。"}
+    ],
+    toltec:[{id:"topiltzin",hao:"托皮尔钦",name:"托皮尔钦·克察尔科亚特尔",start:947,end:999,rel:"",bio:"传说中的托尔特克贤王，羽蛇神的化身。"}],
     aztec:[
+      {id:"itzcoatl",hao:"伊兹科阿特尔",name:"伊兹科阿特尔",start:1380,end:1440,rel:"",bio:"缔结三方同盟，奠定阿兹特克帝国基业。"},
       {id:"moctezuma2",hao:"蒙特祖玛二世",name:"蒙特祖玛二世",start:1466,end:1520,rel:"",bio:"帝国鼎盛时的君主，科尔特斯到来时在位。"},
       {id:"cuauhtemoc",hao:"库奥赫特莫克",name:"库奥赫特莫克",start:1495,end:1525,rel:"",bio:"末代皇帝，率众抵抗西班牙征服。"}
     ],
+    new_spain:[{id:"cortes",hao:"科尔特斯",name:"埃尔南·科尔特斯",start:1485,end:1547,rel:"",bio:"西班牙征服者，灭阿兹特克，任新西班牙总督。"}],
     mexico_modern:[
       {id:"hidalgo",hao:"伊达尔戈",name:"米格尔·伊达尔戈",start:1753,end:1811,rel:"",bio:"神父，发出“多洛雷斯呼声”，独立运动之父。"},
-      {id:"juarez",hao:"华雷斯",name:"贝尼托·华雷斯",start:1806,end:1872,rel:"",bio:"原住民出身的改革派总统，捍卫共和。"}
+      {id:"juarez",hao:"华雷斯",name:"贝尼托·华雷斯",start:1806,end:1872,rel:"",bio:"原住民出身的改革派总统，捍卫共和。"},
+      {id:"villa",hao:"潘乔·比利亚",name:"潘乔·比利亚",start:1878,end:1923,rel:"",bio:"墨西哥革命的传奇将领。"},
+      {id:"zapata",hao:"萨帕塔",name:"埃米利亚诺·萨帕塔",start:1879,end:1919,rel:"",bio:"“土地与自由”，农民革命领袖。"}
     ]
   },
   figures:{
+    new_spain:[{id:"f_sorjuana",name:"索尔·胡安娜",field:"文学",start:1651,end:1695,bio:"修女诗人，“第十位缪斯”，殖民时代文学之光。"}],
     mexico_modern:[
       {id:"f_rivera",name:"迭戈·里维拉",field:"艺术",start:1886,end:1957,bio:"壁画运动巨匠，宏大的民族史诗画卷。"},
       {id:"f_kahlo",name:"弗里达·卡罗",field:"艺术",start:1907,end:1954,bio:"以自画像著称的传奇女画家。"},
-      {id:"f_paz",name:"帕斯",field:"文学",start:1914,end:1998,bio:"诗人与思想家，《孤独的迷宫》，诺贝尔文学奖。"}
+      {id:"f_paz",name:"帕斯",field:"文学",start:1914,end:1998,bio:"诗人与思想家，《孤独的迷宫》，诺贝尔文学奖。"},
+      {id:"f_fuentes",name:"富恩特斯",field:"文学",start:1928,end:2012,bio:"拉美“文学爆炸”代表作家，《最明净的地区》。"}
     ]
   },
-  relations:{}
+  relations:{
+    aztec:[{a:"moctezuma2",b:"cuauhtemoc",label:"宗室"}],
+    mexico_modern:[
+      {a:"f_rivera",b:"f_kahlo",label:"夫妻"},
+      {a:"villa",b:"zapata",label:"同志"}
+    ]
+  }
 };

@@ -1,40 +1,97 @@
-// 古希腊 · Greece
+// 古希腊 / 希腊 · Greece
 window.GREECE = {
   periods:[
-    {id:"aegean",group:"爱琴文明",name:"米诺斯·迈锡尼",start:-2700,end:-1100,color:"#7fb3d5",blurb:"克里特与迈锡尼的青铜文明，欧洲文明的曙光。"},
-    {id:"archaic",group:"城邦时代",name:"古风时代",start:-800,end:-480,color:"#5499c7",blurb:"城邦兴起，字母、荷马史诗与奥林匹克，哲学萌芽。"},
-    {id:"classical",group:"城邦时代",name:"古典时代",start:-480,end:-323,color:"#2e86c1",blurb:"希波战争与伯罗奔尼撒战争，雅典民主与哲学巅峰。"},
-    {id:"hellenistic",group:"希腊化",name:"希腊化时代",start:-323,end:-31,color:"#2471a3",blurb:"亚历山大东征后希腊文化远播，科学与艺术大盛。"}
+    {id:"aegean",group:"爱琴文明",name:"米诺斯·迈锡尼",start:-2700,end:-1100,color:"#7fb3d5",blurb:"克里特与迈锡尼的青铜文明，欧洲文明的曙光，特洛伊传说。"},
+    {id:"archaic",group:"城邦时代",name:"古风时代",start:-800,end:-480,color:"#5499c7",blurb:"城邦兴起，字母、荷马史诗与奥林匹克，立法与哲学萌芽。"},
+    {id:"classical",group:"城邦时代",name:"古典时代",start:-480,end:-323,color:"#2e86c1",blurb:"希波战争与伯罗奔尼撒战争，雅典民主与哲学、戏剧的巅峰。"},
+    {id:"hellenistic",group:"希腊化",name:"希腊化时代",start:-323,end:-31,color:"#2471a3",blurb:"亚历山大东征后希腊文化远播，科学与哲学各派大盛。"},
+    {id:"roman_byzantine",group:"中世纪",name:"罗马·拜占庭",start:-31,end:1453,color:"#1f618d",blurb:"希腊纳入罗马，后为拜占庭核心，希腊语文明延续千年。"},
+    {id:"ottoman_gr",group:"近世",name:"奥斯曼统治",start:1453,end:1821,color:"#1a5276",blurb:"君士坦丁堡陷落，希腊人在奥斯曼治下坚守文化与信仰。"},
+    {id:"modern_gr",group:"近现代",name:"现代希腊",start:1821,end:2026,present:true,color:"#154360",blurb:"1821年独立战争，重建希腊国家，现代希腊。"}
   ],
   rulers:{
-    classical:[
-      {id:"pericles",hao:"伯里克利",name:"伯里克利",start:-495,end:-429,rel:"",bio:"雅典黄金时代的领袖，兴建帕特农神庙，完善民主。"},
-      {id:"leonidas",hao:"列奥尼达",name:"列奥尼达一世",start:-540,end:-480,rel:"",bio:"斯巴达王，温泉关三百勇士，力抗波斯。"}
+    aegean:[
+      {id:"minos",hao:"米诺斯王",name:"米诺斯",start:-1650,end:-1600,rel:"",bio:"传说中的克里特国王，米诺斯文明因其得名。"},
+      {id:"agamemnon",hao:"阿伽门农",name:"阿伽门农",start:-1300,end:-1250,rel:"",bio:"迈锡尼王，传说中希腊联军统帅，特洛伊战争的领袖。"}
     ],
-    hellenistic:[{id:"alexander",hao:"亚历山大大帝",name:"亚历山大三世",start:-356,end:-323,rel:"",bio:"马其顿王，十年征服波斯直抵印度，传播希腊文明。"}]
+    archaic:[
+      {id:"lycurgus",hao:"吕库古",name:"吕库古",start:-800,end:-730,rel:"",bio:"传说中的斯巴达立法者，铸就其军国体制。"},
+      {id:"solon",hao:"梭伦",name:"梭伦",start:-638,end:-558,rel:"",bio:"雅典改革家，废债立法，为民主奠基。"},
+      {id:"cleisthenes",hao:"克里斯提尼",name:"克里斯提尼",start:-565,end:-500,rel:"",bio:"确立十部落与陶片放逐，“雅典民主之父”。"}
+    ],
+    classical:[
+      {id:"leonidas",hao:"列奥尼达",name:"列奥尼达一世",start:-540,end:-480,rel:"",bio:"斯巴达王，温泉关三百勇士，力抗波斯。"},
+      {id:"themistocles",hao:"地米斯托克利",name:"地米斯托克利",start:-524,end:-459,rel:"",bio:"雅典政治家，萨拉米斯海战大破波斯舰队。"},
+      {id:"pericles",hao:"伯里克利",name:"伯里克利",start:-495,end:-429,rel:"",bio:"雅典黄金时代的领袖，兴建帕特农神庙，完善民主。"}
+    ],
+    hellenistic:[
+      {id:"philip2",hao:"腓力二世",name:"腓力二世",start:-382,end:-336,rel:"",bio:"马其顿王，改革军制、统一希腊，为东征铺路。"},
+      {id:"alexander",hao:"亚历山大大帝",name:"亚历山大三世",start:-356,end:-323,rel:"",bio:"十年征服波斯直抵印度，传播希腊文明。"},
+      {id:"seleucus1",hao:"塞琉古一世",name:"塞琉古",start:-358,end:-281,rel:"",bio:"亚历山大部将，创塞琉古帝国，统治西亚。"}
+    ],
+    roman_byzantine:[
+      {id:"constantine11",hao:"君士坦丁十一世",name:"君士坦丁十一世",start:1405,end:1453,rel:"",bio:"末代拜占庭皇帝，城破殉国，千年帝国终结。"}
+    ],
+    modern_gr:[
+      {id:"kapodistrias",hao:"卡波迪斯特里亚斯",name:"卡波迪斯特里亚斯",start:1776,end:1831,rel:"",bio:"独立后首任国家元首，现代希腊的奠基者。"},
+      {id:"venizelos",hao:"韦尼泽洛斯",name:"埃莱夫塞里奥斯·韦尼泽洛斯",start:1864,end:1936,rel:"",bio:"最重要的现代希腊政治家，多次出任首相。"}
+    ]
   },
   figures:{
     archaic:[
       {id:"f_homer",name:"荷马",field:"文学",start:-800,end:-701,bio:"《伊利亚特》《奥德赛》，西方文学之祖。"},
+      {id:"f_thales",name:"泰勒斯",field:"思想",start:-624,end:-546,bio:"米利都学派，“西方哲学与科学之父”。"},
+      {id:"f_sappho",name:"萨福",field:"文学",start:-630,end:-570,bio:"莱斯博斯岛女诗人，“第十位缪斯”。"},
+      {id:"f_aesop",name:"伊索",field:"文学",start:-620,end:-564,bio:"《伊索寓言》，以动物喻世的寓言大师。"},
       {id:"f_pythagoras",name:"毕达哥拉斯",field:"科技",start:-570,end:-495,bio:"勾股定理与数论，“万物皆数”。"}
     ],
     classical:[
-      {id:"f_socrates",name:"苏格拉底",field:"思想",start:-470,end:-399,bio:"“助产术”问答，西方哲学奠基者，饮鸩而死。"},
-      {id:"f_plato",name:"柏拉图",field:"思想",start:-428,end:-348,bio:"苏格拉底弟子，理念论，创办学园。"},
-      {id:"f_aristotle",name:"亚里士多德",field:"思想",start:-384,end:-322,bio:"百科全书式哲人，逻辑学之父，亚历山大之师。"},
+      {id:"f_aeschylus",name:"埃斯库罗斯",field:"文学",start:-525,end:-456,bio:"“悲剧之父”，《被缚的普罗米修斯》。"},
       {id:"f_herodotus",name:"希罗多德",field:"史学",start:-484,end:-425,bio:"《历史》，“史学之父”。"},
+      {id:"f_sophocles",name:"索福克勒斯",field:"文学",start:-497,end:-406,bio:"悲剧大师，《俄狄浦斯王》。"},
+      {id:"f_socrates",name:"苏格拉底",field:"思想",start:-470,end:-399,bio:"“助产术”问答，西方哲学奠基者，饮鸩而死。"},
+      {id:"f_democritus",name:"德谟克利特",field:"科技",start:-460,end:-370,bio:"原子论的提出者，古代唯物思想的代表。"},
+      {id:"f_thucydides",name:"修昔底德",field:"史学",start:-460,end:-400,bio:"《伯罗奔尼撒战争史》，科学史学的开创者。"},
       {id:"f_hippocrates",name:"希波克拉底",field:"科技",start:-460,end:-370,bio:"“医学之父”，希波克拉底誓言。"},
-      {id:"f_sophocles",name:"索福克勒斯",field:"文学",start:-497,end:-406,bio:"悲剧大师，《俄狄浦斯王》。"}
+      {id:"f_phidias",name:"菲狄亚斯",field:"艺术",start:-480,end:-430,bio:"雕塑巨匠，主持帕特农神庙与宙斯神像。"},
+      {id:"f_plato",name:"柏拉图",field:"思想",start:-428,end:-348,bio:"苏格拉底弟子，理念论，创办学园。"},
+      {id:"f_aristotle",name:"亚里士多德",field:"思想",start:-384,end:-322,bio:"百科全书式哲人，逻辑学之父，亚历山大之师。"}
     ],
     hellenistic:[
+      {id:"f_diogenes",name:"第欧根尼",field:"思想",start:-412,end:-323,bio:"犬儒学派，住木桶、请亚历山大“别挡阳光”。"},
+      {id:"f_epicurus",name:"伊壁鸠鲁",field:"思想",start:-341,end:-270,bio:"伊壁鸠鲁学派，以快乐与心灵宁静为善。"},
+      {id:"f_zeno",name:"芝诺",field:"思想",start:-334,end:-262,bio:"斯多葛学派创始人，主张顺应自然、理性自持。"},
       {id:"f_euclid",name:"欧几里得",field:"科技",start:-330,end:-270,bio:"《几何原本》，公理化几何奠基。"},
+      {id:"f_aristarchus",name:"阿里斯塔克斯",field:"科技",start:-310,end:-230,bio:"最早提出日心说的天文学家。"},
       {id:"f_archimedes",name:"阿基米德",field:"科技",start:-287,end:-212,bio:"浮力原理与杠杆，古代最伟大的科学家之一。"}
+    ],
+    roman_byzantine:[
+      {id:"f_plutarch",name:"普鲁塔克",field:"史学",start:46,end:120,bio:"《希腊罗马名人传》，传记文学的典范。"},
+      {id:"f_ptolemy",name:"托勒密",field:"科技",start:100,end:170,bio:"《天文学大成》，地心说体系统治天文学千余年。"},
+      {id:"f_galen",name:"盖伦",field:"科技",start:129,end:216,bio:"古代医学集大成者，影响中世纪医学。"},
+      {id:"f_plotinus",name:"普罗提诺",field:"思想",start:204,end:270,bio:"新柏拉图主义奠基者。"}
+    ],
+    ottoman_gr:[
+      {id:"f_korais",name:"科拉伊斯",field:"思想",start:1748,end:1833,bio:"启蒙学者，复兴希腊语与民族意识的先声。"},
+      {id:"f_rigas",name:"里加斯",field:"政治",start:1757,end:1798,bio:"革命诗人，以《战歌》唤起希腊独立之志。"}
+    ],
+    modern_gr:[
+      {id:"f_kazantzakis",name:"卡赞扎基斯",field:"文学",start:1883,end:1957,bio:"《希腊人佐巴》《最后的诱惑》，现代希腊文豪。"},
+      {id:"f_seferis",name:"塞菲里斯",field:"文学",start:1900,end:1971,bio:"诗人，首位希腊诺贝尔文学奖得主。"},
+      {id:"f_callas",name:"玛丽亚·卡拉斯",field:"艺术",start:1923,end:1977,bio:"二十世纪最传奇的女高音歌唱家。"}
     ]
   },
   relations:{
+    archaic:[{a:"f_pythagoras",b:"f_thales",label:"师承"}],
     classical:[
       {a:"f_plato",b:"f_socrates",label:"师徒"},
-      {a:"f_aristotle",b:"f_plato",label:"师徒"}
+      {a:"f_aristotle",b:"f_plato",label:"师徒"},
+      {a:"pericles",b:"f_sophocles",label:"挚友"},
+      {a:"pericles",b:"f_phidias",label:"庇护"}
+    ],
+    hellenistic:[
+      {a:"philip2",b:"alexander",label:"父子"},
+      {a:"alexander",b:"seleucus1",label:"部将"}
     ]
   }
 };

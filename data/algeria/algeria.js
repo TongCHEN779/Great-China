@@ -2,22 +2,31 @@
 window.ALGERIA = {
   periods:[
     {id:"numidia",group:"古代",name:"努米底亚",start:-202,end:-46,color:"#f9e79f",blurb:"柏柏尔人的王国，马西尼萨统一建国。"},
-    {id:"roman_dz",group:"古代",name:"罗马-拜占庭",start:-46,end:647,color:"#f7dc6f",blurb:"罗马阿非利加行省，孕育圣奥古斯丁。"},
-    {id:"islamic_dz",group:"中世纪",name:"伊斯兰时期",start:647,end:1516,color:"#f4d03f",blurb:"阿拉伯征服，柏柏尔诸王朝更迭。"},
-    {id:"ottoman_dz",group:"近世",name:"奥斯曼阿尔及尔",start:1516,end:1830,color:"#d4ac0d",blurb:"奥斯曼帝国属地，地中海海盗据点。"},
+    {id:"roman_dz",group:"古代",name:"罗马-拜占庭",start:-46,end:647,color:"#f7dc6f",blurb:"罗马阿非利加行省，孕育圣奥古斯丁与拉丁文学。"},
+    {id:"islamic_dz",group:"中世纪",name:"伊斯兰时期",start:647,end:1516,color:"#f4d03f",blurb:"阿拉伯征服，柏柏尔诸王朝更迭，阿尔摩哈德崛起。"},
+    {id:"ottoman_dz",group:"近世",name:"奥斯曼阿尔及尔",start:1516,end:1830,color:"#d4ac0d",blurb:"奥斯曼帝国属地，巴巴罗萨的地中海海权。"},
     {id:"french_dz",group:"近现代",name:"法属阿尔及利亚",start:1830,end:1962,color:"#b7950b",blurb:"法国殖民统治，独立战争激烈而漫长。"},
-    {id:"algeria_modern",group:"近现代",name:"阿尔及利亚",start:1962,end:2026,color:"#9a7d0a",blurb:"1962年独立，北非重要国家。"}
+    {id:"algeria_modern",group:"近现代",name:"阿尔及利亚",start:1962,end:2026,present:true,color:"#9a7d0a",blurb:"1962年独立，北非重要国家。"}
   ],
   rulers:{
     numidia:[
       {id:"masinissa",hao:"马西尼萨",name:"马西尼萨",start:-238,end:-148,rel:"",bio:"努米底亚首位国王，助罗马败迦太基。"},
       {id:"jugurtha",hao:"尤古尔塔",name:"尤古尔塔",start:-160,end:-104,rel:"",bio:"长期抵抗罗马的努米底亚王。"}
     ],
-    french_dz:[{id:"abdelkader",hao:"阿卜杜卡迪尔",name:"阿卜杜卡迪尔",start:1808,end:1883,rel:"",bio:"抵抗法国殖民的民族英雄，阿尔及利亚国家象征。"}]
+    islamic_dz:[{id:"abdalmumin",hao:"阿卜杜勒·穆敏",name:"阿卜杜勒·穆敏",start:1094,end:1163,rel:"",bio:"阿尔摩哈德王朝的创建者，统一马格里布与安达卢斯。"}],
+    ottoman_dz:[{id:"barbarossa_dz",hao:"巴巴罗萨",name:"海雷丁·巴巴罗萨",start:1478,end:1546,rel:"",bio:"奥斯曼大海军统帅，阿尔及尔的缔造者。"}],
+    french_dz:[{id:"abdelkader",hao:"阿卜杜卡迪尔",name:"阿卜杜卡迪尔",start:1808,end:1883,rel:"",bio:"抵抗法国殖民的民族英雄，阿尔及利亚国家象征。"}],
+    algeria_modern:[{id:"benbella",hao:"本·贝拉",name:"艾哈迈德·本·贝拉",start:1916,end:2012,rel:"",bio:"独立运动领袖，阿尔及利亚首任总统。"}]
   },
   figures:{
-    roman_dz:[{id:"f_augustine",name:"圣奥古斯丁",field:"思想",start:354,end:430,bio:"《忏悔录》《上帝之城》，基督教神学奠基者，生于今阿尔及利亚。"}],
-    french_dz:[{id:"f_camus",name:"加缪",field:"文学",start:1913,end:1960,bio:"《局外人》《鼠疫》，存在主义文学，诺贝尔奖得主，生于阿尔及利亚。"}]
+    roman_dz:[
+      {id:"f_apuleius",name:"阿普列尤斯",field:"文学",start:124,end:170,bio:"《金驴记》，现存唯一完整的古罗马长篇小说。"},
+      {id:"f_augustine",name:"圣奥古斯丁",field:"思想",start:354,end:430,bio:"《忏悔录》《上帝之城》，基督教神学奠基者，生于今阿尔及利亚。"}
+    ],
+    french_dz:[{id:"f_camus",name:"加缪",field:"文学",start:1913,end:1960,bio:"《局外人》《鼠疫》，存在主义文学，诺贝尔奖得主，生于阿尔及利亚。"}],
+    algeria_modern:[{id:"f_djebar",name:"阿西娅·吉巴尔",field:"文学",start:1936,end:2015,bio:"北非最重要的女作家之一，法兰西学院院士。"}]
   },
-  relations:{}
+  relations:{
+    numidia:[{a:"masinissa",b:"jugurtha",label:"后裔"}]
+  }
 };

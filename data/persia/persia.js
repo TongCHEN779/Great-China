@@ -3,35 +3,91 @@ window.PERSIA = {
   periods:[
     {id:"achaemenid",group:"古代",name:"阿契美尼德",start:-550,end:-330,color:"#76d7c4",blurb:"居鲁士所建的第一个波斯帝国，横跨三洲，亡于亚历山大。"},
     {id:"parthia",group:"古代",name:"帕提亚",start:-247,end:224,color:"#48c9b0",blurb:"安息帝国，与罗马长期抗衡，控扼丝路。"},
-    {id:"sasanian",group:"古代",name:"萨珊",start:224,end:651,color:"#1abc9c",blurb:"最后的前伊斯兰波斯帝国，琐罗亚斯德教国教。"},
+    {id:"sasanian",group:"古代",name:"萨珊",start:224,end:651,color:"#1abc9c",blurb:"最后的前伊斯兰波斯帝国，琐罗亚斯德教为国教。"},
     {id:"islamic",group:"中世纪",name:"伊斯兰时代",start:651,end:1501,color:"#17a589",blurb:"阿拉伯征服后，波斯语文明复兴，诗歌与科学的黄金时代。"},
     {id:"safavid",group:"近世",name:"萨非王朝",start:1501,end:1736,color:"#148f77",blurb:"确立什叶派，阿拔斯大帝时国势鼎盛，伊斯法罕繁华。"},
-    {id:"qajar",group:"近现代",name:"恺加王朝",start:1789,end:1925,color:"#117864",blurb:"内忧外患，沦为列强角逐之地。"},
+    {id:"qajar",group:"近现代",name:"恺加王朝",start:1789,end:1925,color:"#117864",blurb:"内忧外患，立宪革命，沦为列强角逐之地。"},
     {id:"pahlavi",group:"近现代",name:"巴列维·伊朗",start:1925,end:2026,color:"#0e6251",blurb:"巴列维现代化改革，1979年伊斯兰革命，当代伊朗。"}
   ],
   rulers:{
     achaemenid:[
       {id:"cyrus",hao:"居鲁士大帝",name:"居鲁士二世",start:-600,end:-530,rel:"",bio:"帝国缔造者，以宽容治国，释放巴比伦之囚。"},
-      {id:"darius1",hao:"大流士一世",name:"大流士",start:-550,end:-486,rel:"",bio:"完善行省制与御道，帝国鼎盛。"},
+      {id:"cambyses",hao:"冈比西斯二世",name:"冈比西斯",start:-558,end:-522,rel:"",bio:"居鲁士之子，征服埃及。"},
+      {id:"darius1",hao:"大流士一世",name:"大流士",start:-550,end:-486,rel:"",bio:"完善行省制与御道，帝国鼎盛，贝希斯敦铭文。"},
       {id:"xerxes",hao:"薛西斯一世",name:"薛西斯",start:-519,end:-465,rel:"",bio:"率大军远征希腊，温泉关、萨拉米斯之战。"}
     ],
-    sasanian:[
-      {id:"shapur1",hao:"沙普尔一世",name:"沙普尔",start:215,end:272,rel:"",bio:"击败罗马，俘虏皇帝瓦勒良，萨珊全盛。"},
-      {id:"khosrow1",hao:"库思老一世",name:"库思老·阿努希尔万",start:501,end:579,rel:"",bio:"“不朽灵魂”，改革内政、庇护学术，萨珊黄金时代。"}
+    parthia:[
+      {id:"arsaces1",hao:"阿尔沙克一世",name:"阿尔沙克",start:-290,end:-211,rel:"",bio:"帕提亚（安息）帝国的建立者。"},
+      {id:"mithridates1",hao:"米特里达梯一世",name:"米特里达梯",start:-195,end:-132,rel:"",bio:"大幅扩张疆土，使帕提亚成为东方大国。"}
     ],
-    safavid:[{id:"abbas1",hao:"阿拔斯大帝",name:"阿拔斯一世",start:1571,end:1629,rel:"",bio:"萨非最强君主，营建伊斯法罕，“半个世界”。"}]
+    sasanian:[
+      {id:"ardashir1",hao:"阿尔达希尔一世",name:"阿尔达希尔",start:180,end:242,rel:"",bio:"推翻帕提亚，创立萨珊王朝，复兴波斯正统。"},
+      {id:"shapur1",hao:"沙普尔一世",name:"沙普尔",start:215,end:272,rel:"",bio:"击败罗马，俘虏皇帝瓦勒良，萨珊全盛。"},
+      {id:"khosrow1",hao:"库思老一世",name:"库思老·阿努希尔万",start:501,end:579,rel:"",bio:"“不朽灵魂”，改革内政、庇护学术，萨珊黄金时代。"},
+      {id:"khosrow2",hao:"库思老二世",name:"库思老·帕尔维兹",start:570,end:628,rel:"",bio:"一度夺占拜占庭东方诸省，后大败，萨珊由盛转衰。"}
+    ],
+    islamic:[
+      {id:"mahmud",hao:"马哈茂德",name:"伽色尼的马哈茂德",start:971,end:1030,rel:"",bio:"伽色尼王朝雄主，十七次远征印度，庇护学者。"},
+      {id:"nizam",hao:"内扎姆·穆勒克",name:"内扎姆·穆勒克",start:1018,end:1092,rel:"",bio:"塞尔柱贤相，创尼采米亚学院，著《治国策》。"}
+    ],
+    safavid:[
+      {id:"ismail1",hao:"伊斯玛仪一世",name:"伊斯玛仪",start:1487,end:1524,rel:"",bio:"萨非王朝开创者，定什叶派为国教。"},
+      {id:"abbas1",hao:"阿拔斯大帝",name:"阿拔斯一世",start:1571,end:1629,rel:"",bio:"萨非最强君主，营建伊斯法罕，“半个世界”。"}
+    ],
+    qajar:[
+      {id:"aghamohammad",hao:"阿迦·穆罕默德",name:"阿迦·穆罕默德·汗",start:1742,end:1797,rel:"",bio:"恺加王朝开创者，重新统一波斯。"},
+      {id:"naseraldin",hao:"纳赛尔丁·沙",name:"纳赛尔丁·沙",start:1831,end:1896,rel:"",bio:"在位近半世纪，尝试改革而受挫，终遭刺杀。"}
+    ],
+    pahlavi:[
+      {id:"rezashah",hao:"礼萨·汗",name:"礼萨·巴列维",start:1878,end:1944,rel:"",bio:"巴列维王朝创立者，厉行世俗化与现代化。"},
+      {id:"mohammadreza",hao:"巴列维",name:"穆罕默德·礼萨·巴列维",start:1919,end:1980,rel:"",bio:"末代沙阿，“白色革命”改革，1979年革命中被推翻。"},
+      {id:"khomeini",hao:"霍梅尼",name:"鲁霍拉·霍梅尼",start:1902,end:1989,rel:"",bio:"伊斯兰革命领袖，伊朗伊斯兰共和国的缔造者。"}
+    ]
   },
   figures:{
     achaemenid:[{id:"f_zoroaster",name:"琐罗亚斯德",field:"思想",start:-628,end:-551,bio:"祆教（拜火教）创始人，善恶二元论。"}],
-    sasanian:[{id:"f_mani",name:"摩尼",field:"思想",start:216,end:274,bio:"摩尼教创始人，融合祆教、基督教与佛教。"}],
+    sasanian:[
+      {id:"f_mani",name:"摩尼",field:"思想",start:216,end:274,bio:"摩尼教创始人，融合祆教、基督教与佛教。"},
+      {id:"f_mazdak",name:"玛兹达克",field:"思想",start:470,end:524,bio:"倡财产共有的宗教改革家，撼动萨珊社会。"}
+    ],
     islamic:[
       {id:"f_ferdowsi",name:"菲尔多西",field:"文学",start:940,end:1020,bio:"《列王纪》史诗，波斯语的守护者。"},
       {id:"f_biruni",name:"比鲁尼",field:"科技",start:973,end:1048,bio:"博学家，天文、数学与地理，测算地球半径。"},
-      {id:"f_khayyam",name:"欧玛尔·海亚姆",field:"科技",start:1048,end:1131,bio:"数学家与诗人，历法与《鲁拜集》。"},
+      {id:"f_ghazali",name:"安萨里",field:"思想",start:1058,end:1111,bio:"神学与苏菲哲学集大成者，《哲学家的矛盾》。"},
+      {id:"f_khayyam",name:"欧玛尔·海亚姆",field:"科技",start:1048,end:1131,bio:"数学家与诗人，历法改革与《鲁拜集》。"},
+      {id:"f_nizami",name:"内扎米",field:"文学",start:1141,end:1209,bio:"叙事诗巨匠，《五卷诗》，《蕾莉与马杰农》。"},
+      {id:"f_attar",name:"阿塔尔",field:"文学",start:1145,end:1221,bio:"苏菲诗人，《百鸟朝凤》（鸟儿会议）。"},
+      {id:"f_tusi",name:"纳西尔丁·图西",field:"科技",start:1201,end:1274,bio:"博学家，建马拉盖天文台，图西双圆。"},
       {id:"f_rumi",name:"鲁米",field:"思想",start:1207,end:1273,bio:"苏菲派诗哲，《玛斯纳维》，爱的诗人。"},
       {id:"f_saadi",name:"萨迪",field:"文学",start:1210,end:1291,bio:"《蔷薇园》《果园》，波斯道德诗典范。"},
       {id:"f_hafez",name:"哈菲兹",field:"文学",start:1315,end:1390,bio:"波斯抒情诗巅峰，《哈菲兹诗集》。"}
+    ],
+    safavid:[{id:"f_bahai",name:"谢赫·巴哈伊",field:"科技",start:1547,end:1621,bio:"博学家，建筑、数学与天文皆精，伊斯法罕的设计参与者。"}],
+    qajar:[{id:"f_amirkabir",name:"阿米尔·卡比尔",field:"政治",start:1807,end:1852,bio:"改革派首相，创达尔丰农学院，后遭赐死。"}],
+    pahlavi:[
+      {id:"f_hedayat",name:"萨迪克·赫达亚特",field:"文学",start:1903,end:1951,bio:"现代波斯小说先驱，《瞎猫头鹰》。"},
+      {id:"f_kiarostami",name:"基亚罗斯塔米",field:"艺术",start:1940,end:2016,bio:"电影大师，《樱桃的滋味》，伊朗新浪潮代表。"}
     ]
   },
-  relations:{}
+  relations:{
+    achaemenid:[
+      {a:"cyrus",b:"cambyses",label:"父子"},
+      {a:"darius1",b:"xerxes",label:"父子"}
+    ],
+    parthia:[{a:"mithridates1",b:"arsaces1",label:"后裔"}],
+    sasanian:[
+      {a:"ardashir1",b:"shapur1",label:"父子"},
+      {a:"khosrow1",b:"khosrow2",label:"祖孙"}
+    ],
+    islamic:[
+      {a:"nizam",b:"f_khayyam",label:"庇护"},
+      {a:"mahmud",b:"f_ferdowsi",label:"恩怨"}
+    ],
+    safavid:[
+      {a:"ismail1",b:"abbas1",label:"后裔"},
+      {a:"abbas1",b:"f_bahai",label:"君臣"}
+    ],
+    qajar:[{a:"naseraldin",b:"f_amirkabir",label:"君臣"}],
+    pahlavi:[{a:"rezashah",b:"mohammadreza",label:"父子"}]
+  }
 };

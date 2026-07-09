@@ -7,18 +7,27 @@ window.GERMANY = {
     {id:"german_empire",group:"近现代",name:"德意志帝国",start:1871,end:1918,color:"#424949",blurb:"俾斯麦铁血统一，工业与军事强国。"},
     {id:"weimar",group:"近现代",name:"魏玛共和国",start:1919,end:1933,color:"#5d6d7e",blurb:"一战后的共和试验，经济危机中动荡。"},
     {id:"nazi",group:"近现代",name:"纳粹德国",start:1933,end:1945,color:"#4a235a",blurb:"第三帝国，发动二战与大屠杀，终告覆灭。"},
-    {id:"modern_de",group:"近现代",name:"联邦德国",start:1949,end:2026,color:"#34495e",blurb:"分裂与统一，欧洲经济与政治的核心。"}
+    {id:"modern_de",group:"近现代",name:"联邦德国",start:1949,end:2026,present:true,color:"#34495e",blurb:"分裂与统一，欧洲经济与政治的核心。"}
   ],
   rulers:{
+    east_francia:[{id:"henry1_de",hao:"亨利一世",name:"捕鸟者亨利",start:876,end:936,rel:"",bio:"萨克森王朝奠基者，抵御马扎尔人。"}],
     hre:[
       {id:"otto1",hao:"奥托一世",name:"奥托大帝",start:912,end:973,rel:"",bio:"神圣罗马帝国首位皇帝，击败马扎尔人。"},
       {id:"barbarossa",hao:"腓特烈一世",name:"巴巴罗萨",start:1122,end:1190,rel:"",bio:"“红胡子”，与教廷、意大利城邦长期争锋。"},
+      {id:"frederick2_hre",hao:"腓特烈二世",name:"腓特烈二世",start:1194,end:1250,rel:"",bio:"“世界奇迹”，多才多艺、通晓多语的皇帝。"},
       {id:"charles5_de",hao:"查理五世",name:"卡尔五世",start:1500,end:1558,rel:"",bio:"统治横跨欧洲与新大陆的哈布斯堡大帝，“日不落”。"}
     ],
     prussia:[{id:"frederick2",hao:"腓特烈大帝",name:"腓特烈二世",start:1712,end:1786,rel:"",bio:"军事与启蒙兼备，使普鲁士跻身列强。"}],
     german_empire:[
+      {id:"wilhelm1",hao:"威廉一世",name:"威廉一世",start:1797,end:1888,rel:"",bio:"首位德意志皇帝，任俾斯麦完成统一。"},
       {id:"bismarck",hao:"俾斯麦",name:"奥托·冯·俾斯麦",start:1815,end:1898,rel:"",bio:"“铁血宰相”，三场战争统一德意志。"},
       {id:"wilhelm2",hao:"威廉二世",name:"威廉二世",start:1859,end:1941,rel:"",bio:"末代德皇，扩张政策导向一战。"}
+    ],
+    weimar:[{id:"hindenburg",hao:"兴登堡",name:"保罗·冯·兴登堡",start:1847,end:1934,rel:"",bio:"一战名帅，魏玛共和国总统。"}],
+    nazi:[{id:"hitler",hao:"希特勒",name:"阿道夫·希特勒",start:1889,end:1945,rel:"",bio:"纳粹独裁者，发动二战与大屠杀，战败自杀。"}],
+    modern_de:[
+      {id:"adenauer",hao:"阿登纳",name:"康拉德·阿登纳",start:1876,end:1967,rel:"",bio:"联邦德国首任总理，主导战后重建与融入西方。"},
+      {id:"brandt",hao:"勃兰特",name:"维利·勃兰特",start:1913,end:1992,rel:"",bio:"推行“新东方政策”，华沙之跪，诺贝尔和平奖。"}
     ]
   },
   figures:{
@@ -26,19 +35,33 @@ window.GERMANY = {
       {id:"f_gutenberg",name:"谷登堡",field:"科技",start:1398,end:1468,bio:"发明活字印刷机，掀起知识传播革命。"},
       {id:"f_durer",name:"丢勒",field:"艺术",start:1471,end:1528,bio:"北方文艺复兴巨匠，版画与自画像。"},
       {id:"f_luther",name:"马丁·路德",field:"思想",start:1483,end:1546,bio:"张贴《九十五条论纲》，掀起宗教改革。"},
+      {id:"f_kepler",name:"开普勒",field:"科技",start:1571,end:1630,bio:"行星运动三大定律，天体力学的先驱。"},
+      {id:"f_leibniz",name:"莱布尼茨",field:"思想",start:1646,end:1716,bio:"微积分与二进制的奠基者，博学的哲人。"},
       {id:"f_bach",name:"巴赫",field:"艺术",start:1685,end:1750,bio:"巴洛克音乐巅峰，“西方音乐之父”。"},
       {id:"f_kant",name:"康德",field:"思想",start:1724,end:1804,bio:"《纯粹理性批判》，德国古典哲学奠基。"}
     ],
     prussia:[
       {id:"f_goethe",name:"歌德",field:"文学",start:1749,end:1832,bio:"《浮士德》《少年维特的烦恼》，德语文学之峰。"},
+      {id:"f_schiller",name:"席勒",field:"文学",start:1759,end:1805,bio:"《欢乐颂》《威廉·退尔》，与歌德并称。"},
+      {id:"f_humboldt",name:"洪堡",field:"科技",start:1769,end:1859,bio:"近代地理学与博物学巨匠，科学考察的典范。"},
       {id:"f_beethoven",name:"贝多芬",field:"艺术",start:1770,end:1827,bio:"连接古典与浪漫的乐圣，九部交响曲。"},
       {id:"f_hegel",name:"黑格尔",field:"思想",start:1770,end:1831,bio:"辩证法与绝对精神，德国唯心论集大成。"}
     ],
     german_empire:[
+      {id:"f_wagner",name:"瓦格纳",field:"艺术",start:1813,end:1883,bio:"歌剧革新者，《尼伯龙根的指环》。"},
       {id:"f_marx",name:"马克思",field:"思想",start:1818,end:1883,bio:"《资本论》，历史唯物主义与共产主义理论。"},
+      {id:"f_roentgen",name:"伦琴",field:"科技",start:1845,end:1923,bio:"发现X射线，首届诺贝尔物理学奖。"},
       {id:"f_nietzsche",name:"尼采",field:"思想",start:1844,end:1900,bio:"“上帝已死”，权力意志与超人哲学。"},
       {id:"f_planck",name:"普朗克",field:"科技",start:1858,end:1947,bio:"量子理论的开创者。"}
-    ]
+    ],
+    weimar:[{id:"f_heisenberg",name:"海森堡",field:"科技",start:1901,end:1976,bio:"量子力学与测不准原理的奠基者。"}]
   },
-  relations:{}
+  relations:{
+    hre:[{a:"barbarossa",b:"frederick2_hre",label:"祖孙"}],
+    german_empire:[
+      {a:"wilhelm1",b:"bismarck",label:"君臣"},
+      {a:"wilhelm1",b:"wilhelm2",label:"祖孙"}
+    ],
+    prussia:[{a:"f_goethe",b:"f_schiller",label:"挚友"}]
+  }
 };

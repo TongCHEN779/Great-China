@@ -20,11 +20,10 @@ window.REGIONS = [
   R("india","亚洲","印度","印度",INDIA),
   R("pakistan","亚洲","巴基斯坦","巴基斯坦",PAKISTAN),
   R("persia","亚洲","波斯","波斯 / 伊朗",PERSIA),
-  R("arab","亚洲","阿拉伯","阿拉伯（哈里发）",ARAB),
+  R("arab","亚洲","阿拉伯","阿拉伯世界",ARAB),
   // ---------------- 欧洲 ----------------
   R("greece","欧洲","希腊","古希腊",GREECE),
-  R("rome","欧洲","罗马","古罗马 / 拜占庭",ROME),
-  R("italy","欧洲","意大利","意大利",ITALY),
+  R("rome","欧洲","罗马·意大利","古罗马 / 意大利",ROME),
   R("spain","欧洲","西班牙","西班牙",SPAIN),
   R("france","欧洲","法国","法国",FRANCE),
   R("england","欧洲","英国","英国",ENGLAND),
@@ -32,7 +31,7 @@ window.REGIONS = [
   R("denmark","欧洲","丹麦","丹麦",DENMARK),
   R("russia","欧洲","俄罗斯","俄罗斯",RUSSIA),
   // ---------------- 非洲 ----------------
-  R("egypt","非洲","埃及","古埃及",EGYPT),
+  R("egypt","非洲","埃及","埃及",EGYPT),
   R("morocco","非洲","摩洛哥","摩洛哥",MOROCCO),
   R("algeria","非洲","阿尔及利亚","阿尔及利亚",ALGERIA),
   R("congo","非洲","刚果","刚果",CONGO),

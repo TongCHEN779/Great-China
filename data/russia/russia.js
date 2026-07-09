@@ -3,32 +3,59 @@ window.RUSSIA = {
   periods:[
     {id:"kievan",group:"古代",name:"基辅罗斯",start:882,end:1240,color:"#a3e4d7",blurb:"东斯拉夫首个国家，接受东正教，亡于蒙古西征。"},
     {id:"muscovy",group:"中世纪",name:"莫斯科公国",start:1283,end:1547,color:"#76d7c4",blurb:"摆脱金帐汗国，逐渐统一罗斯诸邦。"},
-    {id:"tsardom",group:"近世",name:"沙皇俄国",start:1547,end:1721,color:"#48c9b0",blurb:"伊凡四世称沙皇，向西伯利亚扩张。"},
+    {id:"tsardom",group:"近世",name:"沙皇俄国",start:1547,end:1721,color:"#48c9b0",blurb:"伊凡四世称沙皇，罗曼诺夫王朝，向西伯利亚扩张。"},
     {id:"empire_ru",group:"近现代",name:"俄罗斯帝国",start:1721,end:1917,color:"#1abc9c",blurb:"彼得大帝西化，成为欧洲列强，文学艺术辉煌。"},
     {id:"ussr",group:"近现代",name:"苏联",start:1922,end:1991,color:"#16a085",blurb:"十月革命后建立，超级大国，1991年解体。"},
-    {id:"federation",group:"近现代",name:"俄罗斯联邦",start:1991,end:2026,color:"#117a65",blurb:"苏联解体后的当代俄罗斯。"}
+    {id:"federation",group:"近现代",name:"俄罗斯联邦",start:1991,end:2026,present:true,color:"#117a65",blurb:"苏联解体后的当代俄罗斯。"}
   ],
   rulers:{
-    kievan:[{id:"vladimir1",hao:"弗拉基米尔大帝",name:"弗拉基米尔一世",start:958,end:1015,rel:"",bio:"使罗斯皈依东正教，基辅罗斯的奠基之君。"}],
-    tsardom:[{id:"ivan4",hao:"伊凡雷帝",name:"伊凡四世",start:1530,end:1584,rel:"",bio:"首位沙皇，集权扩张，晚年暴虐多疑。"}],
+    kievan:[
+      {id:"vladimir1",hao:"弗拉基米尔大帝",name:"弗拉基米尔一世",start:958,end:1015,rel:"",bio:"使罗斯皈依东正教，基辅罗斯的奠基之君。"},
+      {id:"yaroslav",hao:"智者雅罗斯拉夫",name:"雅罗斯拉夫",start:978,end:1054,rel:"",bio:"颁《罗斯法典》，兴文教，基辅罗斯的鼎盛。"}
+    ],
+    muscovy:[{id:"ivan3",hao:"伊凡三世",name:"伊凡大帝",start:1440,end:1505,rel:"",bio:"终结蒙古统治，统一罗斯，自称“全罗斯君主”。"}],
+    tsardom:[
+      {id:"ivan4",hao:"伊凡雷帝",name:"伊凡四世",start:1530,end:1584,rel:"",bio:"首位沙皇，集权扩张，晚年暴虐多疑。"},
+      {id:"michael_ro",hao:"米哈伊尔",name:"米哈伊尔·罗曼诺夫",start:1596,end:1645,rel:"",bio:"结束“混乱时期”，罗曼诺夫王朝的开创者。"}
+    ],
     empire_ru:[
       {id:"peter1",hao:"彼得大帝",name:"彼得一世",start:1672,end:1725,rel:"",bio:"厉行西化改革，建圣彼得堡，缔造帝国。"},
-      {id:"catherine2",hao:"叶卡捷琳娜二世",name:"叶卡捷琳娜大帝",start:1729,end:1796,rel:"",bio:"开明专制，扩张疆土，俄国黄金时代。"}
+      {id:"catherine2",hao:"叶卡捷琳娜二世",name:"叶卡捷琳娜大帝",start:1729,end:1796,rel:"",bio:"开明专制，扩张疆土，俄国黄金时代。"},
+      {id:"alexander1",hao:"亚历山大一世",name:"亚历山大一世",start:1777,end:1825,rel:"",bio:"击败拿破仑入侵，主导维也纳体系。"},
+      {id:"alexander2",hao:"亚历山大二世",name:"亚历山大二世",start:1818,end:1881,rel:"",bio:"“解放者”，废除农奴制，后遭刺杀。"}
     ],
     ussr:[
       {id:"lenin",hao:"列宁",name:"弗拉基米尔·列宁",start:1870,end:1924,rel:"",bio:"十月革命领袖，苏维埃国家缔造者。"},
-      {id:"stalin",hao:"斯大林",name:"约瑟夫·斯大林",start:1878,end:1953,rel:"",bio:"工业化与卫国战争，铁腕统治，代价沉重。"}
-    ]
+      {id:"stalin",hao:"斯大林",name:"约瑟夫·斯大林",start:1878,end:1953,rel:"",bio:"工业化与卫国战争，铁腕统治，代价沉重。"},
+      {id:"khrushchev",hao:"赫鲁晓夫",name:"尼基塔·赫鲁晓夫",start:1894,end:1971,rel:"",bio:"去斯大林化，太空竞赛与古巴危机。"},
+      {id:"gorbachev",hao:"戈尔巴乔夫",name:"米哈伊尔·戈尔巴乔夫",start:1931,end:2022,rel:"",bio:"推行改革与开放，苏联在其任内解体。"}
+    ],
+    federation:[{id:"yeltsin",hao:"叶利钦",name:"鲍里斯·叶利钦",start:1931,end:2007,rel:"",bio:"俄罗斯联邦首任总统。"}]
   },
   figures:{
+    kievan:[{id:"f_nestor",name:"涅斯托尔",field:"史学",start:1056,end:1114,bio:"《往年纪事》，古罗斯编年史的奠基。"}],
     empire_ru:[
+      {id:"f_lomonosov",name:"罗蒙诺索夫",field:"科技",start:1711,end:1765,bio:"俄国近代科学之父，创莫斯科大学。"},
       {id:"f_pushkin",name:"普希金",field:"文学",start:1799,end:1837,bio:"俄国文学之父，《叶甫盖尼·奥涅金》。"},
-      {id:"f_tolstoy",name:"托尔斯泰",field:"文学",start:1828,end:1910,bio:"《战争与和平》《安娜·卡列尼娜》。"},
+      {id:"f_gogol",name:"果戈里",field:"文学",start:1809,end:1852,bio:"《死魂灵》《钦差大臣》，讽刺现实主义。"},
       {id:"f_dostoevsky",name:"陀思妥耶夫斯基",field:"文学",start:1821,end:1881,bio:"《罪与罚》《卡拉马佐夫兄弟》，心理小说巨匠。"},
+      {id:"f_tolstoy",name:"托尔斯泰",field:"文学",start:1828,end:1910,bio:"《战争与和平》《安娜·卡列尼娜》。"},
       {id:"f_mendeleev",name:"门捷列夫",field:"科技",start:1834,end:1907,bio:"发现元素周期律，制定周期表。"},
-      {id:"f_tchaikovsky",name:"柴可夫斯基",field:"艺术",start:1840,end:1893,bio:"《天鹅湖》《胡桃夹子》，浪漫乐派大师。"}
+      {id:"f_tchaikovsky",name:"柴可夫斯基",field:"艺术",start:1840,end:1893,bio:"《天鹅湖》《胡桃夹子》，浪漫乐派大师。"},
+      {id:"f_chekhov",name:"契诃夫",field:"文学",start:1860,end:1904,bio:"短篇小说与戏剧大师，《樱桃园》。"}
     ],
-    ussr:[{id:"f_gagarin",name:"加加林",field:"科技",start:1934,end:1968,bio:"人类首位进入太空的宇航员。"}]
+    ussr:[
+      {id:"f_tsiolkovsky",name:"齐奥尔科夫斯基",field:"科技",start:1857,end:1935,bio:"航天理论之父，火箭方程的提出者。"},
+      {id:"f_pasternak",name:"帕斯捷尔纳克",field:"文学",start:1890,end:1960,bio:"《日瓦戈医生》，诺贝尔文学奖得主。"},
+      {id:"f_shostakovich",name:"肖斯塔科维奇",field:"艺术",start:1906,end:1975,bio:"二十世纪交响乐巨匠，十五部交响曲。"},
+      {id:"f_gagarin",name:"加加林",field:"科技",start:1934,end:1968,bio:"人类首位进入太空的宇航员。"}
+    ]
   },
-  relations:{}
+  relations:{
+    kievan:[{a:"vladimir1",b:"yaroslav",label:"父子"}],
+    empire_ru:[
+      {a:"alexander1",b:"alexander2",label:"叔侄"},
+      {a:"f_pushkin",b:"f_gogol",label:"挚友"}
+    ]
+  }
 };

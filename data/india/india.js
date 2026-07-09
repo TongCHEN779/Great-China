@@ -2,49 +2,91 @@
 window.INDIA = {
   periods:[
     {id:"indus",group:"古代",name:"印度河文明",start:-2600,end:-1900,color:"#f0b27a",blurb:"哈拉帕与摩亨佐-达罗，规划严整的青铜城市文明。"},
-    {id:"vedic",group:"古代",name:"吠陀时代",start:-1500,end:-600,color:"#eb984e",blurb:"雅利安人入主，吠陀经与种姓制度形成。"},
-    {id:"mahajanapada",group:"古代",name:"佛陀时代",start:-600,end:-322,color:"#e67e22",blurb:"十六雄国并立，佛教与耆那教兴起。"},
+    {id:"vedic",group:"古代",name:"吠陀时代",start:-1500,end:-600,color:"#eb984e",blurb:"雅利安人入主，吠陀经、史诗与种姓制度形成。"},
+    {id:"mahajanapada",group:"古代",name:"佛陀时代",start:-600,end:-322,color:"#e67e22",blurb:"十六雄国并立，摩揭陀崛起，佛教与耆那教兴起。"},
     {id:"maurya",group:"古代",name:"孔雀王朝",start:-322,end:-185,color:"#ca6f1e",blurb:"印度首个大一统帝国，阿育王弘扬佛法。"},
     {id:"gupta",group:"古代",name:"笈多王朝",start:320,end:550,color:"#af601a",blurb:"印度“黄金时代”，科学、文学、数学（零与十进制）大盛。"},
+    {id:"post_gupta",group:"中世纪",name:"中世纪诸国",start:606,end:1206,color:"#a05a15",blurb:"戒日王短暂统一北印，南方朱罗帝国称雄，商羯罗中兴印度教。"},
     {id:"delhi",group:"中世纪",name:"德里苏丹国",start:1206,end:1526,color:"#935116",blurb:"突厥-阿富汗穆斯林政权，伊斯兰文化传入。"},
     {id:"mughal",group:"中世纪",name:"莫卧儿帝国",start:1526,end:1857,color:"#7e5109",blurb:"横跨南亚的大帝国，泰姬陵为其艺术象征。"},
-    {id:"british",group:"近现代",name:"英属印度",start:1858,end:1947,color:"#6e2c00",blurb:"英国殖民统治，民族独立运动兴起。"},
+    {id:"british",group:"近现代",name:"英属印度",start:1858,end:1947,color:"#6e2c00",blurb:"英国殖民统治，民族独立运动风起云涌。"},
     {id:"republic",group:"近现代",name:"印度共和国",start:1947,end:2026,color:"#5b1a00",blurb:"1947年独立，世界最大的民主国家之一。"}
   ],
   rulers:{
+    mahajanapada:[
+      {id:"bimbisara",hao:"频毗娑罗",name:"频毗娑罗",start:-558,end:-491,rel:"",bio:"摩揭陀王，护持佛陀，奠定帝国基业。"},
+      {id:"ajatashatru",hao:"阿阇世",name:"阿阇世",start:-512,end:-460,rel:"",bio:"摩揭陀强主，扩张争霸，晚年皈依佛门。"}
+    ],
     maurya:[
-      {id:"chandragupta",hao:"旃陀罗笈多",name:"月护王",start:-340,end:-297,rel:"",bio:"孔雀王朝开创者，统一北印度。"},
+      {id:"chandragupta",hao:"月护王",name:"旃陀罗笈多",start:-340,end:-297,rel:"",bio:"孔雀王朝开创者，逐走希腊守军，统一北印度。"},
       {id:"ashoka",hao:"阿育王",name:"阿输迦",start:-304,end:-232,rel:"",bio:"羯陵伽之战后皈依佛教，遍立石柱，弘法四方。"}
     ],
-    gupta:[{id:"chandragupta2",hao:"超日王",name:"旃陀罗·笈多二世",start:350,end:415,rel:"",bio:"笈多盛世的缔造者，文治武功兼备。"}],
-    delhi:[{id:"alauddin",hao:"阿拉乌丁·卡尔吉",name:"阿拉乌丁·卡尔吉",start:1266,end:1316,rel:"",bio:"德里苏丹国最强之君，抵御蒙古，市场改革。"}],
+    gupta:[
+      {id:"samudragupta",hao:"海护王",name:"沙摩陀罗·笈多",start:315,end:380,rel:"",bio:"“印度的拿破仑”，南征北讨，奠定笈多霸业。"},
+      {id:"chandragupta2",hao:"超日王",name:"旃陀罗·笈多二世",start:350,end:415,rel:"",bio:"笈多盛世的缔造者，文治武功兼备。"}
+    ],
+    post_gupta:[
+      {id:"harsha",hao:"戒日王",name:"曷利沙",start:590,end:647,rel:"",bio:"短暂统一北印度，护持佛教，玄奘曾受其礼遇。"},
+      {id:"rajaraja",hao:"罗阇罗阇",name:"罗阇罗阇一世",start:947,end:1014,rel:"",bio:"朱罗帝国雄主，建海军远征，缔造南印度海上强权。"}
+    ],
+    delhi:[
+      {id:"qutbaibak",hao:"库特布丁",name:"库特布丁·艾巴克",start:1150,end:1210,rel:"",bio:"德里苏丹国奠基者，兴建库特布塔。"},
+      {id:"alauddin",hao:"阿拉乌丁",name:"阿拉乌丁·卡尔吉",start:1266,end:1316,rel:"",bio:"德里苏丹国最强之君，抵御蒙古，市场改革。"}
+    ],
     mughal:[
       {id:"babur",hao:"巴布尔",name:"巴布尔",start:1483,end:1530,rel:"",bio:"帖木儿后裔，帕尼帕特之战建立莫卧儿帝国。"},
-      {id:"akbar",hao:"阿克巴大帝",name:"阿克巴",start:1542,end:1605,rel:"",bio:"宽容并包，奠定莫卧儿盛世。"},
+      {id:"akbar",hao:"阿克巴大帝",name:"阿克巴",start:1542,end:1605,rel:"",bio:"宽容并包、联姻怀柔，奠定莫卧儿盛世。"},
       {id:"shahjahan",hao:"沙贾汗",name:"沙贾汗",start:1592,end:1666,rel:"",bio:"为爱妃建泰姬陵，莫卧儿建筑巅峰。"},
       {id:"aurangzeb",hao:"奥朗则布",name:"奥朗则布",start:1618,end:1707,rel:"",bio:"疆域最广而政策严苛，帝国盛极转衰。"}
     ],
     republic:[
       {id:"nehru",hao:"尼赫鲁",name:"贾瓦哈拉尔·尼赫鲁",start:1889,end:1964,rel:"",bio:"独立后首任总理，现代印度奠基者。"},
-      {id:"ambedkar",hao:"安贝德卡尔",name:"B.R.安贝德卡尔",start:1891,end:1956,rel:"",bio:"印度宪法之父，贱民解放运动领袖。"}
+      {id:"ambedkar",hao:"安贝德卡尔",name:"B.R.安贝德卡尔",start:1891,end:1956,rel:"",bio:"印度宪法之父，贱民解放运动领袖。"},
+      {id:"indira",hao:"英迪拉·甘地",name:"英迪拉·甘地",start:1917,end:1984,rel:"",bio:"首位女总理，尼赫鲁之女，强势而毁誉参半。"}
     ]
   },
   figures:{
+    vedic:[{id:"f_vyasa",name:"毗耶娑",field:"文学",start:-1200,end:-1100,bio:"传说中《吠陀》的编纂者与史诗《摩诃婆罗多》的作者。"}],
     mahajanapada:[
+      {id:"f_mahavira",name:"大雄",field:"思想",start:-599,end:-527,bio:"耆那教创始者，倡非暴力与苦行。"},
       {id:"f_buddha",name:"释迦牟尼",field:"思想",start:-563,end:-483,bio:"佛教创始人，觉悟成佛，传八正道。"},
-      {id:"f_mahavira",name:"大雄",field:"思想",start:-599,end:-527,bio:"耆那教创始者，倡非暴力与苦行。"}
+      {id:"f_panini",name:"波你尼",field:"思想",start:-520,end:-460,bio:"梵语语法学家，《八篇书》奠定语言学的形式化范式。"}
     ],
+    maurya:[{id:"f_kautilya",name:"考底利耶",field:"政治",start:-375,end:-283,bio:"月护王的谋主，著《政事论》，古印度的马基雅维利。"}],
     gupta:[
       {id:"f_kalidasa",name:"迦梨陀娑",field:"文学",start:350,end:460,bio:"梵语文学巨匠，《沙恭达罗》。"},
-      {id:"f_aryabhata",name:"阿耶波多",field:"科技",start:476,end:550,bio:"天文数学家，提出地球自转与近似圆周率。"}
+      {id:"f_aryabhata",name:"阿耶波多",field:"科技",start:476,end:550,bio:"天文数学家，提出地球自转与近似圆周率。"},
+      {id:"f_varahamihira",name:"伐罗诃密希罗",field:"科技",start:505,end:587,bio:"天文占星学家，《广集》总结古印度天文学。"}
+    ],
+    post_gupta:[{id:"f_shankara",name:"商羯罗",field:"思想",start:788,end:820,bio:"不二论吠檀多集大成者，复兴印度教，遍设道场。"}],
+    delhi:[{id:"f_khusrau",name:"阿米尔·胡斯劳",field:"文学",start:1253,end:1325,bio:"诗人与音乐家，乌尔都诗与卡瓦利音乐之父。"}],
+    mughal:[
+      {id:"f_tansen",name:"坦森",field:"艺术",start:1500,end:1586,bio:"阿克巴宫廷乐圣，印度古典音乐的传奇。"},
+      {id:"f_tulsidas",name:"图勒西达斯",field:"文学",start:1532,end:1623,bio:"以印地语写《罗摩功行录》，影响深远的圣诗人。"}
     ],
     british:[
-      {id:"f_gandhi",name:"甘地",field:"政治",start:1869,end:1948,bio:"非暴力不合作运动领袖，“圣雄”，印度国父。"},
       {id:"f_tagore",name:"泰戈尔",field:"文学",start:1861,end:1941,bio:"《吉檀迦利》，首位亚洲诺贝尔文学奖得主。"},
+      {id:"f_gandhi",name:"甘地",field:"政治",start:1869,end:1948,bio:"非暴力不合作运动领袖，“圣雄”，印度国父。"},
+      {id:"f_ramanujan",name:"拉马努金",field:"科技",start:1887,end:1920,bio:"天才数学家，凭直觉写下大量深邃公式。"},
       {id:"f_raman",name:"拉曼",field:"科技",start:1888,end:1970,bio:"发现“拉曼散射”，首位亚洲科学类诺贝尔奖得主。"}
+    ],
+    republic:[
+      {id:"f_ray",name:"萨蒂亚吉特·雷伊",field:"艺术",start:1921,end:1992,bio:"电影大师，《大地之歌》，印度电影走向世界。"},
+      {id:"f_kalam",name:"卡拉姆",field:"科技",start:1931,end:2015,bio:"“印度导弹之父”，后任总统，深受爱戴。"}
     ]
   },
   relations:{
-    british:[{a:"f_gandhi",b:"f_tagore",label:"知交"}]
+    maurya:[
+      {a:"chandragupta",b:"f_kautilya",label:"谋臣"},
+      {a:"chandragupta",b:"ashoka",label:"祖孙"}
+    ],
+    gupta:[{a:"samudragupta",b:"chandragupta2",label:"父子"}],
+    mughal:[
+      {a:"babur",b:"akbar",label:"祖孙"},
+      {a:"shahjahan",b:"aurangzeb",label:"父子"},
+      {a:"akbar",b:"f_tansen",label:"君臣"}
+    ],
+    british:[{a:"f_gandhi",b:"f_tagore",label:"知交"}],
+    republic:[{a:"nehru",b:"indira",label:"父女"}]
   }
 };

@@ -1,15 +1,22 @@
 // 西班牙 · Spain
 window.SPAIN = {
   periods:[
-    {id:"visigothic",group:"古代",name:"西哥特王国",start:418,end:711,color:"#f0b27a",blurb:"日耳曼人在伊比利亚建立的王国，皈依天主教。"},
-    {id:"al_andalus",group:"中世纪",name:"安达卢斯",start:711,end:1492,color:"#eb984e",blurb:"穆斯林统治时期，科尔多瓦为欧洲最繁华的学术中心。"},
-    {id:"catholic_monarchs",group:"近世",name:"天主教双王",start:1474,end:1516,color:"#e67e22",blurb:"卡斯蒂利亚与阿拉贡合并，收复失地，资助哥伦布。"},
-    {id:"habsburg_sp",group:"近世",name:"哈布斯堡王朝",start:1516,end:1700,color:"#ca6f1e",blurb:"“黄金世纪”，海上帝国横跨全球。"},
-    {id:"bourbon_sp",group:"近现代",name:"波旁王朝",start:1700,end:1931,color:"#a04000",blurb:"王朝更替与殖民地独立，帝国逐渐衰落。"},
-    {id:"modern_sp",group:"近现代",name:"现代西班牙",start:1931,end:2026,color:"#6e2c00",blurb:"共和、内战与佛朗哥独裁，终归民主。"}
+    {id:"visigothic",group:"古代",name:"西哥特王国",start:418,end:711,color:"#f0b27a",blurb:"日耳曼人在伊比利亚建立的王国，皈依天主教，学术承续古典。"},
+    {id:"al_andalus",group:"中世纪",name:"安达卢斯",start:711,end:1492,color:"#eb984e",blurb:"穆斯林统治时期，科尔多瓦为欧洲最繁华的学术与科学中心。"},
+    {id:"catholic_monarchs",group:"近世",name:"天主教双王",start:1474,end:1516,color:"#e67e22",blurb:"卡斯蒂利亚与阿拉贡合并，收复失地，资助哥伦布远航。"},
+    {id:"habsburg_sp",group:"近世",name:"哈布斯堡王朝",start:1516,end:1700,color:"#ca6f1e",blurb:"“黄金世纪”，海上帝国横跨全球，文学与绘画鼎盛。"},
+    {id:"bourbon_sp",group:"近现代",name:"波旁王朝",start:1700,end:1931,color:"#a04000",blurb:"启蒙改革与殖民地独立，帝国逐渐衰落。"},
+    {id:"modern_sp",group:"近现代",name:"现代西班牙",start:1931,end:2026,present:true,color:"#6e2c00",blurb:"共和、内战与佛朗哥独裁，终归君主立宪的民主。"}
   ],
   rulers:{
-    al_andalus:[{id:"abdarrahman3",hao:"拉赫曼三世",name:"阿卜杜勒·拉赫曼三世",start:891,end:961,rel:"",bio:"科尔多瓦哈里发，安达卢斯的鼎盛之君。"}],
+    visigothic:[
+      {id:"euric",hao:"欧里克",name:"欧里克",start:420,end:484,rel:"",bio:"西哥特王国的扩张者，首颁成文法典。"},
+      {id:"reccared",hao:"雷卡雷德一世",name:"雷卡雷德一世",start:559,end:601,rel:"",bio:"皈依天主教，弥合哥特人与罗马人的宗教分裂。"}
+    ],
+    al_andalus:[
+      {id:"abdarrahman1",hao:"拉赫曼一世",name:"阿卜杜勒·拉赫曼一世",start:731,end:788,rel:"",bio:"倭马亚遗裔，建科尔多瓦埃米尔国，奠安达卢斯基业。"},
+      {id:"abdarrahman3",hao:"拉赫曼三世",name:"阿卜杜勒·拉赫曼三世",start:891,end:961,rel:"",bio:"科尔多瓦哈里发，安达卢斯的鼎盛之君。"}
+    ],
     catholic_monarchs:[
       {id:"isabella1",hao:"伊莎贝拉一世",name:"伊莎贝拉女王",start:1451,end:1504,rel:"",bio:"完成收复失地，资助哥伦布远航。"},
       {id:"ferdinand2",hao:"斐迪南二世",name:"斐迪南二世",start:1452,end:1516,rel:"",bio:"与伊莎贝拉联姻，奠定统一西班牙。"}
@@ -18,24 +25,49 @@ window.SPAIN = {
       {id:"charles1_sp",hao:"卡洛斯一世",name:"卡洛斯一世",start:1500,end:1558,rel:"",bio:"即神罗查理五世，统治横跨欧美的庞大帝国。"},
       {id:"philip2_sp",hao:"腓力二世",name:"腓力二世",start:1527,end:1598,rel:"",bio:"“日不落帝国”鼎盛，惜无敌舰队折戟英伦。"}
     ],
-    modern_sp:[{id:"franco",hao:"佛朗哥",name:"弗朗西斯科·佛朗哥",start:1892,end:1975,rel:"",bio:"内战获胜后长期独裁统治，其殁后西班牙民主化。"}]
+    bourbon_sp:[{id:"charles3_sp",hao:"卡洛斯三世",name:"卡洛斯三世",start:1716,end:1788,rel:"",bio:"开明专制的改革者，“最佳市长”，兴市政与经济。"}],
+    modern_sp:[
+      {id:"franco",hao:"佛朗哥",name:"弗朗西斯科·佛朗哥",start:1892,end:1975,rel:"",bio:"内战获胜后长期独裁统治，其殁后西班牙民主化。"},
+      {id:"juancarlos",hao:"胡安·卡洛斯",name:"胡安·卡洛斯一世",start:1938,end:2026,rel:"",bio:"复辟君主，主导西班牙向民主的和平转型。"}
+    ]
   },
   figures:{
+    visigothic:[{id:"f_isidore",name:"伊西多尔",field:"思想",start:560,end:636,bio:"塞维利亚的伊西多尔，《词源》百科全书，“中世纪最后一位学者”。"}],
     al_andalus:[
+      {id:"f_zahrawi",name:"扎赫拉维",field:"科技",start:936,end:1013,bio:"外科学之父，《医学宝鉴》影响欧洲医学数百年。"},
       {id:"f_averroes",name:"阿威罗伊",field:"思想",start:1126,end:1198,bio:"伊本·鲁世德，亚里士多德注疏家，影响欧洲经院哲学。"},
-      {id:"f_maimonides",name:"迈蒙尼德",field:"思想",start:1138,end:1204,bio:"犹太哲学与律法巨匠，《迷途指津》。"}
+      {id:"f_maimonides",name:"迈蒙尼德",field:"思想",start:1138,end:1204,bio:"犹太哲学与律法巨匠，《迷途指津》。"},
+      {id:"f_ibnarabi",name:"伊本·阿拉比",field:"思想",start:1165,end:1240,bio:"苏菲派“最伟大的导师”，存在单一论。"}
     ],
     habsburg_sp:[
-      {id:"f_cervantes",name:"塞万提斯",field:"文学",start:1547,end:1616,bio:"《堂吉诃德》，被誉为西方第一部现代小说。"},
       {id:"f_elgreco",name:"埃尔·格列柯",field:"艺术",start:1541,end:1614,bio:"风格独特的画家，宗教画的神秘光影。"},
+      {id:"f_cervantes",name:"塞万提斯",field:"文学",start:1547,end:1616,bio:"《堂吉诃德》，被誉为西方第一部现代小说。"},
+      {id:"f_lopedevega",name:"洛佩·德·维加",field:"文学",start:1562,end:1635,bio:"“黄金世纪”戏剧巨匠，作剧上千部。"},
       {id:"f_velazquez",name:"委拉斯开兹",field:"艺术",start:1599,end:1660,bio:"《宫娥》，西班牙巴洛克绘画的顶峰。"}
     ],
-    bourbon_sp:[{id:"f_goya",name:"戈雅",field:"艺术",start:1746,end:1828,bio:"承前启后的大师，《1808年5月3日》。"}],
+    bourbon_sp:[
+      {id:"f_goya",name:"戈雅",field:"艺术",start:1746,end:1828,bio:"承前启后的大师，《1808年5月3日》。"},
+      {id:"f_cajal",name:"拉蒙·卡哈尔",field:"科技",start:1852,end:1934,bio:"神经科学之父，神经元学说，诺贝尔医学奖。"}
+    ],
     modern_sp:[
       {id:"f_gaudi",name:"高迪",field:"艺术",start:1852,end:1926,bio:"建筑鬼才，圣家族大教堂。"},
+      {id:"f_casals",name:"卡萨尔斯",field:"艺术",start:1876,end:1973,bio:"二十世纪最伟大的大提琴家。"},
       {id:"f_picasso",name:"毕加索",field:"艺术",start:1881,end:1973,bio:"立体主义创始人，《格尔尼卡》。"},
+      {id:"f_miro",name:"米罗",field:"艺术",start:1893,end:1983,bio:"超现实主义画家，充满童趣与符号的加泰罗尼亚大师。"},
+      {id:"f_lorca",name:"加西亚·洛尔卡",field:"文学",start:1898,end:1936,bio:"诗人与剧作家，《血婚》，内战初被害。"},
       {id:"f_dali",name:"达利",field:"艺术",start:1904,end:1989,bio:"超现实主义大师，《记忆的永恒》。"}
     ]
   },
-  relations:{}
+  relations:{
+    al_andalus:[{a:"abdarrahman1",b:"abdarrahman3",label:"后裔"}],
+    catholic_monarchs:[{a:"isabella1",b:"ferdinand2",label:"夫妻"}],
+    habsburg_sp:[
+      {a:"charles1_sp",b:"philip2_sp",label:"父子"},
+      {a:"f_cervantes",b:"f_lopedevega",label:"文坛"}
+    ],
+    modern_sp:[
+      {a:"f_lorca",b:"f_dali",label:"挚友"},
+      {a:"f_picasso",b:"f_miro",label:"挚友"}
+    ]
+  }
 };

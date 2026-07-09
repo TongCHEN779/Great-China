@@ -55,7 +55,7 @@ CHINA.relations = {
   ],
   sunwu:[
     {a:"f_zhouyu",b:"sunquan",label:"君臣"},
-    {a:"f_luxun",b:"sunquan",label:"君臣"},
+    {a:"f_luxunwu",b:"sunquan",label:"君臣"},
     {a:"f_lusu",b:"sunquan",label:"君臣"}
   ],
   dongjin:[

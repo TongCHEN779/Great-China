@@ -597,7 +597,7 @@ CHINA.figures = {
       "bio": "赤壁火攻破曹，风流儒雅，“曲有误周郎顾”。"
     },
     {
-      "id": "f_luxun",
+      "id": "f_luxunwu",
       "name": "陆逊",
       "field": "军事",
       "start": 183,

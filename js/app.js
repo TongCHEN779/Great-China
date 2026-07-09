@@ -30,7 +30,7 @@ function relColor(label){
   if(/子|孙|后裔|养子|父|祖/.test(label)) return "#8d6e63";
   if(/兄|弟/.test(label)) return "#5c8fd6";
   if(/侄|叔|堂|从|宗室|舅甥/.test(label)) return "#9575cd";
-  if(/君臣|辅政|举荐|家臣|家督|主从|主公|摄政|庇护|侍奉|茶头|御用/.test(label)) return "#4a86c5";
+  if(/君臣|辅政|举荐|家臣|家督|主从|主公|摄政|庇护|侍奉|茶头|御用|谋臣|谋士|部将|麾下|将领/.test(label)) return "#4a86c5";
   if(/师|友|挚|同|志|交|知|双璧|高僧|同门/.test(label)) return "#4db6a0";
   return "#9e9e9e";
 }
@@ -63,12 +63,13 @@ function findPerson(dynId,id){
 // ==========================================================
 function renderRegionBar(activeId){
   const bar=document.getElementById('region-bar');
-  let html=`<span class="region-btn world ${activeId==='world'?'active':''}" onclick="location.hash='#/world'">🌍 世界总览</span>`;
+  let html=`<div class="rb-top"><span class="region-btn world ${activeId==='world'?'active':''}" onclick="location.hash='#/world'">🌍 世界总览</span></div>`;
   CONTINENTS.forEach(c=>{
     const rs=REGIONS.filter(r=>r.continent===c);
     if(!rs.length) return;
-    html+=`<span class="cont-tag">${c}</span>`;
-    html+=rs.map(r=>`<span class="region-btn ${activeId===r.id?'active':''}" onclick="location.hash='#/${r.id}'">${r.name}</span>`).join('');
+    html+=`<div class="rb-row"><span class="cont-tag">${c}</span><span class="rb-countries">`
+      + rs.map(r=>`<span class="region-btn ${activeId===r.id?'active':''}" onclick="location.hash='#/${r.id}'">${r.name}</span>`).join('')
+      + `</span></div>`;
   });
   bar.innerHTML=html;
 }
@@ -268,8 +269,9 @@ function renderDynasty(id){
   const dyn=dyById(id); if(!dyn){location.hash=base();return;}
   crumb.innerHTML=`<a href="#/world">世界</a><span class="sep">›</span>
     <a href="${base()}">${CUR.title}</a><span class="sep">›</span>${dyn.group} · ${dyn.name}`;
-  const emps=CUR.rulers[id];
+  const emps=CUR.rulers[id]||[];
   const hasFam=CUR.figures[id]&&CUR.figures[id].length;
+  const hasContent=emps.length||hasFam;
   const legend=[["父子/后裔","#8d6e63"],["兄弟","#5c8fd6"],["君臣","#4a86c5"],["师友","#4db6a0"],["敌对/政敌","#c62828"]]
     .map(([k,c])=>`<span><i class="swatch" style="border-color:${c}"></i>${k}</span>`).join('');
   const dot=c=>`<i class="swatch" style="border:none;width:12px;height:12px;border-radius:50%;background:${c}"></i>`;
@@ -281,14 +283,14 @@ function renderDynasty(id){
       <div class="yrs">${fmtYear(dyn.start)} — ${fmtYear(dyn.end)}</div>
       <div class="desc">${dyn.blurb}</div>
     </div>
-    ${emps&&emps.length?`<div class="net-legend"><b style="color:#6d5d45">关系</b>${legend}</div>
+    ${hasContent?`${emps.length?`<div class="net-legend"><b style="color:#6d5d45">关系</b>${legend}</div>`:''}
       ${hasFam?`<div class="net-legend"><b style="color:#6d5d45">领域</b>${fieldLegend}</div>`:''}
       <div class="node-hint">● 左：君主世系（实线为继位） · 右：各领域名人 · 虚线为人物关系 · 点击查看生平</div>
       <div id="net"></div>`
     :`<div style="padding:50px;text-align:center;color:#8a7a60;line-height:2">
         此时期的君主与名人正在编纂中……</div>`}
   </div>`;
-  if(emps&&emps.length) drawNetwork(id,emps,dyn);
+  if(hasContent) drawNetwork(id,emps,dyn);
 }
 
 function drawNetwork(dynId,emps,dyn){

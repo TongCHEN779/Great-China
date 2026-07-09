@@ -1,15 +1,25 @@
-// 古罗马 / 拜占庭 · Rome
+// 古罗马 / 意大利 · Rome & Italy（同一条意大利半岛文明脉络）
 window.ROME = {
   periods:[
-    {id:"kingdom",group:"罗马",name:"王政时代",start:-753,end:-509,color:"#cd6155",blurb:"罗慕路斯建城，七王相继，后被推翻建立共和。"},
-    {id:"republic",group:"罗马",name:"共和国",start:-509,end:-27,color:"#a93226",blurb:"元老院与执政官，布匿战争称霸地中海，末期内战。"},
-    {id:"empire",group:"罗马",name:"罗马帝国",start:-27,end:395,color:"#7b241c",blurb:"屋大维开元首制，“罗马和平”，疆域极盛。"},
-    {id:"west",group:"罗马",name:"西罗马",start:395,end:476,color:"#641e16",blurb:"帝国分裂，蛮族入侵，476年西罗马灭亡。"},
-    {id:"byzantine",group:"拜占庭",name:"拜占庭（东罗马）",start:395,end:1453,color:"#512e5f",blurb:"以君士坦丁堡为都，延续千年，1453年亡于奥斯曼。"}
+    {id:"kingdom",group:"罗马",name:"罗马王政",start:-753,end:-509,color:"#d98880",blurb:"罗慕路斯建城，七王相继，后被推翻建立共和。"},
+    {id:"republic",group:"罗马",name:"罗马共和国",start:-509,end:-27,color:"#cd6155",blurb:"元老院与执政官，布匿战争称霸地中海，末期内战。"},
+    {id:"empire",group:"罗马",name:"罗马帝国",start:-27,end:395,color:"#a93226",blurb:"屋大维开元首制，“罗马和平”，疆域极盛。"},
+    {id:"west",group:"罗马",name:"西罗马",start:395,end:476,color:"#7b241c",blurb:"帝国分裂，蛮族入侵，476年西罗马灭亡。"},
+    {id:"early_medieval",group:"中世纪",name:"中世纪早期",start:476,end:1000,color:"#7d3c98",blurb:"东哥特、伦巴第与拜占庭治意，教皇国兴起。"},
+    {id:"communes",group:"中世纪",name:"中世纪城邦",start:1000,end:1400,color:"#6c3483",blurb:"威尼斯、佛罗伦萨等城邦兴起，经院哲学与早期人文主义。"},
+    {id:"renaissance",group:"文艺复兴",name:"文艺复兴",start:1400,end:1600,color:"#1e8449",blurb:"人文主义与艺术科学的黄金时代，光耀欧洲。"},
+    {id:"divided",group:"近世",name:"分裂时期",start:1600,end:1861,color:"#148f77",blurb:"外族与教皇分治，巴洛克艺术与科学仍有辉煌。"},
+    {id:"kingdom_it",group:"近现代",name:"意大利王国",start:1861,end:1946,color:"#117a65",blurb:"“复兴运动”完成统一，后经法西斯与二战。"},
+    {id:"republic_it",group:"近现代",name:"意大利共和国",start:1946,end:2026,present:true,color:"#0e6251",blurb:"战后共和，工业、设计与文化强国。"}
   ],
   rulers:{
+    kingdom:[
+      {id:"romulus",hao:"罗慕路斯",name:"罗慕路斯",start:-771,end:-717,rel:"",bio:"传说中罗马的建立者与首位国王。"},
+      {id:"servius",hao:"塞尔维乌斯",name:"塞尔维乌斯·图利乌斯",start:-578,end:-535,rel:"",bio:"推行户籍与军制改革的第六位罗马王。"}
+    ],
     republic:[
       {id:"scipio",hao:"大西庇阿",name:"西庇阿·阿非利加努斯",start:-236,end:-183,rel:"",bio:"扎马之战击败汉尼拔，终结第二次布匿战争。"},
+      {id:"pompey",hao:"庞培",name:"格奈乌斯·庞培",start:-106,end:-48,rel:"",bio:"“伟大的”庞培，与凯撒结盟又内战相争。"},
       {id:"caesar",hao:"尤利乌斯·凯撒",name:"盖乌斯·尤利乌斯·凯撒",start:-100,end:-44,rel:"",bio:"高卢征服者，跨过卢比孔河，独裁而遇刺。"}
     ],
     empire:[
@@ -18,11 +28,21 @@ window.ROME = {
       {id:"trajan",hao:"图拉真",name:"图拉真",start:53,end:117,rel:"",bio:"“最佳元首”，帝国疆域达到极盛。"},
       {id:"hadrian",hao:"哈德良",name:"哈德良",start:76,end:138,rel:"",bio:"巡视帝国、修筑长城，五贤帝之一。"},
       {id:"marcusaurelius",hao:"马可·奥勒留",name:"马可·奥勒留",start:121,end:180,rel:"",bio:"“哲人皇帝”，著《沉思录》，五贤帝之末。"},
+      {id:"diocletian",hao:"戴克里先",name:"戴克里先",start:244,end:311,rel:"",bio:"创四帝共治，重整帝国于危机之后。"},
       {id:"constantine",hao:"君士坦丁大帝",name:"君士坦丁一世",start:272,end:337,rel:"",bio:"承认基督教，迁都君士坦丁堡。"}
     ],
-    byzantine:[
-      {id:"justinian",hao:"查士丁尼一世",name:"查士丁尼",start:482,end:565,rel:"",bio:"编《民法大全》，重建圣索菲亚大教堂，收复失地。"},
-      {id:"basil2",hao:"巴西尔二世",name:"巴西尔二世",start:958,end:1025,rel:"",bio:"“保加利亚人屠夫”，拜占庭中兴之君。"}
+    west:[{id:"romulusaug",hao:"奥古斯图卢斯",name:"罗慕路斯·奥古斯图卢斯",start:461,end:511,rel:"",bio:"末代西罗马皇帝，476年被废，西罗马告终。"}],
+    early_medieval:[
+      {id:"theodoric",hao:"狄奥多里克",name:"狄奥多里克大帝",start:454,end:526,rel:"",bio:"东哥特王，治意大利，定都拉文纳，文治清明。"},
+      {id:"justinian",hao:"查士丁尼一世",name:"查士丁尼",start:482,end:565,rel:"",bio:"编《民法大全》，一度收复意大利，重建圣索菲亚大教堂。"}
+    ],
+    communes:[{id:"innocent3",hao:"英诺森三世",name:"教皇英诺森三世",start:1161,end:1216,rel:"",bio:"中世纪权势最盛的教皇，教权凌驾王权。"}],
+    renaissance:[{id:"lorenzo",hao:"洛伦佐·美第奇",name:"“伟大的”洛伦佐",start:1449,end:1492,rel:"",bio:"佛罗伦萨实际统治者，文艺复兴的伟大赞助人。"}],
+    kingdom_it:[
+      {id:"cavour",hao:"加富尔",name:"加富尔伯爵",start:1810,end:1861,rel:"",bio:"统一运动的政治设计师，意大利王国首任首相。"},
+      {id:"garibaldi",hao:"加里波第",name:"朱塞佩·加里波第",start:1807,end:1882,rel:"",bio:"“红衫军”统帅，千人远征促成统一。"},
+      {id:"vittorio2",hao:"埃马努埃莱二世",name:"维托里奥·埃马努埃莱二世",start:1820,end:1878,rel:"",bio:"意大利统一后的首位国王。"},
+      {id:"mussolini",hao:"墨索里尼",name:"贝尼托·墨索里尼",start:1883,end:1945,rel:"",bio:"法西斯独裁者，引意大利入二战。"}
     ]
   },
   figures:{
@@ -36,9 +56,59 @@ window.ROME = {
       {id:"f_seneca",name:"塞内卡",field:"思想",start:-4,end:65,bio:"斯多葛派哲人，尼禄之师。"},
       {id:"f_pliny",name:"老普林尼",field:"科技",start:23,end:79,bio:"《自然史》百科全书，殁于维苏威火山。"},
       {id:"f_tacitus",name:"塔西佗",field:"史学",start:56,end:120,bio:"《编年史》《历史》，罗马最伟大的史学家。"}
+    ],
+    early_medieval:[
+      {id:"f_boethius",name:"波爱修斯",field:"思想",start:477,end:524,bio:"《哲学的慰藉》，连接古典与中世纪的哲人。"},
+      {id:"f_benedict",name:"本笃",field:"思想",start:480,end:547,bio:"西方修道制度的奠基者，本笃会《会规》。"}
+    ],
+    communes:[
+      {id:"f_francis",name:"圣方济各",field:"思想",start:1181,end:1226,bio:"方济各会创始人，倡清贫与博爱。"},
+      {id:"f_aquinas",name:"托马斯·阿奎那",field:"思想",start:1225,end:1274,bio:"经院哲学集大成者，《神学大全》。"},
+      {id:"f_marcopolo",name:"马可·波罗",field:"其他",start:1254,end:1324,bio:"威尼斯旅行家，《马可·波罗游记》连通东西。"},
+      {id:"f_dante",name:"但丁",field:"文学",start:1265,end:1321,bio:"《神曲》，意大利语与近代文学的奠基者。"},
+      {id:"f_giotto",name:"乔托",field:"艺术",start:1267,end:1337,bio:"文艺复兴绘画的先驱，写实之风开创者。"},
+      {id:"f_petrarch",name:"彼特拉克",field:"文学",start:1304,end:1374,bio:"“人文主义之父”，十四行诗大家。"},
+      {id:"f_boccaccio",name:"薄伽丘",field:"文学",start:1313,end:1375,bio:"《十日谈》，欧洲近代小说的先声。"}
+    ],
+    renaissance:[
+      {id:"f_brunelleschi",name:"布鲁内莱斯基",field:"艺术",start:1377,end:1446,bio:"佛罗伦萨大教堂穹顶的设计者，发明线性透视。"},
+      {id:"f_botticelli",name:"波提切利",field:"艺术",start:1445,end:1510,bio:"《维纳斯的诞生》《春》，优雅的线条大师。"},
+      {id:"f_columbus",name:"哥伦布",field:"其他",start:1451,end:1506,bio:"热那亚航海家，1492年抵达美洲。"},
+      {id:"f_davinci",name:"达·芬奇",field:"艺术",start:1452,end:1519,bio:"《蒙娜丽莎》，艺术与科学兼通的旷世全才。"},
+      {id:"f_machiavelli",name:"马基雅维利",field:"思想",start:1469,end:1527,bio:"《君主论》，近代政治学的开创者。"},
+      {id:"f_michelangelo",name:"米开朗基罗",field:"艺术",start:1475,end:1564,bio:"《大卫》与西斯廷天顶画，雕塑与绘画巨匠。"},
+      {id:"f_raphael",name:"拉斐尔",field:"艺术",start:1483,end:1520,bio:"《雅典学院》，盛期文艺复兴的和谐典范。"}
+    ],
+    divided:[
+      {id:"f_galileo",name:"伽利略",field:"科技",start:1564,end:1642,bio:"“近代科学之父”，望远镜观天，倡日心说。"},
+      {id:"f_caravaggio",name:"卡拉瓦乔",field:"艺术",start:1571,end:1610,bio:"以强烈明暗对比革新绘画的巴洛克大师。"},
+      {id:"f_bernini",name:"贝尔尼尼",field:"艺术",start:1598,end:1680,bio:"巴洛克雕塑与建筑巨匠，圣彼得广场柱廊。"},
+      {id:"f_vivaldi",name:"维瓦尔第",field:"艺术",start:1678,end:1741,bio:"巴洛克作曲家，《四季》。"}
+    ],
+    kingdom_it:[
+      {id:"f_verdi",name:"威尔第",field:"艺术",start:1813,end:1901,bio:"歌剧巨匠，《茶花女》《阿依达》，统一运动的音乐象征。"},
+      {id:"f_puccini",name:"普契尼",field:"艺术",start:1858,end:1924,bio:"《图兰朵》《波希米亚人》，抒情歌剧大师。"},
+      {id:"f_montessori",name:"蒙特梭利",field:"思想",start:1870,end:1952,bio:"蒙台梭利教育法的创立者。"},
+      {id:"f_marconi",name:"马可尼",field:"科技",start:1874,end:1937,bio:"无线电报的发明者，诺贝尔物理学奖。"}
+    ],
+    republic_it:[
+      {id:"f_montale",name:"蒙塔莱",field:"文学",start:1896,end:1981,bio:"隐逸派诗人，诺贝尔文学奖得主。"},
+      {id:"f_fermi",name:"费米",field:"科技",start:1901,end:1954,bio:"实现首座核反应堆，“原子能之父”。"},
+      {id:"f_fellini",name:"费里尼",field:"艺术",start:1920,end:1993,bio:"电影大师，《甜蜜的生活》《八部半》。"}
     ]
   },
   relations:{
-    empire:[{a:"f_seneca",b:"nero",label:"师徒"}]
+    republic:[{a:"pompey",b:"caesar",label:"敌对"}],
+    empire:[{a:"f_seneca",b:"nero",label:"师徒"}],
+    early_medieval:[{a:"theodoric",b:"f_boethius",label:"君臣"}],
+    communes:[{a:"f_petrarch",b:"f_boccaccio",label:"挚友"}],
+    renaissance:[
+      {a:"lorenzo",b:"f_michelangelo",label:"庇护"},
+      {a:"lorenzo",b:"f_botticelli",label:"庇护"}
+    ],
+    kingdom_it:[
+      {a:"garibaldi",b:"cavour",label:"同盟"},
+      {a:"vittorio2",b:"cavour",label:"君臣"}
+    ]
   }
 };

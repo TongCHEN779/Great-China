@@ -2,26 +2,38 @@
 window.DENMARK = {
   periods:[
     {id:"viking_dk",group:"古代",name:"维京时代",start:793,end:1066,color:"#85c1e9",blurb:"北欧海盗纵横四海，克努特建北海帝国。"},
-    {id:"medieval_dk",group:"中世纪",name:"中世纪丹麦",start:1066,end:1397,color:"#5dade2",blurb:"基督教王国确立，向波罗的海扩张。"},
+    {id:"medieval_dk",group:"中世纪",name:"中世纪丹麦",start:1066,end:1397,color:"#5dade2",blurb:"基督教王国确立，瓦尔德马诸王向波罗的海扩张。"},
     {id:"kalmar",group:"中世纪",name:"卡尔马联盟",start:1397,end:1523,color:"#3498db",blurb:"丹麦、挪威、瑞典共主联盟，玛格丽特一世主导。"},
     {id:"denmark_norway",group:"近世",name:"丹麦-挪威",start:1523,end:1814,color:"#2874a6",blurb:"双王国联合，克里斯蒂安四世大兴土木。"},
-    {id:"modern_dk",group:"近现代",name:"现代丹麦",start:1814,end:2026,color:"#1b4f72",blurb:"君主立宪的福利国家，文学与科学有声于世。"}
+    {id:"modern_dk",group:"近现代",name:"现代丹麦",start:1814,end:2026,present:true,color:"#1b4f72",blurb:"君主立宪的福利国家，文学与科学有声于世。"}
   ],
   rulers:{
     viking_dk:[
       {id:"gorm",hao:"老戈姆",name:"老戈姆",start:900,end:958,rel:"",bio:"有据可考最早的丹麦国王。"},
+      {id:"harald",hao:"蓝牙王",name:"哈拉尔·蓝牙",start:910,end:986,rel:"",bio:"统一丹麦并使之基督教化，蓝牙技术以其命名。"},
       {id:"cnut",hao:"克努特大帝",name:"克努特",start:990,end:1035,rel:"",bio:"统治英格兰、丹麦、挪威的北海帝国之主。"}
     ],
+    medieval_dk:[{id:"valdemar1",hao:"瓦尔德马一世",name:"瓦尔德马大帝",start:1131,end:1182,rel:"",bio:"结束内战、复兴王国，丹麦中世纪的强盛之始。"}],
     kalmar:[{id:"margaret1",hao:"玛格丽特一世",name:"玛格丽特一世",start:1353,end:1412,rel:"",bio:"缔造卡尔马联盟，北欧女政治家。"}],
-    denmark_norway:[{id:"christian4",hao:"克里斯蒂安四世",name:"克里斯蒂安四世",start:1577,end:1648,rel:"",bio:"在位逾半世纪，营建城市，丹麦文化的黄金期。"}]
+    denmark_norway:[{id:"christian4",hao:"克里斯蒂安四世",name:"克里斯蒂安四世",start:1577,end:1648,rel:"",bio:"在位逾半世纪，营建城市，丹麦文化的黄金期。"}],
+    modern_dk:[
+      {id:"christian9",hao:"克里斯蒂安九世",name:"克里斯蒂安九世",start:1818,end:1906,rel:"",bio:"“欧洲岳父”，子女联姻遍及欧洲王室。"},
+      {id:"margrethe2",hao:"玛格丽特二世",name:"玛格丽特二世",start:1940,end:2026,rel:"",bio:"在位逾半世纪的女王，2024年退位。"}
+    ]
   },
   figures:{
     denmark_norway:[{id:"f_tycho",name:"第谷·布拉赫",field:"科技",start:1546,end:1601,bio:"精密天文观测家，为开普勒定律奠定数据基础。"}],
     modern_dk:[
       {id:"f_andersen",name:"安徒生",field:"文学",start:1805,end:1875,bio:"童话之王，《海的女儿》《丑小鸭》。"},
       {id:"f_kierkegaard",name:"克尔凯郭尔",field:"思想",start:1813,end:1855,bio:"存在主义先驱。"},
+      {id:"f_nielsen",name:"卡尔·尼尔森",field:"艺术",start:1865,end:1931,bio:"丹麦最重要的作曲家，六部交响曲。"},
       {id:"f_bohr",name:"尼尔斯·玻尔",field:"科技",start:1885,end:1962,bio:"原子结构与量子力学奠基者之一。"}
     ]
   },
-  relations:{}
+  relations:{
+    viking_dk:[
+      {a:"gorm",b:"harald",label:"父子"},
+      {a:"harald",b:"cnut",label:"祖孙"}
+    ]
+  }
 };

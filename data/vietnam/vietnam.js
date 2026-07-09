@@ -1,24 +1,75 @@
 // 越南 · Vietnam
 window.VIETNAM = {
   periods:[
-    {id:"chinese_rule_vn",group:"古代",name:"北属时期",start:-111,end:938,color:"#f1948a",blurb:"长期为中国郡县，938年白藤江之战后独立。"},
-    {id:"ly_vn",group:"中世纪",name:"李朝",start:1009,end:1225,color:"#ec7063",blurb:"定都升龙（河内），佛教兴盛，制度渐备。"},
-    {id:"tran_vn",group:"中世纪",name:"陈朝",start:1225,end:1400,color:"#e74c3c",blurb:"三度击退蒙元入侵，越南的英雄时代。"},
-    {id:"le_vn",group:"近世",name:"后黎朝",start:1428,end:1789,color:"#cb4335",blurb:"黎利抗明复国，儒学与《洪德法典》。"},
-    {id:"nguyen_vn",group:"近现代",name:"阮朝",start:1802,end:1945,color:"#a93226",blurb:"最后一个王朝，后沦为法国殖民地。"},
-    {id:"modern_vn",group:"近现代",name:"现代越南",start:1945,end:2026,color:"#922b21",blurb:"独立、战争与统一，当代越南。"}
+    {id:"chinese_rule_vn",group:"古代",name:"北属时期",start:-111,end:938,color:"#f1948a",blurb:"长期为中国郡县，间有起义，938年白藤江之战后独立。"},
+    {id:"ngo_dinh_le",group:"中世纪",name:"吴丁前黎",start:939,end:1009,color:"#ee8377",blurb:"吴权立国、丁部领称帝（大瞿越），前黎抗宋，独立立国之始。"},
+    {id:"ly_vn",group:"中世纪",name:"李朝",start:1009,end:1225,color:"#ec7063",blurb:"定都升龙（河内），定国号大越，佛教兴盛，制度渐备。"},
+    {id:"tran_vn",group:"中世纪",name:"陈朝",start:1225,end:1400,color:"#e74c3c",blurb:"三度击退蒙元入侵，创喃字，越南的英雄时代。"},
+    {id:"le_vn",group:"近世",name:"后黎朝",start:1428,end:1789,color:"#cb4335",blurb:"黎利抗明复国，黎圣宗盛世，《洪德法典》与儒学。"},
+    {id:"tayson",group:"近世",name:"西山朝",start:1778,end:1802,color:"#bd3b2c",blurb:"西山起义推翻旧政，光中帝阮惠大破清军。"},
+    {id:"nguyen_vn",group:"近现代",name:"阮朝",start:1802,end:1945,color:"#a93226",blurb:"最后一个王朝，定国号越南，后沦为法国殖民地。"},
+    {id:"modern_vn",group:"近现代",name:"现代越南",start:1945,end:2026,color:"#922b21",blurb:"独立、抗法抗美战争与统一，当代越南。"}
   ],
   rulers:{
-    ly_vn:[{id:"lythaito",hao:"李太祖",name:"李公蕴",start:974,end:1028,rel:"",bio:"李朝开国之君，迁都升龙。"}],
-    tran_vn:[{id:"trannhantong",hao:"陈仁宗",name:"陈昑",start:1258,end:1308,rel:"",bio:"两度领导抗元胜利，后出家创竹林禅派。"}],
-    le_vn:[{id:"leloi",hao:"黎太祖",name:"黎利",start:1385,end:1433,rel:"",bio:"蓝山起义十年抗明，复国立后黎朝。"}],
-    nguyen_vn:[{id:"gialong",hao:"嘉隆帝",name:"阮福映",start:1762,end:1820,rel:"",bio:"统一越南，定国号“越南”，建阮朝。"}],
+    chinese_rule_vn:[
+      {id:"trieuda",hao:"赵佗",name:"赵佗",start:-240,end:-137,rel:"",bio:"南越国开创者，越南史书列为本国先代君王。"},
+      {id:"lybi",hao:"李南帝",name:"李贲",start:503,end:548,rel:"",bio:"起兵逐梁，建万春国称帝，短暂独立。"}
+    ],
+    ngo_dinh_le:[
+      {id:"ngoquyen",hao:"吴权",name:"吴权",start:897,end:944,rel:"",bio:"白藤江以木桩大破南汉水军，结束北属、立吴朝。"},
+      {id:"dinhbolinh",hao:"丁部领",name:"丁部领",start:924,end:979,rel:"",bio:"平定十二使君，建大瞿越，越南首位称帝者。"},
+      {id:"lehoan",hao:"黎桓",name:"黎桓",start:941,end:1005,rel:"",bio:"前黎朝开国之君，击退宋军南侵。"}
+    ],
+    ly_vn:[
+      {id:"lythaito",hao:"李太祖",name:"李公蕴",start:974,end:1028,rel:"",bio:"李朝开国之君，迁都升龙。"},
+      {id:"lythanhtong",hao:"李圣宗",name:"李日尊",start:1023,end:1072,rel:"",bio:"定国号“大越”，兴文庙、崇儒学。"},
+      {id:"lynhantong",hao:"李仁宗",name:"李乾德",start:1066,end:1128,rel:"",bio:"在位五十余年，开科举，李朝极盛。"}
+    ],
+    tran_vn:[
+      {id:"tranthaitong",hao:"陈太宗",name:"陈煚",start:1218,end:1277,rel:"",bio:"陈朝开国之君，首挫蒙古入侵。"},
+      {id:"trannhantong",hao:"陈仁宗",name:"陈昑",start:1258,end:1308,rel:"",bio:"两度领导抗元胜利，后出家创竹林禅派。"}
+    ],
+    le_vn:[
+      {id:"leloi",hao:"黎太祖",name:"黎利",start:1385,end:1433,rel:"",bio:"蓝山起义十年抗明，复国立后黎朝。"},
+      {id:"lethanhtong",hao:"黎圣宗",name:"黎思诚",start:1442,end:1497,rel:"",bio:"后黎盛世之君，颁《洪德法典》，拓土南疆。"}
+    ],
+    tayson:[{id:"quangtrung",hao:"光中帝",name:"阮惠",start:1753,end:1792,rel:"",bio:"西山三杰之一，玉回—栋多之战大破清军，惜英年早逝。"}],
+    nguyen_vn:[
+      {id:"gialong",hao:"嘉隆帝",name:"阮福映",start:1762,end:1820,rel:"",bio:"统一越南，定国号“越南”，建阮朝。"},
+      {id:"minhmang",hao:"明命帝",name:"阮福晈",start:1791,end:1841,rel:"",bio:"中央集权、修典章，阮朝鼎盛而趋保守。"}
+    ],
     modern_vn:[{id:"hochiminh",hao:"胡志明",name:"胡志明",start:1890,end:1969,rel:"",bio:"越南独立运动领袖，民主共和国缔造者。"}]
   },
   figures:{
     chinese_rule_vn:[{id:"f_trung",name:"二征夫人",field:"军事",start:14,end:43,bio:"征侧、征贰姐妹起义抗汉，越南民族英雄。"}],
-    tran_vn:[{id:"f_tranhungdao",name:"陈兴道",field:"军事",start:1228,end:1300,bio:"三退蒙元的名将，《檄将士文》传世。"}],
-    nguyen_vn:[{id:"f_nguyendu",name:"阮攸",field:"文学",start:1766,end:1820,bio:"《金云翘传》，越南文学的巅峰。"}]
+    ly_vn:[{id:"f_lythuongkiet",name:"李常杰",field:"军事",start:1019,end:1105,bio:"名将，先发制人破宋，传世《南国山河》被誉“独立宣言”。"}],
+    tran_vn:[
+      {id:"f_tranhungdao",name:"陈兴道",field:"军事",start:1228,end:1300,bio:"三退蒙元的名将，《檄将士文》传世。"},
+      {id:"f_chuvanan",name:"朱文安",field:"思想",start:1292,end:1370,bio:"儒学大师与教育家，“越南的师表”。"}
+    ],
+    le_vn:[
+      {id:"f_nguyentrai",name:"阮廌",field:"文学",start:1380,end:1442,bio:"黎利首席谋臣，《平吴大诰》，文武兼资的民族英雄。"},
+      {id:"f_nguyenbinhkhiem",name:"阮秉谦",field:"思想",start:1491,end:1585,bio:"理学名儒与预言诗人，世称“白云居士”。"}
+    ],
+    nguyen_vn:[
+      {id:"f_nguyendu",name:"阮攸",field:"文学",start:1766,end:1820,bio:"《金云翘传》，越南文学的巅峰。"},
+      {id:"f_hoxuanhuong",name:"胡春香",field:"文学",start:1772,end:1822,bio:"以喃字写诗的传奇女诗人，“喃诗女王”。"}
+    ],
+    modern_vn:[{id:"f_vonguyengiap",name:"武元甲",field:"军事",start:1911,end:2013,bio:"奠边府战役的统帅，抗法抗美的一代名将。"}]
   },
-  relations:{}
+  relations:{
+    ngo_dinh_le:[{a:"lehoan",b:"dinhbolinh",label:"权臣"}],
+    ly_vn:[
+      {a:"lythaito",b:"lythanhtong",label:"祖孙"},
+      {a:"lythanhtong",b:"lynhantong",label:"父子"},
+      {a:"lynhantong",b:"f_lythuongkiet",label:"君臣"}
+    ],
+    tran_vn:[
+      {a:"tranthaitong",b:"trannhantong",label:"祖孙"},
+      {a:"trannhantong",b:"f_tranhungdao",label:"君臣"}
+    ],
+    le_vn:[{a:"leloi",b:"f_nguyentrai",label:"君臣"}],
+    nguyen_vn:[{a:"gialong",b:"minhmang",label:"父子"}],
+    modern_vn:[{a:"hochiminh",b:"f_vonguyengiap",label:"战友"}]
+  }
 };

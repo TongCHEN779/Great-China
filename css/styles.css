@@ -23,7 +23,11 @@ header.site h1{
 header.site .sub{margin-top:9px; color:var(--red); letter-spacing:.5em; font-size:.88rem; text-indent:.5em;}
 header.site .rule{width:120px; height:3px; margin:14px auto 0;
   background:linear-gradient(90deg,transparent,var(--gold),transparent);}
-#region-bar{margin-top:14px; display:flex; gap:8px; justify-content:center; align-items:center; flex-wrap:wrap;}
+#region-bar{margin-top:14px; display:flex; flex-direction:column; gap:7px; align-items:center;}
+.rb-top{display:flex; justify-content:center;}
+.rb-row{display:flex; align-items:flex-start; gap:8px; max-width:900px;}
+.rb-row .cont-tag{flex:none; width:2.6em; text-align:right; padding-top:5px; margin:0;}
+.rb-countries{display:flex; flex-wrap:wrap; gap:6px; justify-content:flex-start;}
 .region-btn{border:1px solid var(--line); background:rgba(255,255,255,.5); color:var(--ink);
   border-radius:16px; padding:4px 14px; font-size:.82rem; cursor:pointer; letter-spacing:.05em;}
 .region-btn.active{background:var(--red); color:var(--paper); border-color:var(--red);}

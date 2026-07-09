@@ -2,32 +2,87 @@
 window.ARAB = {
   periods:[
     {id:"prophetic",group:"早期",name:"先知时代",start:610,end:632,color:"#82e0aa",blurb:"穆罕默德传教，伊斯兰教兴起于阿拉伯半岛。"},
-    {id:"rashidun",group:"哈里发",name:"正统哈里发",start:632,end:661,color:"#58d68d",blurb:"四大哈里发时期，阿拉伯迅速扩张。"},
+    {id:"rashidun",group:"哈里发",name:"正统哈里发",start:632,end:661,color:"#58d68d",blurb:"四大哈里发时期，阿拉伯迅速征服波斯、叙利亚与埃及。"},
     {id:"umayyad",group:"哈里发",name:"倭马亚王朝",start:661,end:750,color:"#2ecc71",blurb:"定都大马士革，疆域西抵伊比利亚、东达中亚。"},
-    {id:"abbasid",group:"哈里发",name:"阿拔斯王朝",start:750,end:1258,color:"#28b463",blurb:"定都巴格达，“智慧宫”，伊斯兰文明的黄金时代。"}
+    {id:"abbasid",group:"哈里发",name:"阿拔斯王朝",start:750,end:1258,color:"#28b463",blurb:"定都巴格达，“智慧宫”，伊斯兰文明的黄金时代。"},
+    {id:"ayyubid_mamluk",group:"中世纪",name:"阿尤布·马穆鲁克",start:1171,end:1517,color:"#229954",blurb:"萨拉丁收复耶路撒冷，马穆鲁克阻遏蒙古与十字军，开罗成为伊斯兰中心。"},
+    {id:"ottoman_arab",group:"近世",name:"奥斯曼治下",start:1517,end:1918,color:"#1e8449",blurb:"阿拉伯诸地纳入奥斯曼帝国，后期民族复兴（纳赫达）萌动。"},
+    {id:"modern_arab",group:"近现代",name:"现代阿拉伯",start:1918,end:2026,present:true,color:"#196f3d",blurb:"奥斯曼瓦解后阿拉伯民族国家兴起，阿拉伯国家联盟，当代阿拉伯世界。"}
   ],
   rulers:{
     prophetic:[{id:"muhammad",hao:"穆罕默德",name:"先知穆罕默德",start:570,end:632,rel:"",bio:"伊斯兰教先知，统一阿拉伯半岛。"}],
     rashidun:[
-      {id:"abubakr",hao:"阿布·伯克尔",name:"阿布·伯克尔",start:573,end:634,rel:"",bio:"首位哈里发，稳定并扩展新生的伊斯兰国家。"},
-      {id:"umar",hao:"欧麦尔",name:"欧麦尔",start:584,end:644,rel:"",bio:"第二任哈里发，征服波斯与埃及，制度奠基。"},
+      {id:"abubakr",hao:"阿布·伯克尔",name:"阿布·伯克尔",start:573,end:634,rel:"",bio:"首位哈里发，平定叛乱，稳定新生的伊斯兰国家。"},
+      {id:"umar",hao:"欧麦尔",name:"欧麦尔",start:584,end:644,rel:"",bio:"第二任哈里发，征服波斯与埃及，创制度与历法。"},
+      {id:"uthman",hao:"奥斯曼",name:"奥斯曼",start:579,end:656,rel:"",bio:"第三任哈里发，编定《古兰经》定本。"},
       {id:"ali",hao:"阿里",name:"阿里",start:601,end:661,rel:"",bio:"先知堂弟兼女婿，第四任哈里发，什叶派尊为首位伊玛目。"}
     ],
-    umayyad:[{id:"muawiya",hao:"穆阿维叶",name:"穆阿维叶一世",start:602,end:680,rel:"",bio:"倭马亚王朝奠基者，定都大马士革。"}],
+    umayyad:[
+      {id:"muawiya",hao:"穆阿维叶",name:"穆阿维叶一世",start:602,end:680,rel:"",bio:"倭马亚王朝奠基者，定都大马士革。"},
+      {id:"abdalmalik",hao:"阿卜杜勒·马利克",name:"阿卜杜勒·马利克",start:646,end:705,rel:"",bio:"统一币制与行政，兴建岩石圆顶清真寺。"},
+      {id:"walid1",hao:"瓦利德一世",name:"瓦利德一世",start:668,end:715,rel:"",bio:"帝国极盛，征服西班牙与中亚，建大马士革清真寺。"},
+      {id:"umar2",hao:"欧麦尔二世",name:"欧麦尔二世",start:682,end:720,rel:"",bio:"以虔敬公正著称的改革者，“第五位正统哈里发”。"}
+    ],
     abbasid:[
       {id:"mansur",hao:"曼苏尔",name:"曼苏尔",start:714,end:775,rel:"",bio:"营建巴格达，阿拔斯王朝真正的奠基者。"},
       {id:"harun",hao:"哈伦·拉希德",name:"哈伦·拉希德",start:763,end:809,rel:"",bio:"黄金时代的象征，《一千零一夜》中的哈里发。"},
-      {id:"mamun",hao:"马蒙",name:"马蒙",start:786,end:833,rel:"",bio:"扩建“智慧宫”，大兴翻译运动。"}
+      {id:"mamun",hao:"马蒙",name:"马蒙",start:786,end:833,rel:"",bio:"扩建“智慧宫”，大兴翻译运动，庇护科学。"}
+    ],
+    ayyubid_mamluk:[
+      {id:"saladin",hao:"萨拉丁",name:"萨拉丁",start:1137,end:1193,rel:"",bio:"阿尤布王朝创立者，哈丁之战收复耶路撒冷，骑士精神的象征。"},
+      {id:"baybars",hao:"拜巴尔一世",name:"拜巴尔",start:1223,end:1277,rel:"",bio:"马穆鲁克苏丹，艾因贾鲁大破蒙古，重创十字军。"}
+    ],
+    ottoman_arab:[
+      {id:"muhammadali",hao:"穆罕默德·阿里",name:"穆罕默德·阿里帕夏",start:1769,end:1849,rel:"",bio:"埃及总督，推行军事与工业改革，近代埃及的奠基者。"}
+    ],
+    modern_arab:[
+      {id:"faisal1",hao:"费萨尔一世",name:"费萨尔一世",start:1885,end:1933,rel:"",bio:"领导阿拉伯大起义，后为伊拉克国王，阿拉伯民族主义旗帜。"},
+      {id:"nasser",hao:"纳赛尔",name:"贾迈勒·阿卜杜勒·纳赛尔",start:1918,end:1970,rel:"",bio:"埃及总统，泛阿拉伯主义领袖，收归苏伊士运河。"}
     ]
   },
   figures:{
+    rashidun:[{id:"f_khalid",name:"哈立德",field:"军事",start:585,end:642,bio:"“安拉之剑”，攻无不克的名将，奠定征服叙利亚、波斯。"}],
+    umayyad:[
+      {id:"f_tariq",name:"塔里克",field:"军事",start:670,end:720,bio:"渡海征服西班牙，直布罗陀（塔里克山）以其命名。"},
+      {id:"f_hasanbasri",name:"哈桑·巴士里",field:"思想",start:642,end:728,bio:"早期神学与禁欲主义大师，苏菲思想的源头之一。"}
+    ],
     abbasid:[
-      {id:"f_khwarizmi",name:"花拉子米",field:"科技",start:780,end:850,bio:"代数学之父，“算法”一词源自其名。"},
-      {id:"f_alfarabi",name:"法拉比",field:"思想",start:872,end:950,bio:"“第二导师”，融合希腊哲学与伊斯兰思想。"},
+      {id:"f_khwarizmi",name:"花拉子米",field:"科技",start:780,end:850,bio:"代数学之父，“算法(algorithm)”一词源自其名。"},
+      {id:"f_kindi",name:"肯迪",field:"思想",start:801,end:873,bio:"“阿拉伯人的哲学家”，最早融汇希腊哲学者。"},
+      {id:"f_jahiz",name:"贾希兹",field:"文学",start:776,end:869,bio:"阿拉伯散文大师，《动物志》，博识而机趣。"},
+      {id:"f_tabari",name:"塔巴里",field:"史学",start:839,end:923,bio:"《历代先知与帝王史》，伊斯兰史学奠基之作。"},
       {id:"f_razi",name:"拉齐",field:"科技",start:854,end:925,bio:"临床医学大师，首辨天花与麻疹。"},
+      {id:"f_alfarabi",name:"法拉比",field:"思想",start:872,end:950,bio:"“第二导师”，融合希腊哲学与伊斯兰思想。"},
       {id:"f_ibnalhaytham",name:"伊本·海赛姆",field:"科技",start:965,end:1040,bio:"光学之父，奠定实验科学方法。"},
       {id:"f_ibnsina",name:"伊本·西那",field:"科技",start:980,end:1037,bio:"阿维森纳，《医典》影响东西方数百年。"}
+    ],
+    ayyubid_mamluk:[
+      {id:"f_ibnnafis",name:"伊本·纳菲斯",field:"科技",start:1213,end:1288,bio:"最早描述肺循环的医学家，早于欧洲三百年。"},
+      {id:"f_ibnkhaldun",name:"伊本·赫勒敦",field:"史学",start:1332,end:1406,bio:"《历史绪论》，社会学与历史哲学的开创者。"}
+    ],
+    ottoman_arab:[
+      {id:"f_tahtawi",name:"塔哈塔维",field:"思想",start:1801,end:1873,bio:"阿拉伯文艺复兴（纳赫达）先驱，倡教育与翻译。"}
+    ],
+    modern_arab:[
+      {id:"f_gibran",name:"纪伯伦",field:"文学",start:1883,end:1931,bio:"《先知》作者，享誉世界的黎巴嫩诗人与画家。"},
+      {id:"f_ummkulthum",name:"乌姆·库勒苏姆",field:"艺术",start:1898,end:1975,bio:"“阿拉伯之星”，二十世纪最伟大的阿拉伯歌唱家。"},
+      {id:"f_mahfouz",name:"马哈福兹",field:"文学",start:1911,end:2006,bio:"纳吉布·马哈福兹，首位阿拉伯语诺贝尔文学奖得主。"}
     ]
   },
-  relations:{}
+  relations:{
+    rashidun:[
+      {a:"abubakr",b:"umar",label:"挚友"},
+      {a:"f_khalid",b:"abubakr",label:"君臣"}
+    ],
+    umayyad:[
+      {a:"abdalmalik",b:"walid1",label:"父子"},
+      {a:"abdalmalik",b:"umar2",label:"叔侄"},
+      {a:"f_tariq",b:"walid1",label:"君臣"}
+    ],
+    abbasid:[
+      {a:"mansur",b:"harun",label:"祖孙"},
+      {a:"harun",b:"mamun",label:"父子"},
+      {a:"mamun",b:"f_khwarizmi",label:"庇护"}
+    ]
+  }
 };

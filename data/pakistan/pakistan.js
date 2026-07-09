@@ -2,17 +2,44 @@
 window.PAKISTAN = {
   periods:[
     {id:"indus_pak",group:"古代",name:"印度河文明",start:-2600,end:-1900,color:"#a2d9ce",blurb:"哈拉帕与摩亨佐-达罗即在今巴基斯坦境内。"},
-    {id:"gandhara",group:"古代",name:"犍陀罗",start:-500,end:500,color:"#73c6b6",blurb:"佛教艺术中心，希腊化与印度风格交融。"},
-    {id:"islamic_pk",group:"中世纪",name:"伊斯兰与莫卧儿",start:711,end:1857,color:"#45b39d",blurb:"伊斯兰传入并扎根，莫卧儿统治时期。"},
-    {id:"british_pk",group:"近现代",name:"英属时期",start:1858,end:1947,color:"#16a085",blurb:"英属印度的一部分，穆斯林民族意识觉醒。"},
+    {id:"gandhara",group:"古代",name:"犍陀罗",start:-500,end:500,color:"#73c6b6",blurb:"塔克西拉与白沙瓦一带的佛教艺术中心，希腊化与印度风格交融。"},
+    {id:"islamic_pk",group:"中世纪",name:"伊斯兰与莫卧儿",start:711,end:1857,color:"#45b39d",blurb:"711年信德被征服，伊斯兰扎根，苏菲文化与旁遮普诗歌兴盛。"},
+    {id:"british_pk",group:"近现代",name:"英属时期",start:1858,end:1947,color:"#16a085",blurb:"英属印度的一部分，穆斯林教育与民族意识觉醒。"},
     {id:"pakistan_modern",group:"近现代",name:"巴基斯坦",start:1947,end:2026,color:"#0e6251",blurb:"1947年从英属印度分治独立建国。"}
   ],
   rulers:{
-    pakistan_modern:[{id:"jinnah",hao:"真纳",name:"穆罕默德·阿里·真纳",start:1876,end:1948,rel:"",bio:"“国父”，巴基斯坦建国的缔造者。"}]
+    gandhara:[{id:"kanishka",hao:"迦腻色伽",name:"迦腻色伽一世",start:78,end:150,rel:"",bio:"贵霜帝国雄主，定都白沙瓦，大兴佛教、召集结集。"}],
+    islamic_pk:[{id:"qasim",hao:"本·卡西姆",name:"穆罕默德·本·卡西姆",start:695,end:715,rel:"",bio:"倭马亚青年名将，征服信德，将伊斯兰带入南亚。"}],
+    pakistan_modern:[
+      {id:"jinnah",hao:"真纳",name:"穆罕默德·阿里·真纳",start:1876,end:1948,rel:"",bio:"“国父”，巴基斯坦建国的缔造者，首任总督。"},
+      {id:"liaquat",hao:"利雅卡特·汗",name:"利雅卡特·阿里·汗",start:1895,end:1951,rel:"",bio:"巴基斯坦首任总理，真纳的左膀右臂，遇刺身亡。"}
+    ]
   },
   figures:{
-    british_pk:[{id:"f_iqbal",name:"伊克巴尔",field:"思想",start:1877,end:1938,bio:"诗人哲学家，“巴基斯坦精神之父”。"}],
-    pakistan_modern:[{id:"f_salam",name:"阿卜杜勒·萨拉姆",field:"科技",start:1926,end:1996,bio:"理论物理学家，首位穆斯林诺贝尔科学奖得主。"}]
+    gandhara:[
+      {id:"f_panini",name:"波你尼",field:"思想",start:-520,end:-460,bio:"梵语语法学家，生于犍陀罗地区，《八篇书》奠定语言学范式。"},
+      {id:"f_asanga",name:"无著",field:"思想",start:300,end:370,bio:"生于白沙瓦的瑜伽行派创始人，大乘佛学巨匠。"},
+      {id:"f_vasubandhu",name:"世亲",field:"思想",start:320,end:400,bio:"无著之弟，《俱舍论》《唯识论》，佛教哲学集大成者。"}
+    ],
+    islamic_pk:[
+      {id:"f_hujwiri",name:"阿里·胡吉维里",field:"思想",start:1009,end:1077,bio:"拉合尔苏菲圣者“数据·甘吉·巴赫什”，著《揭幕》。"},
+      {id:"f_bullehshah",name:"布莱·沙",field:"文学",start:1680,end:1757,bio:"旁遮普苏菲诗圣，以质朴诗篇讽世传道。"},
+      {id:"f_warisshah",name:"瓦利斯·沙",field:"文学",start:1722,end:1798,bio:"旁遮普叙事诗《希尔与兰杰哈》的作者。"}
+    ],
+    british_pk:[
+      {id:"f_syedahmad",name:"赛义德·艾哈迈德·汗",field:"思想",start:1817,end:1898,bio:"阿里格尔运动领袖，倡穆斯林现代教育的改革家。"},
+      {id:"f_iqbal",name:"伊克巴尔",field:"思想",start:1877,end:1938,bio:"诗人哲学家，最早提出建立穆斯林国家的构想，“巴基斯坦精神之父”。"}
+    ],
+    pakistan_modern:[
+      {id:"f_faiz",name:"法伊兹",field:"文学",start:1911,end:1984,bio:"法伊兹·艾哈迈德·法伊兹，最伟大的乌尔都语诗人之一。"},
+      {id:"f_salam",name:"阿卜杜勒·萨拉姆",field:"科技",start:1926,end:1996,bio:"理论物理学家，首位穆斯林诺贝尔科学奖得主。"},
+      {id:"f_nusrat",name:"努斯拉特",field:"艺术",start:1948,end:1997,bio:"努斯拉特·法特赫·阿里·汗，卡瓦利音乐大师，享誉世界。"},
+      {id:"f_malala",name:"马拉拉",field:"其他",start:1997,end:2026,present:true,bio:"为女童教育发声，最年轻的诺贝尔和平奖得主。"}
+    ]
   },
-  relations:{}
+  relations:{
+    gandhara:[{a:"f_asanga",b:"f_vasubandhu",label:"兄弟"}],
+    islamic_pk:[{a:"f_bullehshah",b:"f_warisshah",label:"诗友"}],
+    pakistan_modern:[{a:"jinnah",b:"liaquat",label:"同志"}]
+  }
 };

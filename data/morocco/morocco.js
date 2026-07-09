@@ -1,24 +1,37 @@
 // 摩洛哥 · Morocco
 window.MOROCCO = {
   periods:[
-    {id:"mauretania",group:"古代",name:"古代毛里塔尼亚",start:-110,end:429,color:"#f0b27a",blurb:"柏柏尔王国与罗马属地。"},
-    {id:"islamic_ma",group:"中世纪",name:"伊斯兰诸王朝",start:788,end:1549,color:"#e59866",blurb:"伊德里斯、阿尔摩拉维、阿尔摩哈德、马林诸王朝。"},
+    {id:"mauretania",group:"古代",name:"古代毛里塔尼亚",start:-110,end:429,color:"#f0b27a",blurb:"柏柏尔王国与罗马属地，学识之君尤巴二世。"},
+    {id:"islamic_ma",group:"中世纪",name:"伊斯兰诸王朝",start:788,end:1549,color:"#e59866",blurb:"伊德里斯、阿尔摩拉维、阿尔摩哈德、马林诸王朝，学术鼎盛。"},
     {id:"sharifian",group:"近世",name:"萨阿德·阿拉维",start:1549,end:1912,color:"#dc7633",blurb:"谢里夫王朝时期，抵御奥斯曼与欧洲，保持独立。"},
-    {id:"protectorate_ma",group:"近现代",name:"保护国时期",start:1912,end:1956,color:"#ca6f1e",blurb:"法国与西班牙保护国。"},
-    {id:"morocco_modern",group:"近现代",name:"摩洛哥王国",start:1956,end:2026,color:"#a04000",blurb:"1956年独立，君主立宪王国。"}
+    {id:"protectorate_ma",group:"近现代",name:"保护国时期",start:1912,end:1956,color:"#ca6f1e",blurb:"法国与西班牙保护国，民族独立运动兴起。"},
+    {id:"morocco_modern",group:"近现代",name:"摩洛哥王国",start:1956,end:2026,present:true,color:"#a04000",blurb:"1956年独立，君主立宪王国。"}
   ],
   rulers:{
+    mauretania:[{id:"juba2",hao:"尤巴二世",name:"尤巴二世",start:-52,end:23,rel:"",bio:"博学的柏柏尔客王，兴学术与贸易。"}],
     islamic_ma:[
       {id:"idris1",hao:"伊德里斯一世",name:"伊德里斯一世",start:745,end:791,rel:"",bio:"伊德里斯王朝创立者，摩洛哥建国象征。"},
+      {id:"tashfin",hao:"塔什芬",name:"优素福·伊本·塔什芬",start:1009,end:1106,rel:"",bio:"阿尔摩拉维王朝雄主，营建马拉喀什，统辖西非至西班牙。"},
       {id:"yaqub_ma",hao:"曼苏尔",name:"雅各布·曼苏尔",start:1160,end:1199,rel:"",bio:"阿尔摩哈德王朝盛世之君，兴建拉巴特。"}
     ],
-    sharifian:[{id:"almansur_ma",hao:"艾哈迈德·曼苏尔",name:"艾哈迈德·曼苏尔",start:1549,end:1603,rel:"",bio:"萨阿德王朝盛世，击退葡萄牙，通商远及西非。"}]
+    sharifian:[
+      {id:"almansur_ma",hao:"艾哈迈德·曼苏尔",name:"艾哈迈德·曼苏尔",start:1549,end:1603,rel:"",bio:"萨阿德王朝盛世，击退葡萄牙，通商远及西非。"},
+      {id:"moulayismail",hao:"穆莱·伊斯梅尔",name:"穆莱·伊斯梅尔",start:1645,end:1727,rel:"",bio:"阿拉维强主，营建梅克内斯，统一并强盛摩洛哥。"}
+    ],
+    morocco_modern:[
+      {id:"mohammed5",hao:"穆罕默德五世",name:"穆罕默德五世",start:1909,end:1961,rel:"",bio:"领导独立运动，现代摩洛哥王国的奠基者。"},
+      {id:"hassan2",hao:"哈桑二世",name:"哈桑二世",start:1929,end:1999,rel:"",bio:"在位近四十年，巩固王权，主导现代化。"}
+    ]
   },
   figures:{
     islamic_ma:[
       {id:"f_ibntufail",name:"伊本·图菲利",field:"思想",start:1105,end:1185,bio:"哲学家，《哈义·本·叶格赞》哲理小说。"},
-      {id:"f_ibnbattuta",name:"伊本·白图泰",field:"其他",start:1304,end:1369,bio:"史上最伟大的旅行家之一，游历三大洲十万公里。"}
-    ]
+      {id:"f_ibnbattuta",name:"伊本·白图泰",field:"其他",start:1304,end:1369,bio:"史上最伟大的旅行家之一，游历三大洲十万公里。"},
+      {id:"f_leoafricanus",name:"利奥·阿非利加努斯",field:"史学",start:1494,end:1554,bio:"地理学家，《非洲志》向欧洲介绍北非与撒哈拉。"}
+    ],
+    morocco_modern:[{id:"f_mernissi",name:"梅尔尼西",field:"思想",start:1940,end:2015,bio:"社会学家与女性主义作家，享誉世界。"}]
   },
-  relations:{}
+  relations:{
+    morocco_modern:[{a:"mohammed5",b:"hassan2",label:"父子"}]
+  }
 };

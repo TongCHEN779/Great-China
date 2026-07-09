@@ -3,17 +3,30 @@ window.CHILE = {
   periods:[
     {id:"pre_colonial_cl",group:"古代",name:"前殖民时代",start:-3000,end:1540,color:"#aed6f1",blurb:"马普切等原住民世居，长期抵抗外来征服。"},
     {id:"colonial_cl",group:"近世",name:"西属殖民",start:1540,end:1818,color:"#7fb3d5",blurb:"西班牙都督辖区，与马普切人长期对峙。"},
-    {id:"republic_cl",group:"近现代",name:"智利共和国",start:1818,end:2026,color:"#2e86c1",blurb:"1818年独立，安第斯与太平洋之间的狭长国度。"}
+    {id:"republic_cl",group:"近现代",name:"智利共和国",start:1818,end:2026,present:true,color:"#2e86c1",blurb:"1818年独立，安第斯与太平洋之间的狭长国度。"}
   ],
   rulers:{
-    colonial_cl:[{id:"lautaro",hao:"拉乌塔罗",name:"拉乌塔罗",start:1534,end:1557,rel:"",bio:"马普切战争领袖，屡挫西班牙征服军。"}],
-    republic_cl:[{id:"ohiggins",hao:"奥希金斯",name:"贝尔纳多·奥希金斯",start:1778,end:1842,rel:"",bio:"智利“独立之父”，首位国家元首。"}]
+    colonial_cl:[
+      {id:"lautaro",hao:"拉乌塔罗",name:"拉乌塔罗",start:1534,end:1557,rel:"",bio:"马普切战争领袖，屡挫西班牙征服军。"},
+      {id:"caupolican",hao:"卡乌波利坎",name:"卡乌波利坎",start:1500,end:1558,rel:"",bio:"马普切总酋长，抵抗西班牙的英雄。"}
+    ],
+    republic_cl:[
+      {id:"ohiggins",hao:"奥希金斯",name:"贝尔纳多·奥希金斯",start:1778,end:1842,rel:"",bio:"智利“独立之父”，首位国家元首。"},
+      {id:"allende",hao:"阿连德",name:"萨尔瓦多·阿连德",start:1908,end:1973,rel:"",bio:"民选的社会主义总统，在政变中殉职。"}
+    ]
   },
   figures:{
     republic_cl:[
       {id:"f_mistral",name:"米斯特拉尔",field:"文学",start:1889,end:1957,bio:"加夫列拉·米斯特拉尔，拉美首位诺贝尔文学奖得主。"},
-      {id:"f_neruda",name:"聂鲁达",field:"文学",start:1904,end:1973,bio:"巴勃罗·聂鲁达，二十世纪最伟大的诗人之一，诺贝尔奖。"}
+      {id:"f_neruda",name:"聂鲁达",field:"文学",start:1904,end:1973,bio:"巴勃罗·聂鲁达，二十世纪最伟大的诗人之一，诺贝尔奖。"},
+      {id:"f_nicanorparra",name:"尼卡诺尔·帕拉",field:"文学",start:1914,end:2018,bio:"“反诗歌”的开创者，影响拉美现代诗。"},
+      {id:"f_violetaparra",name:"比奥莱塔·帕拉",field:"艺术",start:1917,end:1967,bio:"民谣音乐家，《感谢生活》，新歌运动之母。"}
     ]
   },
-  relations:{}
+  relations:{
+    republic_cl:[
+      {a:"f_mistral",b:"f_neruda",label:"师承"},
+      {a:"f_nicanorparra",b:"f_violetaparra",label:"兄妹"}
+    ]
+  }
 };

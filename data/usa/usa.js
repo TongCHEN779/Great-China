@@ -4,27 +4,58 @@ window.USA = {
     {id:"colonial",group:"殖民地",name:"殖民地时期",start:1607,end:1776,color:"#aeb6bf",blurb:"英属十三殖民地，清教移民与自治传统。"},
     {id:"founding",group:"建国",name:"建国时期",start:1776,end:1865,color:"#7f8c9a",blurb:"独立宣言、联邦宪法，西进扩张与南北战争。"},
     {id:"gilded",group:"崛起",name:"镀金与进步时代",start:1865,end:1945,color:"#5d6d7e",blurb:"工业化跃升，发明浪潮，两次大战跻身强国。"},
-    {id:"modern_us",group:"现代",name:"现代",start:1945,end:2026,color:"#34495e",blurb:"战后超级大国，科技、文化与社会变革。"}
+    {id:"modern_us",group:"现代",name:"现代",start:1945,end:2026,present:true,color:"#34495e",blurb:"战后超级大国，太空竞赛、民权运动与科技文化变革。"}
   ],
   rulers:{
     founding:[
       {id:"washington",hao:"华盛顿",name:"乔治·华盛顿",start:1732,end:1799,rel:"",bio:"独立战争统帅，首任总统，“国父”。"},
+      {id:"adams",hao:"约翰·亚当斯",name:"约翰·亚当斯",start:1735,end:1826,rel:"",bio:"独立运动领袖，第二任总统。"},
       {id:"jefferson",hao:"杰斐逊",name:"托马斯·杰斐逊",start:1743,end:1826,rel:"",bio:"《独立宣言》主要起草者，第三任总统。"},
+      {id:"hamilton",hao:"汉密尔顿",name:"亚历山大·汉密尔顿",start:1755,end:1804,rel:"",bio:"首任财政部长，联邦金融体系的缔造者。"},
+      {id:"madison",hao:"麦迪逊",name:"詹姆斯·麦迪逊",start:1751,end:1836,rel:"",bio:"“宪法之父”，第四任总统。"},
       {id:"lincoln",hao:"林肯",name:"亚伯拉罕·林肯",start:1809,end:1865,rel:"",bio:"领导南北战争，解放黑奴，维护联邦。"}
     ],
-    gilded:[{id:"fdr",hao:"罗斯福",name:"富兰克林·罗斯福",start:1882,end:1945,rel:"",bio:"新政应对大萧条，领导美国参与二战。"}]
-  },
-  figures:{
-    founding:[{id:"f_franklin",name:"富兰克林",field:"科技",start:1706,end:1790,bio:"避雷针与电学，政治家、外交家与思想家。"}],
     gilded:[
-      {id:"f_edison",name:"爱迪生",field:"科技",start:1847,end:1931,bio:"电灯、留声机等千余项发明，“发明大王”。"},
-      {id:"f_twain",name:"马克·吐温",field:"文学",start:1835,end:1910,bio:"《汤姆·索亚历险记》，美国文学的代表。"},
-      {id:"f_tesla",name:"特斯拉",field:"科技",start:1856,end:1943,bio:"交流电系统与无线电先驱（移居美国）。"}
+      {id:"teddyroosevelt",hao:"老罗斯福",name:"西奥多·罗斯福",start:1858,end:1919,rel:"",bio:"进步时代改革者，反托拉斯与国家公园。"},
+      {id:"wilson",hao:"威尔逊",name:"伍德罗·威尔逊",start:1856,end:1924,rel:"",bio:"领导美国参加一战，倡国际联盟。"},
+      {id:"fdr",hao:"罗斯福",name:"富兰克林·罗斯福",start:1882,end:1945,rel:"",bio:"新政应对大萧条，领导美国参与二战。"}
     ],
     modern_us:[
-      {id:"f_einstein",name:"爱因斯坦",field:"科技",start:1879,end:1955,bio:"相对论奠基者，20世纪最伟大的物理学家（后移居美国）。"},
-      {id:"f_mlk",name:"马丁·路德·金",field:"政治",start:1929,end:1968,bio:"民权运动领袖，“我有一个梦想”。"}
+      {id:"eisenhower",hao:"艾森豪威尔",name:"艾森豪威尔",start:1890,end:1969,rel:"",bio:"二战盟军统帅，后任总统，主导战后繁荣。"},
+      {id:"kennedy",hao:"肯尼迪",name:"约翰·肯尼迪",start:1917,end:1963,rel:"",bio:"新边疆与登月计划的推动者，遇刺身亡。"},
+      {id:"reagan",hao:"里根",name:"罗纳德·里根",start:1911,end:2004,rel:"",bio:"冷战后期总统，其任内苏东剧变。"}
     ]
   },
-  relations:{}
+  figures:{
+    founding:[
+      {id:"f_franklin",name:"富兰克林",field:"科技",start:1706,end:1790,bio:"避雷针与电学，政治家、外交家与思想家。"},
+      {id:"f_paine",name:"托马斯·潘恩",field:"思想",start:1737,end:1809,bio:"《常识》点燃独立革命，启蒙政论家。"}
+    ],
+    gilded:[
+      {id:"f_emerson",name:"爱默生",field:"思想",start:1803,end:1882,bio:"超验主义领袖，美国精神的思想奠基者。"},
+      {id:"f_whitman",name:"惠特曼",field:"文学",start:1819,end:1892,bio:"《草叶集》，自由诗与美国精神的歌者。"},
+      {id:"f_twain",name:"马克·吐温",field:"文学",start:1835,end:1910,bio:"《汤姆·索亚历险记》，美国文学的代表。"},
+      {id:"f_edison",name:"爱迪生",field:"科技",start:1847,end:1931,bio:"电灯、留声机等千余项发明，“发明大王”。"},
+      {id:"f_tesla",name:"特斯拉",field:"科技",start:1856,end:1943,bio:"交流电系统与无线电先驱（移居美国）。"},
+      {id:"f_wright",name:"莱特兄弟",field:"科技",start:1867,end:1912,bio:"发明并试飞世界首架动力飞机。"}
+    ],
+    modern_us:[
+      {id:"f_hemingway",name:"海明威",field:"文学",start:1899,end:1961,bio:"《老人与海》，诺贝尔文学奖，“冰山理论”。"},
+      {id:"f_disney",name:"迪士尼",field:"艺术",start:1901,end:1966,bio:"动画与主题乐园的开创者。"},
+      {id:"f_einstein",name:"爱因斯坦",field:"科技",start:1879,end:1955,bio:"相对论奠基者，20世纪最伟大的物理学家（后移居美国）。"},
+      {id:"f_feynman",name:"费曼",field:"科技",start:1918,end:1988,bio:"量子电动力学大师，诺贝尔物理学奖。"},
+      {id:"f_mlk",name:"马丁·路德·金",field:"政治",start:1929,end:1968,bio:"民权运动领袖，“我有一个梦想”。"},
+      {id:"f_armstrong",name:"阿姆斯特朗",field:"科技",start:1930,end:2012,bio:"人类首位登上月球的宇航员。"}
+    ]
+  },
+  relations:{
+    founding:[
+      {a:"jefferson",b:"hamilton",label:"政敌"},
+      {a:"washington",b:"hamilton",label:"提携"}
+    ],
+    gilded:[
+      {a:"f_edison",b:"f_tesla",label:"敌对"},
+      {a:"teddyroosevelt",b:"fdr",label:"族亲"}
+    ]
+  }
 };

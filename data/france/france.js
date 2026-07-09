@@ -1,39 +1,84 @@
 // 法国 · France
 window.FRANCE = {
   periods:[
-    {id:"franks",group:"中世纪",name:"法兰克王国",start:481,end:843,color:"#a9cce3",blurb:"克洛维立国，查理曼加冕，加洛林文艺复兴。"},
+    {id:"franks",group:"中世纪",name:"法兰克王国",start:481,end:843,color:"#a9cce3",blurb:"克洛维立国，查理·马特御敌，查理曼加冕，加洛林文艺复兴。"},
     {id:"capet",group:"中世纪",name:"卡佩王朝",start:987,end:1328,color:"#7fb3d5",blurb:"王权渐兴，哥特建筑，巴黎大学与十字军。"},
-    {id:"valois",group:"中世纪",name:"瓦卢瓦王朝",start:1328,end:1589,color:"#5499c7",blurb:"百年战争与圣女贞德，文艺复兴传入法国。"},
-    {id:"bourbon",group:"近世",name:"波旁王朝",start:1589,end:1792,color:"#2e86c1",blurb:"路易十四“太阳王”，绝对君主制与凡尔赛。"},
-    {id:"revolution",group:"近现代",name:"大革命与帝国",start:1792,end:1815,color:"#2471a3",blurb:"法国大革命，共和与拿破仑帝国，撼动欧洲。"},
-    {id:"modernfr",group:"近现代",name:"近现代法国",start:1815,end:2026,color:"#1a5276",blurb:"复辟、共和与两次大战，走向现代共和国。"}
+    {id:"valois",group:"中世纪",name:"瓦卢瓦王朝",start:1328,end:1589,color:"#5499c7",blurb:"百年战争与圣女贞德，文艺复兴与人文主义传入法国。"},
+    {id:"bourbon",group:"近世",name:"波旁王朝",start:1589,end:1792,color:"#2e86c1",blurb:"太阳王与凡尔赛，绝对君主制，启蒙思想勃兴。"},
+    {id:"revolution",group:"近现代",name:"大革命与帝国",start:1792,end:1815,color:"#2471a3",blurb:"法国大革命，共和、恐怖统治与拿破仑帝国，撼动欧洲。"},
+    {id:"modernfr",group:"近现代",name:"近现代法国",start:1815,end:2026,present:true,color:"#1a5276",blurb:"复辟、共和与两次大战，走向现代共和国，文化璀璨。"}
   ],
   rulers:{
     franks:[
       {id:"clovis",hao:"克洛维一世",name:"克洛维",start:466,end:511,rel:"",bio:"统一法兰克，皈依天主教，墨洛温王朝奠基。"},
+      {id:"charlesmartel",hao:"查理·马特",name:"查理·马特",start:688,end:741,rel:"",bio:"图尔战役阻遏阿拉伯北进，加洛林家族崛起。"},
       {id:"charlemagne",hao:"查理曼",name:"查理大帝",start:748,end:814,rel:"",bio:"“欧洲之父”，800年加冕为罗马人皇帝。"}
     ],
-    capet:[{id:"louis9",hao:"路易九世",name:"圣路易",start:1214,end:1270,rel:"",bio:"公正虔诚，两次东征，被封圣。"}],
-    valois:[{id:"francis1",hao:"弗朗索瓦一世",name:"弗朗索瓦一世",start:1494,end:1547,rel:"",bio:"文艺复兴君主，庇护达·芬奇，兴建卢浮宫。"}],
-    bourbon:[{id:"louis14",hao:"路易十四",name:"路易十四",start:1638,end:1715,rel:"",bio:"“朕即国家”，在位七十二年，君主专制巅峰。"}],
-    revolution:[{id:"napoleon",hao:"拿破仑",name:"拿破仑·波拿巴",start:1769,end:1821,rel:"",bio:"从革命将领到法兰西皇帝，横扫欧洲，颁《民法典》。"}],
-    modernfr:[{id:"degaulle",hao:"戴高乐",name:"夏尔·戴高乐",start:1890,end:1970,rel:"",bio:"“自由法国”领袖，第五共和国缔造者。"}]
+    capet:[
+      {id:"philip2fr",hao:"腓力二世",name:"腓力二世·奥古斯都",start:1165,end:1223,rel:"",bio:"大幅扩张王领、强化王权，巴黎城建的推动者。"},
+      {id:"louis9",hao:"路易九世",name:"圣路易",start:1214,end:1270,rel:"",bio:"公正虔诚，两次东征，被封圣。"}
+    ],
+    valois:[
+      {id:"charles7",hao:"查理七世",name:"查理七世",start:1403,end:1461,rel:"",bio:"在贞德辅佐下扭转百年战争，收复失地。"},
+      {id:"francis1",hao:"弗朗索瓦一世",name:"弗朗索瓦一世",start:1494,end:1547,rel:"",bio:"文艺复兴君主，庇护达·芬奇，兴建卢浮宫。"}
+    ],
+    bourbon:[
+      {id:"henry4",hao:"亨利四世",name:"亨利四世",start:1553,end:1610,rel:"",bio:"颁《南特敕令》终结宗教战争，波旁王朝开创者。"},
+      {id:"louis14",hao:"路易十四",name:"路易十四",start:1638,end:1715,rel:"",bio:"“朕即国家”，在位七十二年，君主专制巅峰。"},
+      {id:"louis16",hao:"路易十六",name:"路易十六",start:1754,end:1793,rel:"",bio:"大革命中被废，上断头台，波旁王朝一度终结。"}
+    ],
+    revolution:[
+      {id:"robespierre",hao:"罗伯斯庇尔",name:"罗伯斯庇尔",start:1758,end:1794,rel:"",bio:"雅各宾派领袖，恐怖统治的推手，终亦丧于断头台。"},
+      {id:"napoleon",hao:"拿破仑",name:"拿破仑·波拿巴",start:1769,end:1821,rel:"",bio:"从革命将领到法兰西皇帝，横扫欧洲，颁《民法典》。"}
+    ],
+    modernfr:[
+      {id:"napoleon3",hao:"拿破仑三世",name:"路易·拿破仑",start:1808,end:1873,rel:"",bio:"第二共和总统而后称帝，主持巴黎现代化改造。"},
+      {id:"degaulle",hao:"戴高乐",name:"夏尔·戴高乐",start:1890,end:1970,rel:"",bio:"“自由法国”领袖，第五共和国缔造者。"}
+    ]
   },
   figures:{
+    franks:[{id:"f_gregorytours",name:"图尔的格雷戈里",field:"史学",start:538,end:594,bio:"《法兰克人史》，墨洛温时代的主要史料。"}],
+    capet:[{id:"f_abelard",name:"阿伯拉尔",field:"思想",start:1079,end:1142,bio:"经院哲学家、逻辑学家，与哀绿绮思的爱情传世。"}],
+    valois:[
+      {id:"f_joan",name:"圣女贞德",field:"军事",start:1412,end:1431,bio:"奥尔良少女，扭转百年战争，被处火刑后封圣。"},
+      {id:"f_rabelais",name:"拉伯雷",field:"文学",start:1494,end:1553,bio:"《巨人传》，文艺复兴人文主义的讽刺巨著。"},
+      {id:"f_montaigne",name:"蒙田",field:"思想",start:1533,end:1592,bio:"《随笔集》，开创随笔文体的怀疑主义者。"}
+    ],
     bourbon:[
       {id:"f_descartes",name:"笛卡尔",field:"思想",start:1596,end:1650,bio:"“我思故我在”，近代哲学与解析几何之父。"},
+      {id:"f_moliere",name:"莫里哀",field:"文学",start:1622,end:1673,bio:"喜剧大师，《伪君子》《悭吝人》。"},
+      {id:"f_pascal",name:"帕斯卡",field:"科技",start:1623,end:1662,bio:"数学与物理天才，兼哲人，《思想录》。"},
+      {id:"f_montesquieu",name:"孟德斯鸠",field:"思想",start:1689,end:1755,bio:"《论法的精神》，三权分立学说。"},
       {id:"f_voltaire",name:"伏尔泰",field:"思想",start:1694,end:1778,bio:"启蒙泰斗，倡自由与理性，讽刺时弊。"},
-      {id:"f_rousseau",name:"卢梭",field:"思想",start:1712,end:1778,bio:"《社会契约论》，人民主权思想。"}
+      {id:"f_rousseau",name:"卢梭",field:"思想",start:1712,end:1778,bio:"《社会契约论》，人民主权思想。"},
+      {id:"f_diderot",name:"狄德罗",field:"思想",start:1713,end:1784,bio:"《百科全书》主编，启蒙运动的组织者。"}
     ],
-    revolution:[{id:"f_lavoisier",name:"拉瓦锡",field:"科技",start:1743,end:1794,bio:"“近代化学之父”，确立质量守恒，命名氧气。"}],
+    revolution:[
+      {id:"f_lavoisier",name:"拉瓦锡",field:"科技",start:1743,end:1794,bio:"“近代化学之父”，确立质量守恒，命名氧气。"},
+      {id:"f_david",name:"大卫",field:"艺术",start:1748,end:1825,bio:"新古典主义画家，《马拉之死》，拿破仑的宫廷画师。"},
+      {id:"f_laplace",name:"拉普拉斯",field:"科技",start:1749,end:1827,bio:"天体力学与概率论巨匠，“法国的牛顿”。"}
+    ],
     modernfr:[
+      {id:"f_balzac",name:"巴尔扎克",field:"文学",start:1799,end:1850,bio:"《人间喜剧》，批判现实主义的丰碑。"},
       {id:"f_hugo",name:"雨果",field:"文学",start:1802,end:1885,bio:"《悲惨世界》《巴黎圣母院》，浪漫主义文豪。"},
+      {id:"f_dumas",name:"大仲马",field:"文学",start:1802,end:1870,bio:"《三个火枪手》《基督山伯爵》，通俗小说大师。"},
       {id:"f_pasteur",name:"巴斯德",field:"科技",start:1822,end:1895,bio:"微生物学奠基，巴氏消毒与疫苗。"},
       {id:"f_monet",name:"莫奈",field:"艺术",start:1840,end:1926,bio:"印象派代表，《日出·印象》。"},
-      {id:"f_curie",name:"居里夫人",field:"科技",start:1867,end:1934,bio:"放射性研究，两获诺贝尔奖的传奇科学家。"}
+      {id:"f_rodin",name:"罗丹",field:"艺术",start:1840,end:1917,bio:"雕塑大师，《思想者》《加莱义民》。"},
+      {id:"f_curie",name:"居里夫人",field:"科技",start:1867,end:1934,bio:"放射性研究，两获诺贝尔奖的传奇科学家。"},
+      {id:"f_sartre",name:"萨特",field:"思想",start:1905,end:1980,bio:"存在主义哲学家与作家，《存在与虚无》。"}
     ]
   },
   relations:{
-    bourbon:[{a:"f_voltaire",b:"f_rousseau",label:"论敌"}]
+    franks:[{a:"charlesmartel",b:"charlemagne",label:"祖孙"}],
+    capet:[{a:"philip2fr",b:"louis9",label:"祖孙"}],
+    valois:[{a:"charles7",b:"f_joan",label:"君臣"}],
+    bourbon:[
+      {a:"henry4",b:"louis14",label:"后裔"},
+      {a:"f_voltaire",b:"f_rousseau",label:"论敌"},
+      {a:"f_diderot",b:"f_voltaire",label:"同道"}
+    ],
+    revolution:[{a:"napoleon",b:"f_david",label:"君臣"}],
+    modernfr:[{a:"f_hugo",b:"f_dumas",label:"文友"}]
   }
 };

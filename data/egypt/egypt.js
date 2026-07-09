@@ -1,11 +1,14 @@
-// 古埃及 · Egypt
+// 埃及 · Egypt
 window.EGYPT = {
   periods:[
     {id:"early_egypt",group:"古代",name:"早王朝",start:-3100,end:-2686,color:"#f9e79f",blurb:"上下埃及统一，象形文字与法老王权确立。"},
     {id:"old_kingdom",group:"古代",name:"古王国",start:-2686,end:-2181,color:"#f7dc6f",blurb:"“金字塔时代”，胡夫大金字塔与狮身人面像。"},
     {id:"middle_kingdom",group:"古代",name:"中王国",start:-2055,end:-1650,color:"#f4d03f",blurb:"重新统一，文学繁荣，向努比亚扩张。"},
     {id:"new_kingdom",group:"古代",name:"新王国",start:-1550,end:-1069,color:"#f1c40f",blurb:"帝国鼎盛，图特摩斯、拉美西斯，帝王谷。"},
-    {id:"ptolemaic",group:"古典",name:"后期·托勒密",start:-664,end:-30,color:"#d4ac0d",blurb:"波斯、希腊相继统治，终于克利奥帕特拉，并入罗马。"}
+    {id:"ptolemaic",group:"古典",name:"后期·托勒密",start:-664,end:-30,color:"#d4ac0d",blurb:"波斯、希腊相继统治，终于克利奥帕特拉，并入罗马。"},
+    {id:"roman_egypt",group:"古典",name:"罗马·拜占庭",start:-30,end:641,color:"#c9a227",blurb:"罗马帝国的粮仓，亚历山大学术与早期基督教中心。"},
+    {id:"islamic_egypt",group:"中世纪",name:"伊斯兰埃及",start:641,end:1517,color:"#b7950b",blurb:"阿拉伯征服，法蒂玛建开罗与爱资哈尔，马穆鲁克鼎盛。"},
+    {id:"ottoman_modern",group:"近现代",name:"奥斯曼与现代",start:1517,end:2026,present:true,color:"#9a7d0a",blurb:"奥斯曼行省，穆罕默德·阿里改革，独立后的现代埃及。"}
   ],
   rulers:{
     early_egypt:[{id:"narmer",hao:"纳尔迈",name:"纳尔迈",start:-3150,end:-3100,rel:"",bio:"传说统一上下埃及的首位法老。"}],
@@ -21,12 +24,32 @@ window.EGYPT = {
     ptolemaic:[
       {id:"ptolemy1",hao:"托勒密一世",name:"托勒密·索特尔",start:-367,end:-283,rel:"",bio:"亚历山大部将，托勒密王朝奠基者，建亚历山大图书馆。"},
       {id:"cleopatra",hao:"克利奥帕特拉七世",name:"克利奥帕特拉",start:-69,end:-30,rel:"",bio:"托勒密末代女王，联结凯撒与安东尼，殉国。"}
+    ],
+    islamic_egypt:[
+      {id:"amribnalas",hao:"阿慕尔",name:"阿慕尔·本·阿斯",start:585,end:664,rel:"",bio:"率军征服埃及，建旧开罗（福斯塔特）。"},
+      {id:"almuizz",hao:"穆仪兹",name:"穆仪兹",start:932,end:975,rel:"",bio:"法蒂玛哈里发，建开罗与爱资哈尔清真寺。"}
+    ],
+    ottoman_modern:[
+      {id:"farouk",hao:"法鲁克",name:"法鲁克一世",start:1920,end:1965,rel:"",bio:"埃及末代国王，1952年革命后退位。"},
+      {id:"sadat",hao:"萨达特",name:"安瓦尔·萨达特",start:1918,end:1981,rel:"",bio:"埃及总统，与以色列媾和，诺贝尔和平奖，遇刺身亡。"}
     ]
   },
   figures:{
     old_kingdom:[{id:"f_imhotep",name:"印和阗",field:"科技",start:-2650,end:-2600,bio:"阶梯金字塔的设计者，建筑与医学先驱，后世神化。"}],
     new_kingdom:[{id:"f_nefertiti",name:"纳芙蒂蒂",field:"其他",start:-1370,end:-1330,bio:"埃赫那吞王后，以彩绘半身像闻名的绝世美后。"}],
-    ptolemaic:[{id:"f_eratosthenes",name:"埃拉托斯特尼",field:"科技",start:-276,end:-194,bio:"亚历山大图书馆馆长，首次测算地球周长。"}]
+    ptolemaic:[{id:"f_eratosthenes",name:"埃拉托斯特尼",field:"科技",start:-276,end:-194,bio:"亚历山大图书馆馆长，首次测算地球周长。"}],
+    roman_egypt:[{id:"f_hypatia",name:"希帕蒂娅",field:"科技",start:355,end:415,bio:"亚历山大的女数学家与哲学家，殉于教派冲突。"}],
+    islamic_egypt:[{id:"f_maqrizi",name:"麦格里齐",field:"史学",start:1364,end:1442,bio:"最重要的埃及史学家，详载开罗的历史地理。"}],
+    ottoman_modern:[
+      {id:"f_shawqi",name:"邵基",field:"文学",start:1868,end:1932,bio:"“诗人王子”，现代阿拉伯诗歌的复兴者。"},
+      {id:"f_tahahussein",name:"塔哈·侯赛因",field:"文学",start:1889,end:1973,bio:"“阿拉伯文学之泰斗”，倡教育与现代化。"}
+    ]
   },
-  relations:{}
+  relations:{
+    new_kingdom:[
+      {a:"hatshepsut",b:"thutmose3",label:"摄政"},
+      {a:"akhenaten",b:"tutankhamun",label:"父子"}
+    ],
+    ptolemaic:[{a:"ptolemy1",b:"cleopatra",label:"后裔"}]
+  }
 };
