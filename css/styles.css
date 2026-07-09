@@ -1,0 +1,108 @@
+:root{
+  --ink:#2b2118; --paper:#f5efe3; --paper2:#efe6d3;
+  --gold:#b8860b; --red:#9c2b2b; --line:#d8cbb0;
+  --shadow:0 6px 24px rgba(60,40,20,.18);
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",'Noto Serif SC',serif;
+  background:
+    radial-gradient(circle at 20% 6%, #faf5ea 0%, transparent 40%),
+    radial-gradient(circle at 90% 92%, #f0e6d0 0%, transparent 45%),
+    var(--paper);
+  color:var(--ink); min-height:100vh;
+}
+a{color:inherit;text-decoration:none;}
+
+header.site{text-align:center; padding:30px 16px 12px;}
+header.site h1{
+  margin:0; font-size:2.4rem; letter-spacing:.35em; text-indent:.35em;
+  font-family:'Noto Serif SC',"STKaiti","KaiTi",serif; font-weight:700;
+}
+header.site .sub{margin-top:9px; color:var(--red); letter-spacing:.5em; font-size:.88rem; text-indent:.5em;}
+header.site .rule{width:120px; height:3px; margin:14px auto 0;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+#region-bar{margin-top:14px; display:flex; gap:8px; justify-content:center; align-items:center; flex-wrap:wrap;}
+.region-btn{border:1px solid var(--line); background:rgba(255,255,255,.5); color:var(--ink);
+  border-radius:16px; padding:4px 14px; font-size:.82rem; cursor:pointer; letter-spacing:.05em;}
+.region-btn.active{background:var(--red); color:var(--paper); border-color:var(--red);}
+.region-soon{color:#b9a888; font-size:.78rem; letter-spacing:.05em; border:1px dashed var(--line);
+  border-radius:16px; padding:4px 12px;}
+
+.wrap{max-width:1180px; margin:0 auto; padding:8px 20px 60px;}
+.crumb{font-size:.9rem; color:#7a6a52; margin:8px 4px 16px; letter-spacing:.05em;}
+.crumb a{color:var(--red); border-bottom:1px dotted var(--red);}
+.crumb .sep{margin:0 8px; color:#b9a888;}
+
+.tl-hint{text-align:center; color:#8a7a60; font-size:.85rem; margin-bottom:10px;}
+.timeline-shell{
+  background:rgba(255,255,255,.35); border:1px solid var(--line);
+  border-radius:14px; box-shadow:var(--shadow); padding:12px; overflow-x:auto;
+}
+#tl{display:flex; justify-content:center;}
+svg{display:block;}
+.dyn-band{cursor:pointer; transition:opacity .2s;}
+.dyn-band:hover{opacity:.8;}
+.dyn-label{font-size:14px; fill:#fff; font-weight:700; pointer-events:none; letter-spacing:.08em;}
+.dyn-yr{font-size:10.5px; fill:rgba(255,255,255,.85); pointer-events:none;}
+.grp-txt{font-weight:700; letter-spacing:.15em; pointer-events:none;}
+.era-tick{stroke:#cdbf9f; stroke-width:1; stroke-dasharray:2 4;}
+.era-txt{fill:#8a7a60; font-size:11px;}
+.axis-mid{stroke:#b8860b; stroke-dasharray:5 4; stroke-width:1.2;}
+
+.panel{background:rgba(255,255,255,.4); border:1px solid var(--line);
+  border-radius:14px; box-shadow:var(--shadow); overflow:hidden;}
+.panel-head{display:flex; align-items:baseline; gap:14px; flex-wrap:wrap;
+  padding:18px 22px; border-bottom:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.5),transparent);}
+.panel-head h2{margin:0; font-size:1.6rem; letter-spacing:.12em;}
+.panel-head .yrs{color:var(--red); font-size:.95rem;}
+.panel-head .grp{color:#8a7a60; font-size:.8rem; border:1px solid var(--line); border-radius:12px; padding:1px 10px;}
+.panel-head .desc{color:#6d5d45; font-size:.9rem; flex-basis:100%; line-height:1.7;}
+.net-legend{display:flex; gap:16px; flex-wrap:wrap; padding:9px 22px; font-size:.8rem;
+  color:#7a6a52; border-bottom:1px solid var(--line); align-items:center;}
+.net-legend b{margin-right:4px;}
+.net-legend span{display:inline-flex; align-items:center; gap:6px;}
+.swatch{width:20px; border-top:3px solid; display:inline-block;}
+.node circle{cursor:pointer; stroke:#fff; stroke-width:2px;}
+.node:hover circle{stroke:var(--gold); stroke-width:3px;}
+.node text{fill:#fff; pointer-events:none; font-weight:700;}
+.link{stroke-opacity:.6;}
+.rel-link{stroke-opacity:.5; stroke-dasharray:5 4;}
+.link-label{font-size:10px; fill:#8a7a60; pointer-events:none;}
+.rel-link-label{font-size:9.5px; fill:#a2937a; pointer-events:none;}
+.node-hint{text-align:center;color:#8a7a60;font-size:.82rem;padding:8px;}
+.net-yaxis{stroke:#e2d6bd; stroke-dasharray:3 5;}
+.net-yaxis-txt{fill:#a89877; font-size:11px;}
+
+.bio-card{display:grid; grid-template-columns:200px 1fr; gap:30px;
+  background:rgba(255,255,255,.5); border:1px solid var(--line);
+  border-radius:16px; box-shadow:var(--shadow); padding:34px;}
+.bio-portrait{width:200px; height:240px; border-radius:12px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:5rem; color:#fff; font-family:'Noto Serif SC',"STKaiti",serif;
+  box-shadow:inset 0 0 0 4px rgba(255,255,255,.35), var(--shadow);}
+.bio-main h2{margin:0 0 4px; font-size:2rem; letter-spacing:.08em;}
+.bio-main .btitle{color:var(--red); font-size:1rem; letter-spacing:.15em; margin-bottom:6px;}
+.bio-main .bmeta{color:#8a7a60; font-size:.9rem; margin-bottom:18px; line-height:1.9;}
+.bio-main .bmeta b{color:#5c4a33; font-weight:600;}
+.bio-main .btext{line-height:2.1; font-size:1.05rem; color:#3c2f20; text-align:justify;}
+.rel-title{margin:26px 4px 12px; font-size:1.05rem; letter-spacing:.12em;}
+.rel-title::before{content:"◇ ";color:var(--gold);}
+.rel-list{display:flex; flex-wrap:wrap; gap:10px;}
+.rel-chip{background:rgba(255,255,255,.7); border:1px solid var(--line);
+  border-radius:20px; padding:6px 14px; cursor:pointer; font-size:.9rem; transition:all .15s;}
+.rel-chip:hover{background:var(--gold); color:#fff; border-color:var(--gold);}
+.rel-chip .rl{color:var(--red); font-size:.78rem; margin-left:6px;}
+.rel-chip:hover .rl{color:#fff;}
+.backbtn{display:inline-block; margin:0 0 18px; padding:7px 16px;
+  background:var(--ink); color:var(--paper); border-radius:20px;
+  font-size:.85rem; letter-spacing:.1em; cursor:pointer;}
+.backbtn:hover{background:var(--red);}
+footer{text-align:center; color:#9a8a70; font-size:.8rem; padding:26px 0 40px; letter-spacing:.1em;}
+@media(max-width:640px){
+  header.site h1{font-size:1.7rem;}
+  .bio-card{grid-template-columns:1fr; justify-items:center; text-align:center;}
+  .bio-main{text-align:left;}
+}
