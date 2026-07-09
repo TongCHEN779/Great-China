@@ -1,0 +1,44 @@
+// 古罗马 / 拜占庭 · Rome
+window.ROME = {
+  periods:[
+    {id:"kingdom",group:"罗马",name:"王政时代",start:-753,end:-509,color:"#cd6155",blurb:"罗慕路斯建城，七王相继，后被推翻建立共和。"},
+    {id:"republic",group:"罗马",name:"共和国",start:-509,end:-27,color:"#a93226",blurb:"元老院与执政官，布匿战争称霸地中海，末期内战。"},
+    {id:"empire",group:"罗马",name:"罗马帝国",start:-27,end:395,color:"#7b241c",blurb:"屋大维开元首制，“罗马和平”，疆域极盛。"},
+    {id:"west",group:"罗马",name:"西罗马",start:395,end:476,color:"#641e16",blurb:"帝国分裂，蛮族入侵，476年西罗马灭亡。"},
+    {id:"byzantine",group:"拜占庭",name:"拜占庭（东罗马）",start:395,end:1453,color:"#512e5f",blurb:"以君士坦丁堡为都，延续千年，1453年亡于奥斯曼。"}
+  ],
+  rulers:{
+    republic:[
+      {id:"scipio",hao:"大西庇阿",name:"西庇阿·阿非利加努斯",start:-236,end:-183,rel:"",bio:"扎马之战击败汉尼拔，终结第二次布匿战争。"},
+      {id:"caesar",hao:"尤利乌斯·凯撒",name:"盖乌斯·尤利乌斯·凯撒",start:-100,end:-44,rel:"",bio:"高卢征服者，跨过卢比孔河，独裁而遇刺。"}
+    ],
+    empire:[
+      {id:"augustus",hao:"奥古斯都",name:"屋大维",start:-63,end:14,rel:"",bio:"罗马首位皇帝，开创元首制与“罗马和平”。"},
+      {id:"nero",hao:"尼禄",name:"尼禄",start:37,end:68,rel:"",bio:"以暴虐荒淫著称，罗马大火与迫害基督徒。"},
+      {id:"trajan",hao:"图拉真",name:"图拉真",start:53,end:117,rel:"",bio:"“最佳元首”，帝国疆域达到极盛。"},
+      {id:"hadrian",hao:"哈德良",name:"哈德良",start:76,end:138,rel:"",bio:"巡视帝国、修筑长城，五贤帝之一。"},
+      {id:"marcusaurelius",hao:"马可·奥勒留",name:"马可·奥勒留",start:121,end:180,rel:"",bio:"“哲人皇帝”，著《沉思录》，五贤帝之末。"},
+      {id:"constantine",hao:"君士坦丁大帝",name:"君士坦丁一世",start:272,end:337,rel:"",bio:"承认基督教，迁都君士坦丁堡。"}
+    ],
+    byzantine:[
+      {id:"justinian",hao:"查士丁尼一世",name:"查士丁尼",start:482,end:565,rel:"",bio:"编《民法大全》，重建圣索菲亚大教堂，收复失地。"},
+      {id:"basil2",hao:"巴西尔二世",name:"巴西尔二世",start:958,end:1025,rel:"",bio:"“保加利亚人屠夫”，拜占庭中兴之君。"}
+    ]
+  },
+  figures:{
+    republic:[
+      {id:"f_cicero",name:"西塞罗",field:"政治",start:-106,end:-43,bio:"雄辩家与哲人，共和的捍卫者，拉丁散文典范。"},
+      {id:"f_spartacus",name:"斯巴达克斯",field:"军事",start:-111,end:-71,bio:"角斗士起义领袖，撼动罗马共和的奴隶大起义。"}
+    ],
+    empire:[
+      {id:"f_virgil",name:"维吉尔",field:"文学",start:-70,end:-19,bio:"《埃涅阿斯纪》，罗马民族史诗。"},
+      {id:"f_ovid",name:"奥维德",field:"文学",start:-43,end:17,bio:"《变形记》，古罗马爱情与神话诗人。"},
+      {id:"f_seneca",name:"塞内卡",field:"思想",start:-4,end:65,bio:"斯多葛派哲人，尼禄之师。"},
+      {id:"f_pliny",name:"老普林尼",field:"科技",start:23,end:79,bio:"《自然史》百科全书，殁于维苏威火山。"},
+      {id:"f_tacitus",name:"塔西佗",field:"史学",start:56,end:120,bio:"《编年史》《历史》，罗马最伟大的史学家。"}
+    ]
+  },
+  relations:{
+    empire:[{a:"f_seneca",b:"nero",label:"师徒"}]
+  }
+};

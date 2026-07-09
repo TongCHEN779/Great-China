@@ -1,0 +1,39 @@
+// 法国 · France
+window.FRANCE = {
+  periods:[
+    {id:"franks",group:"中世纪",name:"法兰克王国",start:481,end:843,color:"#a9cce3",blurb:"克洛维立国，查理曼加冕，加洛林文艺复兴。"},
+    {id:"capet",group:"中世纪",name:"卡佩王朝",start:987,end:1328,color:"#7fb3d5",blurb:"王权渐兴，哥特建筑，巴黎大学与十字军。"},
+    {id:"valois",group:"中世纪",name:"瓦卢瓦王朝",start:1328,end:1589,color:"#5499c7",blurb:"百年战争与圣女贞德，文艺复兴传入法国。"},
+    {id:"bourbon",group:"近世",name:"波旁王朝",start:1589,end:1792,color:"#2e86c1",blurb:"路易十四“太阳王”，绝对君主制与凡尔赛。"},
+    {id:"revolution",group:"近现代",name:"大革命与帝国",start:1792,end:1815,color:"#2471a3",blurb:"法国大革命，共和与拿破仑帝国，撼动欧洲。"},
+    {id:"modernfr",group:"近现代",name:"近现代法国",start:1815,end:2026,color:"#1a5276",blurb:"复辟、共和与两次大战，走向现代共和国。"}
+  ],
+  rulers:{
+    franks:[
+      {id:"clovis",hao:"克洛维一世",name:"克洛维",start:466,end:511,rel:"",bio:"统一法兰克，皈依天主教，墨洛温王朝奠基。"},
+      {id:"charlemagne",hao:"查理曼",name:"查理大帝",start:748,end:814,rel:"",bio:"“欧洲之父”，800年加冕为罗马人皇帝。"}
+    ],
+    capet:[{id:"louis9",hao:"路易九世",name:"圣路易",start:1214,end:1270,rel:"",bio:"公正虔诚，两次东征，被封圣。"}],
+    valois:[{id:"francis1",hao:"弗朗索瓦一世",name:"弗朗索瓦一世",start:1494,end:1547,rel:"",bio:"文艺复兴君主，庇护达·芬奇，兴建卢浮宫。"}],
+    bourbon:[{id:"louis14",hao:"路易十四",name:"路易十四",start:1638,end:1715,rel:"",bio:"“朕即国家”，在位七十二年，君主专制巅峰。"}],
+    revolution:[{id:"napoleon",hao:"拿破仑",name:"拿破仑·波拿巴",start:1769,end:1821,rel:"",bio:"从革命将领到法兰西皇帝，横扫欧洲，颁《民法典》。"}],
+    modernfr:[{id:"degaulle",hao:"戴高乐",name:"夏尔·戴高乐",start:1890,end:1970,rel:"",bio:"“自由法国”领袖，第五共和国缔造者。"}]
+  },
+  figures:{
+    bourbon:[
+      {id:"f_descartes",name:"笛卡尔",field:"思想",start:1596,end:1650,bio:"“我思故我在”，近代哲学与解析几何之父。"},
+      {id:"f_voltaire",name:"伏尔泰",field:"思想",start:1694,end:1778,bio:"启蒙泰斗，倡自由与理性，讽刺时弊。"},
+      {id:"f_rousseau",name:"卢梭",field:"思想",start:1712,end:1778,bio:"《社会契约论》，人民主权思想。"}
+    ],
+    revolution:[{id:"f_lavoisier",name:"拉瓦锡",field:"科技",start:1743,end:1794,bio:"“近代化学之父”，确立质量守恒，命名氧气。"}],
+    modernfr:[
+      {id:"f_hugo",name:"雨果",field:"文学",start:1802,end:1885,bio:"《悲惨世界》《巴黎圣母院》，浪漫主义文豪。"},
+      {id:"f_pasteur",name:"巴斯德",field:"科技",start:1822,end:1895,bio:"微生物学奠基，巴氏消毒与疫苗。"},
+      {id:"f_monet",name:"莫奈",field:"艺术",start:1840,end:1926,bio:"印象派代表，《日出·印象》。"},
+      {id:"f_curie",name:"居里夫人",field:"科技",start:1867,end:1934,bio:"放射性研究，两获诺贝尔奖的传奇科学家。"}
+    ]
+  },
+  relations:{
+    bourbon:[{a:"f_voltaire",b:"f_rousseau",label:"论敌"}]
+  }
+};

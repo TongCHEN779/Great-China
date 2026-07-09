@@ -1,0 +1,34 @@
+// 俄罗斯 · Russia
+window.RUSSIA = {
+  periods:[
+    {id:"kievan",group:"古代",name:"基辅罗斯",start:882,end:1240,color:"#a3e4d7",blurb:"东斯拉夫首个国家，接受东正教，亡于蒙古西征。"},
+    {id:"muscovy",group:"中世纪",name:"莫斯科公国",start:1283,end:1547,color:"#76d7c4",blurb:"摆脱金帐汗国，逐渐统一罗斯诸邦。"},
+    {id:"tsardom",group:"近世",name:"沙皇俄国",start:1547,end:1721,color:"#48c9b0",blurb:"伊凡四世称沙皇，向西伯利亚扩张。"},
+    {id:"empire_ru",group:"近现代",name:"俄罗斯帝国",start:1721,end:1917,color:"#1abc9c",blurb:"彼得大帝西化，成为欧洲列强，文学艺术辉煌。"},
+    {id:"ussr",group:"近现代",name:"苏联",start:1922,end:1991,color:"#16a085",blurb:"十月革命后建立，超级大国，1991年解体。"},
+    {id:"federation",group:"近现代",name:"俄罗斯联邦",start:1991,end:2026,color:"#117a65",blurb:"苏联解体后的当代俄罗斯。"}
+  ],
+  rulers:{
+    kievan:[{id:"vladimir1",hao:"弗拉基米尔大帝",name:"弗拉基米尔一世",start:958,end:1015,rel:"",bio:"使罗斯皈依东正教，基辅罗斯的奠基之君。"}],
+    tsardom:[{id:"ivan4",hao:"伊凡雷帝",name:"伊凡四世",start:1530,end:1584,rel:"",bio:"首位沙皇，集权扩张，晚年暴虐多疑。"}],
+    empire_ru:[
+      {id:"peter1",hao:"彼得大帝",name:"彼得一世",start:1672,end:1725,rel:"",bio:"厉行西化改革，建圣彼得堡，缔造帝国。"},
+      {id:"catherine2",hao:"叶卡捷琳娜二世",name:"叶卡捷琳娜大帝",start:1729,end:1796,rel:"",bio:"开明专制，扩张疆土，俄国黄金时代。"}
+    ],
+    ussr:[
+      {id:"lenin",hao:"列宁",name:"弗拉基米尔·列宁",start:1870,end:1924,rel:"",bio:"十月革命领袖，苏维埃国家缔造者。"},
+      {id:"stalin",hao:"斯大林",name:"约瑟夫·斯大林",start:1878,end:1953,rel:"",bio:"工业化与卫国战争，铁腕统治，代价沉重。"}
+    ]
+  },
+  figures:{
+    empire_ru:[
+      {id:"f_pushkin",name:"普希金",field:"文学",start:1799,end:1837,bio:"俄国文学之父，《叶甫盖尼·奥涅金》。"},
+      {id:"f_tolstoy",name:"托尔斯泰",field:"文学",start:1828,end:1910,bio:"《战争与和平》《安娜·卡列尼娜》。"},
+      {id:"f_dostoevsky",name:"陀思妥耶夫斯基",field:"文学",start:1821,end:1881,bio:"《罪与罚》《卡拉马佐夫兄弟》，心理小说巨匠。"},
+      {id:"f_mendeleev",name:"门捷列夫",field:"科技",start:1834,end:1907,bio:"发现元素周期律，制定周期表。"},
+      {id:"f_tchaikovsky",name:"柴可夫斯基",field:"艺术",start:1840,end:1893,bio:"《天鹅湖》《胡桃夹子》，浪漫乐派大师。"}
+    ],
+    ussr:[{id:"f_gagarin",name:"加加林",field:"科技",start:1934,end:1968,bio:"人类首位进入太空的宇航员。"}]
+  },
+  relations:{}
+};

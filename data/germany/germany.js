@@ -1,0 +1,44 @@
+// 德国 · Germany
+window.GERMANY = {
+  periods:[
+    {id:"east_francia",group:"中世纪",name:"东法兰克",start:843,end:962,color:"#7f8c8d",blurb:"加洛林帝国东部，德意志国家的雏形。"},
+    {id:"hre",group:"中世纪",name:"神圣罗马帝国",start:962,end:1806,color:"#616a6b",blurb:"奥托加冕肇建，诸侯林立的“德意志民族的”帝国。"},
+    {id:"prussia",group:"近世",name:"普鲁士",start:1701,end:1871,color:"#515a5a",blurb:"腓特烈大帝崛起，最终由普鲁士统一德意志。"},
+    {id:"german_empire",group:"近现代",name:"德意志帝国",start:1871,end:1918,color:"#424949",blurb:"俾斯麦铁血统一，工业与军事强国。"},
+    {id:"weimar",group:"近现代",name:"魏玛共和国",start:1919,end:1933,color:"#5d6d7e",blurb:"一战后的共和试验，经济危机中动荡。"},
+    {id:"nazi",group:"近现代",name:"纳粹德国",start:1933,end:1945,color:"#4a235a",blurb:"第三帝国，发动二战与大屠杀，终告覆灭。"},
+    {id:"modern_de",group:"近现代",name:"联邦德国",start:1949,end:2026,color:"#34495e",blurb:"分裂与统一，欧洲经济与政治的核心。"}
+  ],
+  rulers:{
+    hre:[
+      {id:"otto1",hao:"奥托一世",name:"奥托大帝",start:912,end:973,rel:"",bio:"神圣罗马帝国首位皇帝，击败马扎尔人。"},
+      {id:"barbarossa",hao:"腓特烈一世",name:"巴巴罗萨",start:1122,end:1190,rel:"",bio:"“红胡子”，与教廷、意大利城邦长期争锋。"},
+      {id:"charles5_de",hao:"查理五世",name:"卡尔五世",start:1500,end:1558,rel:"",bio:"统治横跨欧洲与新大陆的哈布斯堡大帝，“日不落”。"}
+    ],
+    prussia:[{id:"frederick2",hao:"腓特烈大帝",name:"腓特烈二世",start:1712,end:1786,rel:"",bio:"军事与启蒙兼备，使普鲁士跻身列强。"}],
+    german_empire:[
+      {id:"bismarck",hao:"俾斯麦",name:"奥托·冯·俾斯麦",start:1815,end:1898,rel:"",bio:"“铁血宰相”，三场战争统一德意志。"},
+      {id:"wilhelm2",hao:"威廉二世",name:"威廉二世",start:1859,end:1941,rel:"",bio:"末代德皇，扩张政策导向一战。"}
+    ]
+  },
+  figures:{
+    hre:[
+      {id:"f_gutenberg",name:"谷登堡",field:"科技",start:1398,end:1468,bio:"发明活字印刷机，掀起知识传播革命。"},
+      {id:"f_durer",name:"丢勒",field:"艺术",start:1471,end:1528,bio:"北方文艺复兴巨匠，版画与自画像。"},
+      {id:"f_luther",name:"马丁·路德",field:"思想",start:1483,end:1546,bio:"张贴《九十五条论纲》，掀起宗教改革。"},
+      {id:"f_bach",name:"巴赫",field:"艺术",start:1685,end:1750,bio:"巴洛克音乐巅峰，“西方音乐之父”。"},
+      {id:"f_kant",name:"康德",field:"思想",start:1724,end:1804,bio:"《纯粹理性批判》，德国古典哲学奠基。"}
+    ],
+    prussia:[
+      {id:"f_goethe",name:"歌德",field:"文学",start:1749,end:1832,bio:"《浮士德》《少年维特的烦恼》，德语文学之峰。"},
+      {id:"f_beethoven",name:"贝多芬",field:"艺术",start:1770,end:1827,bio:"连接古典与浪漫的乐圣，九部交响曲。"},
+      {id:"f_hegel",name:"黑格尔",field:"思想",start:1770,end:1831,bio:"辩证法与绝对精神，德国唯心论集大成。"}
+    ],
+    german_empire:[
+      {id:"f_marx",name:"马克思",field:"思想",start:1818,end:1883,bio:"《资本论》，历史唯物主义与共产主义理论。"},
+      {id:"f_nietzsche",name:"尼采",field:"思想",start:1844,end:1900,bio:"“上帝已死”，权力意志与超人哲学。"},
+      {id:"f_planck",name:"普朗克",field:"科技",start:1858,end:1947,bio:"量子理论的开创者。"}
+    ]
+  },
+  relations:{}
+};

@@ -1,0 +1,30 @@
+// 美国 · United States
+window.USA = {
+  periods:[
+    {id:"colonial",group:"殖民地",name:"殖民地时期",start:1607,end:1776,color:"#aeb6bf",blurb:"英属十三殖民地，清教移民与自治传统。"},
+    {id:"founding",group:"建国",name:"建国时期",start:1776,end:1865,color:"#7f8c9a",blurb:"独立宣言、联邦宪法，西进扩张与南北战争。"},
+    {id:"gilded",group:"崛起",name:"镀金与进步时代",start:1865,end:1945,color:"#5d6d7e",blurb:"工业化跃升，发明浪潮，两次大战跻身强国。"},
+    {id:"modern_us",group:"现代",name:"现代",start:1945,end:2026,color:"#34495e",blurb:"战后超级大国，科技、文化与社会变革。"}
+  ],
+  rulers:{
+    founding:[
+      {id:"washington",hao:"华盛顿",name:"乔治·华盛顿",start:1732,end:1799,rel:"",bio:"独立战争统帅，首任总统，“国父”。"},
+      {id:"jefferson",hao:"杰斐逊",name:"托马斯·杰斐逊",start:1743,end:1826,rel:"",bio:"《独立宣言》主要起草者，第三任总统。"},
+      {id:"lincoln",hao:"林肯",name:"亚伯拉罕·林肯",start:1809,end:1865,rel:"",bio:"领导南北战争，解放黑奴，维护联邦。"}
+    ],
+    gilded:[{id:"fdr",hao:"罗斯福",name:"富兰克林·罗斯福",start:1882,end:1945,rel:"",bio:"新政应对大萧条，领导美国参与二战。"}]
+  },
+  figures:{
+    founding:[{id:"f_franklin",name:"富兰克林",field:"科技",start:1706,end:1790,bio:"避雷针与电学，政治家、外交家与思想家。"}],
+    gilded:[
+      {id:"f_edison",name:"爱迪生",field:"科技",start:1847,end:1931,bio:"电灯、留声机等千余项发明，“发明大王”。"},
+      {id:"f_twain",name:"马克·吐温",field:"文学",start:1835,end:1910,bio:"《汤姆·索亚历险记》，美国文学的代表。"},
+      {id:"f_tesla",name:"特斯拉",field:"科技",start:1856,end:1943,bio:"交流电系统与无线电先驱（移居美国）。"}
+    ],
+    modern_us:[
+      {id:"f_einstein",name:"爱因斯坦",field:"科技",start:1879,end:1955,bio:"相对论奠基者，20世纪最伟大的物理学家（后移居美国）。"},
+      {id:"f_mlk",name:"马丁·路德·金",field:"政治",start:1929,end:1968,bio:"民权运动领袖，“我有一个梦想”。"}
+    ]
+  },
+  relations:{}
+};

@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>中华五千年 · 历史长河</title>
+<title>世界五千年 · 历史长河</title>
 <link rel="stylesheet" href="css/styles.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
 </head>
 <body>
   <header class="site">
-    <h1 id="site-title">中华五千年</h1>
-    <div class="sub" id="site-sub">历 史 长 河</div>
+    <h1 id="site-title">世界五千年</h1>
+    <div class="sub" id="site-sub">历 史 长 河 · 文 明 并 观</div>
     <div id="region-bar"></div>
     <div class="rule"></div>
   </header>
@@ -20,13 +20,44 @@
   </div>
   <footer id="site-foot"></footer>
 
-  <!-- 数据（按区域/文明分文件，便于维护与扩展） -->
+  <!-- 数据：各文明按区域分文件，便于维护与扩展 -->
+  <!-- 亚洲 -->
   <script src="data/china/periods.js"></script>
   <script src="data/china/rulers.js"></script>
   <script src="data/china/figures.js"></script>
   <script src="data/china/relations.js"></script>
+  <script src="data/japan/japan.js"></script>
+  <script src="data/korea/korea.js"></script>
+  <script src="data/vietnam/vietnam.js"></script>
+  <script src="data/thailand/thailand.js"></script>
+  <script src="data/india/india.js"></script>
+  <script src="data/pakistan/pakistan.js"></script>
+  <script src="data/persia/persia.js"></script>
+  <script src="data/arab/arab.js"></script>
+  <!-- 欧洲 -->
+  <script src="data/greece/greece.js"></script>
+  <script src="data/rome/rome.js"></script>
+  <script src="data/italy/italy.js"></script>
+  <script src="data/spain/spain.js"></script>
+  <script src="data/france/france.js"></script>
+  <script src="data/england/england.js"></script>
+  <script src="data/germany/germany.js"></script>
+  <script src="data/denmark/denmark.js"></script>
+  <script src="data/russia/russia.js"></script>
+  <!-- 非洲 -->
+  <script src="data/egypt/egypt.js"></script>
+  <script src="data/morocco/morocco.js"></script>
+  <script src="data/algeria/algeria.js"></script>
+  <script src="data/congo/congo.js"></script>
+  <!-- 美洲 -->
+  <script src="data/usa/usa.js"></script>
+  <script src="data/mexico/mexico.js"></script>
+  <script src="data/brazil/brazil.js"></script>
+  <script src="data/chile/chile.js"></script>
+  <!-- 大洋洲 -->
+  <script src="data/australia/australia.js"></script>
+  <!-- 注册表 + 应用 -->
   <script src="data/regions.js"></script>
-  <!-- 应用逻辑 -->
   <script src="js/app.js"></script>
 </body>
 </html>

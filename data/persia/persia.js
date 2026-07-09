@@ -1,0 +1,37 @@
+// 波斯 / 伊朗 · Persia
+window.PERSIA = {
+  periods:[
+    {id:"achaemenid",group:"古代",name:"阿契美尼德",start:-550,end:-330,color:"#76d7c4",blurb:"居鲁士所建的第一个波斯帝国，横跨三洲，亡于亚历山大。"},
+    {id:"parthia",group:"古代",name:"帕提亚",start:-247,end:224,color:"#48c9b0",blurb:"安息帝国，与罗马长期抗衡，控扼丝路。"},
+    {id:"sasanian",group:"古代",name:"萨珊",start:224,end:651,color:"#1abc9c",blurb:"最后的前伊斯兰波斯帝国，琐罗亚斯德教国教。"},
+    {id:"islamic",group:"中世纪",name:"伊斯兰时代",start:651,end:1501,color:"#17a589",blurb:"阿拉伯征服后，波斯语文明复兴，诗歌与科学的黄金时代。"},
+    {id:"safavid",group:"近世",name:"萨非王朝",start:1501,end:1736,color:"#148f77",blurb:"确立什叶派，阿拔斯大帝时国势鼎盛，伊斯法罕繁华。"},
+    {id:"qajar",group:"近现代",name:"恺加王朝",start:1789,end:1925,color:"#117864",blurb:"内忧外患，沦为列强角逐之地。"},
+    {id:"pahlavi",group:"近现代",name:"巴列维·伊朗",start:1925,end:2026,color:"#0e6251",blurb:"巴列维现代化改革，1979年伊斯兰革命，当代伊朗。"}
+  ],
+  rulers:{
+    achaemenid:[
+      {id:"cyrus",hao:"居鲁士大帝",name:"居鲁士二世",start:-600,end:-530,rel:"",bio:"帝国缔造者，以宽容治国，释放巴比伦之囚。"},
+      {id:"darius1",hao:"大流士一世",name:"大流士",start:-550,end:-486,rel:"",bio:"完善行省制与御道，帝国鼎盛。"},
+      {id:"xerxes",hao:"薛西斯一世",name:"薛西斯",start:-519,end:-465,rel:"",bio:"率大军远征希腊，温泉关、萨拉米斯之战。"}
+    ],
+    sasanian:[
+      {id:"shapur1",hao:"沙普尔一世",name:"沙普尔",start:215,end:272,rel:"",bio:"击败罗马，俘虏皇帝瓦勒良，萨珊全盛。"},
+      {id:"khosrow1",hao:"库思老一世",name:"库思老·阿努希尔万",start:501,end:579,rel:"",bio:"“不朽灵魂”，改革内政、庇护学术，萨珊黄金时代。"}
+    ],
+    safavid:[{id:"abbas1",hao:"阿拔斯大帝",name:"阿拔斯一世",start:1571,end:1629,rel:"",bio:"萨非最强君主，营建伊斯法罕，“半个世界”。"}]
+  },
+  figures:{
+    achaemenid:[{id:"f_zoroaster",name:"琐罗亚斯德",field:"思想",start:-628,end:-551,bio:"祆教（拜火教）创始人，善恶二元论。"}],
+    sasanian:[{id:"f_mani",name:"摩尼",field:"思想",start:216,end:274,bio:"摩尼教创始人，融合祆教、基督教与佛教。"}],
+    islamic:[
+      {id:"f_ferdowsi",name:"菲尔多西",field:"文学",start:940,end:1020,bio:"《列王纪》史诗，波斯语的守护者。"},
+      {id:"f_biruni",name:"比鲁尼",field:"科技",start:973,end:1048,bio:"博学家，天文、数学与地理，测算地球半径。"},
+      {id:"f_khayyam",name:"欧玛尔·海亚姆",field:"科技",start:1048,end:1131,bio:"数学家与诗人，历法与《鲁拜集》。"},
+      {id:"f_rumi",name:"鲁米",field:"思想",start:1207,end:1273,bio:"苏菲派诗哲，《玛斯纳维》，爱的诗人。"},
+      {id:"f_saadi",name:"萨迪",field:"文学",start:1210,end:1291,bio:"《蔷薇园》《果园》，波斯道德诗典范。"},
+      {id:"f_hafez",name:"哈菲兹",field:"文学",start:1315,end:1390,bio:"波斯抒情诗巅峰，《哈菲兹诗集》。"}
+    ]
+  },
+  relations:{}
+};

@@ -1,0 +1,40 @@
+// 古希腊 · Greece
+window.GREECE = {
+  periods:[
+    {id:"aegean",group:"爱琴文明",name:"米诺斯·迈锡尼",start:-2700,end:-1100,color:"#7fb3d5",blurb:"克里特与迈锡尼的青铜文明，欧洲文明的曙光。"},
+    {id:"archaic",group:"城邦时代",name:"古风时代",start:-800,end:-480,color:"#5499c7",blurb:"城邦兴起，字母、荷马史诗与奥林匹克，哲学萌芽。"},
+    {id:"classical",group:"城邦时代",name:"古典时代",start:-480,end:-323,color:"#2e86c1",blurb:"希波战争与伯罗奔尼撒战争，雅典民主与哲学巅峰。"},
+    {id:"hellenistic",group:"希腊化",name:"希腊化时代",start:-323,end:-31,color:"#2471a3",blurb:"亚历山大东征后希腊文化远播，科学与艺术大盛。"}
+  ],
+  rulers:{
+    classical:[
+      {id:"pericles",hao:"伯里克利",name:"伯里克利",start:-495,end:-429,rel:"",bio:"雅典黄金时代的领袖，兴建帕特农神庙，完善民主。"},
+      {id:"leonidas",hao:"列奥尼达",name:"列奥尼达一世",start:-540,end:-480,rel:"",bio:"斯巴达王，温泉关三百勇士，力抗波斯。"}
+    ],
+    hellenistic:[{id:"alexander",hao:"亚历山大大帝",name:"亚历山大三世",start:-356,end:-323,rel:"",bio:"马其顿王，十年征服波斯直抵印度，传播希腊文明。"}]
+  },
+  figures:{
+    archaic:[
+      {id:"f_homer",name:"荷马",field:"文学",start:-800,end:-701,bio:"《伊利亚特》《奥德赛》，西方文学之祖。"},
+      {id:"f_pythagoras",name:"毕达哥拉斯",field:"科技",start:-570,end:-495,bio:"勾股定理与数论，“万物皆数”。"}
+    ],
+    classical:[
+      {id:"f_socrates",name:"苏格拉底",field:"思想",start:-470,end:-399,bio:"“助产术”问答，西方哲学奠基者，饮鸩而死。"},
+      {id:"f_plato",name:"柏拉图",field:"思想",start:-428,end:-348,bio:"苏格拉底弟子，理念论，创办学园。"},
+      {id:"f_aristotle",name:"亚里士多德",field:"思想",start:-384,end:-322,bio:"百科全书式哲人，逻辑学之父，亚历山大之师。"},
+      {id:"f_herodotus",name:"希罗多德",field:"史学",start:-484,end:-425,bio:"《历史》，“史学之父”。"},
+      {id:"f_hippocrates",name:"希波克拉底",field:"科技",start:-460,end:-370,bio:"“医学之父”，希波克拉底誓言。"},
+      {id:"f_sophocles",name:"索福克勒斯",field:"文学",start:-497,end:-406,bio:"悲剧大师，《俄狄浦斯王》。"}
+    ],
+    hellenistic:[
+      {id:"f_euclid",name:"欧几里得",field:"科技",start:-330,end:-270,bio:"《几何原本》，公理化几何奠基。"},
+      {id:"f_archimedes",name:"阿基米德",field:"科技",start:-287,end:-212,bio:"浮力原理与杠杆，古代最伟大的科学家之一。"}
+    ]
+  },
+  relations:{
+    classical:[
+      {a:"f_plato",b:"f_socrates",label:"师徒"},
+      {a:"f_aristotle",b:"f_plato",label:"师徒"}
+    ]
+  }
+};

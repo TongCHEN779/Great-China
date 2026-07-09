@@ -1,0 +1,32 @@
+// 古埃及 · Egypt
+window.EGYPT = {
+  periods:[
+    {id:"early_egypt",group:"古代",name:"早王朝",start:-3100,end:-2686,color:"#f9e79f",blurb:"上下埃及统一，象形文字与法老王权确立。"},
+    {id:"old_kingdom",group:"古代",name:"古王国",start:-2686,end:-2181,color:"#f7dc6f",blurb:"“金字塔时代”，胡夫大金字塔与狮身人面像。"},
+    {id:"middle_kingdom",group:"古代",name:"中王国",start:-2055,end:-1650,color:"#f4d03f",blurb:"重新统一，文学繁荣，向努比亚扩张。"},
+    {id:"new_kingdom",group:"古代",name:"新王国",start:-1550,end:-1069,color:"#f1c40f",blurb:"帝国鼎盛，图特摩斯、拉美西斯，帝王谷。"},
+    {id:"ptolemaic",group:"古典",name:"后期·托勒密",start:-664,end:-30,color:"#d4ac0d",blurb:"波斯、希腊相继统治，终于克利奥帕特拉，并入罗马。"}
+  ],
+  rulers:{
+    early_egypt:[{id:"narmer",hao:"纳尔迈",name:"纳尔迈",start:-3150,end:-3100,rel:"",bio:"传说统一上下埃及的首位法老。"}],
+    old_kingdom:[{id:"khufu",hao:"胡夫",name:"胡夫",start:-2589,end:-2566,rel:"",bio:"下令建造吉萨大金字塔，古王国的象征。"}],
+    middle_kingdom:[{id:"senusret3",hao:"森乌塞尔特三世",name:"森乌塞尔特三世",start:-1878,end:-1839,rel:"",bio:"中王国最强之君，南征努比亚，中央集权。"}],
+    new_kingdom:[
+      {id:"hatshepsut",hao:"哈特谢普苏特",name:"哈特谢普苏特",start:-1507,end:-1458,rel:"",bio:"著名女法老，兴商贸与建筑，太平之治。"},
+      {id:"thutmose3",hao:"图特摩斯三世",name:"图特摩斯三世",start:-1481,end:-1425,rel:"",bio:"“埃及的拿破仑”，帝国疆域达到极盛。"},
+      {id:"akhenaten",hao:"埃赫那吞",name:"阿蒙霍特普四世",start:-1380,end:-1334,rel:"",bio:"推行阿吞一神崇拜的宗教改革者。"},
+      {id:"tutankhamun",hao:"图坦卡蒙",name:"图坦卡蒙",start:-1341,end:-1323,rel:"",bio:"少年法老，因完整的黄金陵墓而闻名于世。"},
+      {id:"ramesses2",hao:"拉美西斯二世",name:"拉美西斯二世",start:-1303,end:-1213,rel:"",bio:"“大帝”，卡迭石之战与阿布辛拜勒神庙。"}
+    ],
+    ptolemaic:[
+      {id:"ptolemy1",hao:"托勒密一世",name:"托勒密·索特尔",start:-367,end:-283,rel:"",bio:"亚历山大部将，托勒密王朝奠基者，建亚历山大图书馆。"},
+      {id:"cleopatra",hao:"克利奥帕特拉七世",name:"克利奥帕特拉",start:-69,end:-30,rel:"",bio:"托勒密末代女王，联结凯撒与安东尼，殉国。"}
+    ]
+  },
+  figures:{
+    old_kingdom:[{id:"f_imhotep",name:"印和阗",field:"科技",start:-2650,end:-2600,bio:"阶梯金字塔的设计者，建筑与医学先驱，后世神化。"}],
+    new_kingdom:[{id:"f_nefertiti",name:"纳芙蒂蒂",field:"其他",start:-1370,end:-1330,bio:"埃赫那吞王后，以彩绘半身像闻名的绝世美后。"}],
+    ptolemaic:[{id:"f_eratosthenes",name:"埃拉托斯特尼",field:"科技",start:-276,end:-194,bio:"亚历山大图书馆馆长，首次测算地球周长。"}]
+  },
+  relations:{}
+};

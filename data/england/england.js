@@ -1,0 +1,39 @@
+// 英国 · England / Britain
+window.ENGLAND = {
+  periods:[
+    {id:"roman_britain",group:"古代",name:"罗马不列颠",start:43,end:410,color:"#7fb3d5",blurb:"罗马行省，哈德良长城，城镇与道路兴建。"},
+    {id:"anglosaxon",group:"中世纪",name:"盎格鲁-撒克逊",start:410,end:1066,color:"#5dade2",blurb:"七国时代，基督教化，抵御维京入侵。"},
+    {id:"norman",group:"中世纪",name:"诺曼王朝",start:1066,end:1154,color:"#3498db",blurb:"征服者威廉入主，封建制与《末日审判书》。"},
+    {id:"plantagenet",group:"中世纪",name:"金雀花王朝",start:1154,end:1485,color:"#2e86c1",blurb:"《大宪章》、议会萌芽、百年战争与玫瑰战争。"},
+    {id:"tudor",group:"近世",name:"都铎王朝",start:1485,end:1603,color:"#2874a6",blurb:"宗教改革，伊丽莎白盛世，击败西班牙无敌舰队。"},
+    {id:"stuart",group:"近世",name:"斯图亚特王朝",start:1603,end:1714,color:"#21618c",blurb:"内战与光荣革命，君主立宪与议会至上确立。"},
+    {id:"hanover",group:"近现代",name:"汉诺威王朝",start:1714,end:1901,color:"#1b4f72",blurb:"工业革命，日不落帝国，维多利亚时代。"},
+    {id:"windsor",group:"近现代",name:"温莎·现代",start:1901,end:2026,color:"#154360",blurb:"两次大战，帝国转型为英联邦，当代英国。"}
+  ],
+  rulers:{
+    anglosaxon:[{id:"alfred",hao:"阿尔弗雷德大帝",name:"阿尔弗雷德",start:849,end:899,rel:"",bio:"抗击维京，兴文教法典，唯一称“大帝”的英王。"}],
+    norman:[{id:"william1",hao:"征服者威廉",name:"威廉一世",start:1028,end:1087,rel:"",bio:"黑斯廷斯之战入主英格兰，确立诺曼统治。"}],
+    plantagenet:[{id:"edward1",hao:"爱德华一世",name:"爱德华一世",start:1239,end:1307,rel:"",bio:"“长腿”，征服威尔士，完善议会与法律。"}],
+    tudor:[
+      {id:"henry8",hao:"亨利八世",name:"亨利八世",start:1491,end:1547,rel:"",bio:"六次婚姻，脱离罗马教廷，创立英国国教。"},
+      {id:"elizabeth1",hao:"伊丽莎白一世",name:"伊丽莎白一世",start:1533,end:1603,rel:"",bio:"“童贞女王”，黄金时代，击退无敌舰队。"}
+    ],
+    hanover:[{id:"victoria",hao:"维多利亚女王",name:"维多利亚",start:1819,end:1901,rel:"",bio:"在位六十三年，帝国鼎盛的象征。"}],
+    windsor:[{id:"elizabeth2",hao:"伊丽莎白二世",name:"伊丽莎白二世",start:1926,end:2022,rel:"",bio:"在位七十年，英国现代最长在位君主。"}]
+  },
+  figures:{
+    tudor:[{id:"f_shakespeare",name:"莎士比亚",field:"文学",start:1564,end:1616,bio:"最伟大的英语剧作家，《哈姆雷特》等传世。"}],
+    stuart:[
+      {id:"f_newton",name:"牛顿",field:"科技",start:1643,end:1727,bio:"万有引力与经典力学，《自然哲学的数学原理》。"},
+      {id:"f_locke",name:"约翰·洛克",field:"思想",start:1632,end:1704,bio:"经验主义与自由主义奠基，天赋人权与分权思想。"}
+    ],
+    hanover:[
+      {id:"f_adamsmith",name:"亚当·斯密",field:"思想",start:1723,end:1790,bio:"《国富论》，古典经济学之父。"},
+      {id:"f_faraday",name:"法拉第",field:"科技",start:1791,end:1867,bio:"电磁感应的发现者，电学与化学巨匠。"},
+      {id:"f_darwin",name:"达尔文",field:"科技",start:1809,end:1882,bio:"进化论，《物种起源》。"},
+      {id:"f_dickens",name:"狄更斯",field:"文学",start:1812,end:1870,bio:"《雾都孤儿》《双城记》，维多利亚社会的画卷。"}
+    ],
+    windsor:[{id:"f_churchill",name:"丘吉尔",field:"政治",start:1874,end:1965,bio:"二战首相，以演说与坚毅领导英国抗战。"}]
+  },
+  relations:{}
+};

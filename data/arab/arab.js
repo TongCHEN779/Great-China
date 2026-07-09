@@ -1,0 +1,33 @@
+// 阿拉伯 · Arab Caliphates
+window.ARAB = {
+  periods:[
+    {id:"prophetic",group:"早期",name:"先知时代",start:610,end:632,color:"#82e0aa",blurb:"穆罕默德传教，伊斯兰教兴起于阿拉伯半岛。"},
+    {id:"rashidun",group:"哈里发",name:"正统哈里发",start:632,end:661,color:"#58d68d",blurb:"四大哈里发时期，阿拉伯迅速扩张。"},
+    {id:"umayyad",group:"哈里发",name:"倭马亚王朝",start:661,end:750,color:"#2ecc71",blurb:"定都大马士革，疆域西抵伊比利亚、东达中亚。"},
+    {id:"abbasid",group:"哈里发",name:"阿拔斯王朝",start:750,end:1258,color:"#28b463",blurb:"定都巴格达，“智慧宫”，伊斯兰文明的黄金时代。"}
+  ],
+  rulers:{
+    prophetic:[{id:"muhammad",hao:"穆罕默德",name:"先知穆罕默德",start:570,end:632,rel:"",bio:"伊斯兰教先知，统一阿拉伯半岛。"}],
+    rashidun:[
+      {id:"abubakr",hao:"阿布·伯克尔",name:"阿布·伯克尔",start:573,end:634,rel:"",bio:"首位哈里发，稳定并扩展新生的伊斯兰国家。"},
+      {id:"umar",hao:"欧麦尔",name:"欧麦尔",start:584,end:644,rel:"",bio:"第二任哈里发，征服波斯与埃及，制度奠基。"},
+      {id:"ali",hao:"阿里",name:"阿里",start:601,end:661,rel:"",bio:"先知堂弟兼女婿，第四任哈里发，什叶派尊为首位伊玛目。"}
+    ],
+    umayyad:[{id:"muawiya",hao:"穆阿维叶",name:"穆阿维叶一世",start:602,end:680,rel:"",bio:"倭马亚王朝奠基者，定都大马士革。"}],
+    abbasid:[
+      {id:"mansur",hao:"曼苏尔",name:"曼苏尔",start:714,end:775,rel:"",bio:"营建巴格达，阿拔斯王朝真正的奠基者。"},
+      {id:"harun",hao:"哈伦·拉希德",name:"哈伦·拉希德",start:763,end:809,rel:"",bio:"黄金时代的象征，《一千零一夜》中的哈里发。"},
+      {id:"mamun",hao:"马蒙",name:"马蒙",start:786,end:833,rel:"",bio:"扩建“智慧宫”，大兴翻译运动。"}
+    ]
+  },
+  figures:{
+    abbasid:[
+      {id:"f_khwarizmi",name:"花拉子米",field:"科技",start:780,end:850,bio:"代数学之父，“算法”一词源自其名。"},
+      {id:"f_alfarabi",name:"法拉比",field:"思想",start:872,end:950,bio:"“第二导师”，融合希腊哲学与伊斯兰思想。"},
+      {id:"f_razi",name:"拉齐",field:"科技",start:854,end:925,bio:"临床医学大师，首辨天花与麻疹。"},
+      {id:"f_ibnalhaytham",name:"伊本·海赛姆",field:"科技",start:965,end:1040,bio:"光学之父，奠定实验科学方法。"},
+      {id:"f_ibnsina",name:"伊本·西那",field:"科技",start:980,end:1037,bio:"阿维森纳，《医典》影响东西方数百年。"}
+    ]
+  },
+  relations:{}
+};

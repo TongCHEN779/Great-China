@@ -27,8 +27,21 @@ header.site .rule{width:120px; height:3px; margin:14px auto 0;
 .region-btn{border:1px solid var(--line); background:rgba(255,255,255,.5); color:var(--ink);
   border-radius:16px; padding:4px 14px; font-size:.82rem; cursor:pointer; letter-spacing:.05em;}
 .region-btn.active{background:var(--red); color:var(--paper); border-color:var(--red);}
+.region-btn.world{background:rgba(184,134,11,.14); border-color:var(--gold);}
+.region-btn.world.active{background:var(--gold); color:#fff; border-color:var(--gold);}
+.cont-tag{color:#9c2b2b; font-size:.74rem; letter-spacing:.1em; margin-left:6px; opacity:.8;}
 .region-soon{color:#b9a888; font-size:.78rem; letter-spacing:.05em; border:1px dashed var(--line);
   border-radius:16px; padding:4px 12px;}
+
+/* 世界总览：固定年代轴 + 横向滚动主体 */
+.world-wrap{display:flex; align-items:flex-start;
+  background:rgba(255,255,255,.35); border:1px solid var(--line);
+  border-radius:14px; box-shadow:var(--shadow); padding:10px 6px 10px 4px;}
+#tl-axis{flex:none;}
+.world-scroll{overflow-x:auto; flex:1; padding-bottom:6px;}
+.world-scroll::-webkit-scrollbar{height:12px;}
+.world-scroll::-webkit-scrollbar-thumb{background:#cbb98f; border-radius:6px;}
+.world-scroll::-webkit-scrollbar-track{background:#efe6d3; border-radius:6px;}
 
 .wrap{max-width:1180px; margin:0 auto; padding:8px 20px 60px;}
 .crumb{font-size:.9rem; color:#7a6a52; margin:8px 4px 16px; letter-spacing:.05em;}
